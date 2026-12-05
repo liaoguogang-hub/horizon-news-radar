@@ -5,827 +5,636 @@ date: 2026-12-05
 lang: zh
 ---
 
-> 从 240 条内容中筛选出 82 条重要资讯。
+> 从 190 条内容中筛选出 65 条重要资讯。
 
 ---
 
-1. [预印本称 Khovanov 同调可探测奇异四维球](#item-1) ⭐️ 9.0/10
-2. [SYS6010 在耐药 EGFR 突变肺癌中优于化疗](#item-2) ⭐️ 9.0/10
-3. [AI 是否重新发现了 NSA 2015 年的椭圆曲线攻击？](#item-3) ⭐️ 8.0/10
-4. [Claude 仍易受既有越狱攻击](#item-4) ⭐️ 8.0/10
-5. [Anthropic 提议用共享指标调节前沿 AI 发展节奏](#item-5) ⭐️ 8.0/10
-6. [P-256 被攻破传闻引发后量子迁移担忧](#item-6) ⭐️ 8.0/10
-7. [生成式 AI 与知识债务的累积](#item-7) ⭐️ 8.0/10
-8. [用参与者构建无线程操作系统](#item-8) ⭐️ 8.0/10
-9. [后量子密码部署面临现实迁移挑战](#item-9) ⭐️ 8.0/10
-10. [Weavon 用 Rust 实现快速轻量的 Pandoc 兼容转换](#item-10) ⭐️ 8.0/10
-11. [可预测的 DSA 参数差点暴露私钥](#item-11) ⭐️ 8.0/10
-12. [银行表单将哈希化的社保号码泄露给第三方平台](#item-12) ⭐️ 8.0/10
-13. [FDA 批准替布 bruTinib 治疗原发性中枢神经系统淋巴瘤](#item-13) ⭐️ 8.0/10
-14. [OpenAI 研究意外解决更难的矩阵乘法问题](#item-14) ⭐️ 8.0/10
-15. [英伟达因内部控制重大缺陷推迟季度报告](#item-15) ⭐️ 8.0/10
-16. [台积电追加千亿美元扩大亚利桑那产能](#item-16) ⭐️ 8.0/10
-17. [iHOLDs 试验：高剂量催产素未降低剖宫产率](#item-17) ⭐️ 8.0/10
-18. [围术期氯胺酮未能减少慢性术后疼痛](#item-18) ⭐️ 8.0/10
-19. [持续性 CAR T 细胞与治疗后小肠结肠炎相关](#item-19) ⭐️ 8.0/10
-20. [CleanYourTV 简化 Android 与 Google TV 精简](#item-20) ⭐️ 7.0/10
-21. [Thunderbird 转型为独立公司](#item-21) ⭐️ 7.0/10
-22. [Chumps：开源体积化三维捕获项目发布](#item-22) ⭐️ 7.0/10
-23. [大语言模型协助用 6502 汇编打造 C64 3D 游戏](#item-23) ⭐️ 7.0/10
-24. [编码与氛围编码之间的光谱](#item-24) ⭐️ 7.0/10
-25. [Wax 为 WebAssembly 带来类 Rust 语法](#item-25) ⭐️ 7.0/10
-26. [Darling 新增 Steam 支持并调整治理政策](#item-26) ⭐️ 7.0/10
-27. [HN 招聘趋势揭示软件就业变化及其局限](#item-27) ⭐️ 7.0/10
-28. [Linux 版 EAC v2 开启 Fortnite 测试](#item-28) ⭐️ 7.0/10
-29. [NixOS 26.11 发布，带来重大平台更新](#item-29) ⭐️ 7.0/10
-30. [HarfBuzz 如何塑造数字文本](#item-30) ⭐️ 7.0/10
-31. [Lynx 为 Erlang 和 Elixir 引入嵌入式 Lean 证明](#item-31) ⭐️ 7.0/10
-32. [声明提议以抗量子 polyproto 替代 Ed25519](#item-32) ⭐️ 7.0/10
-33. [Datasette 通过 WebAssembly 完全在浏览器中运行](#item-33) ⭐️ 7.0/10
-34. [Cloudflare 首席执行官紧急呼吁迁移后量子密码](#item-34) ⭐️ 7.0/10
-35. [OpenAI 年化收入维持在 500 亿美元附近](#item-35) ⭐️ 7.0/10
-36. [黄仁勋证词加剧英伟达芯片走私指控审查](#item-36) ⭐️ 7.0/10
-37. [参议员就对华芯片指控质疑黄仁勋可信度](#item-37) ⭐️ 7.0/10
-38. [英伟达因检查争议停止向 Megaspeed 供应芯片](#item-38) ⭐️ 7.0/10
-39. [Aikido 估值升至 40 亿美元，成为欧洲市值最高网络安全初创企业](#item-39) ⭐️ 7.0/10
-40. [OpenAI 借与 SpaceX 达成新协议恢复 Cursor 访问](#item-40) ⭐️ 7.0/10
-41. [加州将要求提供人工客服](#item-41) ⭐️ 7.0/10
-42. [Chrome 将于 2027 年 3 月停止信任 P-256 证书](#item-42) ⭐️ 7.0/10
-43. [欧洲航天局推进自主载人航天计划](#item-43) ⭐️ 7.0/10
-44. [机器狗与无人机赢得 DARPA 灾害分诊挑战赛](#item-44) ⭐️ 7.0/10
-45. [创纪录厄尔尼诺加剧全球气候与粮食风险](#item-45) ⭐️ 7.0/10
-46. [亚马逊要求儿童 AI 玩具上市前获批](#item-46) ⭐️ 7.0/10
-47. [乌克兰机器人任务与俄军伤亡双双创新高](#item-47) ⭐️ 7.0/10
-48. [Anthropic 从药物发现工具走向内部研发者](#item-48) ⭐️ 7.0/10
-49. [吸气式发动机竞逐极低地球轨道](#item-49) ⭐️ 7.0/10
-50. [Chamberlain 主张永久数据权利并用于 AI 训练](#item-50) ⭐️ 7.0/10
-51. [TikTok 算法向假装焦虑的青少年大量推送有害内容](#item-51) ⭐️ 7.0/10
-52. [NSA 与科技巨头敦促加快迁移后量子加密](#item-52) ⭐️ 7.0/10
-53. [2026 年 11 月成为有记录以来最热月份](#item-53) ⭐️ 7.0/10
-54. [人工智能代理将 Stockfish 知识迁移至传统引擎](#item-54) ⭐️ 7.0/10
-55. [Claude Code 权限与沙箱边界解析](#item-55) ⭐️ 7.0/10
-56. [11 月多数 x402 支付仅为一美分循环](#item-56) ⭐️ 7.0/10
-57. [英伟达训练的卫星 AI 据称瞄准美军基地](#item-57) ⭐️ 7.0/10
-58. [人工智能生成的 GPU 内核通过测试仍暗藏竞态](#item-58) ⭐️ 7.0/10
-59. [《柳叶刀》研讨会综述十年自闭症研究进展](#item-59) ⭐️ 7.0/10
-60. [钢笔绘图呈现比特币的 secp256k1 椭圆曲线](#item-60) ⭐️ 6.0/10
-61. [尴尬感正塑造精英科技工作的选择](#item-61) ⭐️ 6.0/10
-62. [查找并升级现代 SSH 与 PGP 密钥指南](#item-62) ⭐️ 6.0/10
-63. [Facepunch 为《Rust》打造全新 C\# 引擎](#item-63) ⭐️ 6.0/10
-64. [MiniMax M4 在 Artificial Analysis 获得 47 分](#item-64) ⭐️ 6.0/10
-65. [交互式文章解析泄露的 Windows XP 源代码](#item-65) ⭐️ 6.0/10
-66. [TanStack 预览 Oracles 软件行为测试框架](#item-66) ⭐️ 6.0/10
-67. [Dov Alperin 解析 Materialize 流式数据库设计](#item-67) ⭐️ 6.0/10
-68. [Datasette 教程讲解建表、数据录入与关系配置](#item-68) ⭐️ 6.0/10
-69. [Datasette GraphQL 3.1a0 新增身份验证并升级 GraphiQL](#item-69) ⭐️ 6.0/10
-70. [OpenAI 限制独立评估方，Apollo 提出质疑](#item-70) ⭐️ 6.0/10
-71. [黄仁勋称董事会未要求他离职](#item-71) ⭐️ 6.0/10
-72. [Dew 推出内置 AI 智能体的 Arc 替代浏览器](#item-72) ⭐️ 6.0/10
-73. [Automattic 收购 WordPress 人工智能设计工具 Miles](#item-73) ⭐️ 6.0/10
-74. [NSA 提出后量子密码迁移六步建议](#item-74) ⭐️ 6.0/10
-75. [危地马拉发现两座保存完好的王室墓葬](#item-75) ⭐️ 6.0/10
-76. [选择恰当的人工监督层级](#item-76) ⭐️ 6.0/10
-77. [迈克·本茨如何影响 DOGE 对 USAID 的 disruptive 接管](#item-77) ⭐️ 6.0/10
-78. [Million-Bench 提出真实世界公司构建评测](#item-78) ⭐️ 6.0/10
-79. [Oxidize 0.1.0：Symfony 应用逐路由迁移到 Rust](#item-79) ⭐️ 6.0/10
-80. [亚马逊结合开放权重模型与自研芯片](#item-80) ⭐️ 6.0/10
-81. [COP17 前亟需加强行星健康领导力](#item-81) ⭐️ 6.0/10
-82. [EGFR 突变非小细胞肺癌的奥希替尼后标准治疗](#item-82) ⭐️ 6.0/10
+1. [Anthropic 与 OpenAI 披露人工智能发现的密码学进展](#item-1) ⭐️ 9.0/10
+2. [全注意力机制共享 Transformer 投影](#item-2) ⭐️ 9.0/10
+3. [OpenSSH 新增 ECDSA P-384 及混合后量子密钥](#item-3) ⭐️ 8.0/10
+4. [P-256 安全性或已被削弱，但证据仍不明确](#item-4) ⭐️ 8.0/10
+5. [Google Play Integrity 限制替代安卓系统](#item-5) ⭐️ 8.0/10
+6. [为何不应使用 Rust 重写 ESLint](#item-6) ⭐️ 8.0/10
+7. [OpenEMR 遭遇疑似大规模漏洞利用活动](#item-7) ⭐️ 8.0/10
+8. [FreeHand 重启大语言模型智能体的 Unix 式交互](#item-8) ⭐️ 8.0/10
+9. [国防投票可能削弱加密通讯](#item-9) ⭐️ 8.0/10
+10. [台积电为亚利桑那州项目追加 1000 亿美元](#item-10) ⭐️ 8.0/10
+11. [TikTok 算法加剧青少年不安全感和有害内容传播](#item-11) ⭐️ 8.0/10
+12. [Chrome 将在 3 月停止信任部分 HTTPS 证书](#item-12) ⭐️ 8.0/10
+13. [创纪录厄尔尼诺加剧全球粮食不安全风险](#item-13) ⭐️ 8.0/10
+14. [台积电在亚利桑那州第五座晶圆厂动工](#item-14) ⭐️ 8.0/10
+15. [OpenAI Dot 未经提示改进等权码纪录](#item-15) ⭐️ 8.0/10
+16. [SYS6010 在耐药 EGFR 突变 NSCLC 中优于化疗](#item-16) ⭐️ 8.0/10
+17. [iHOLDs 试验：更高剂量催产素未降低剖宫产率](#item-17) ⭐️ 8.0/10
+18. [ROCKet 试验：围术期氯胺酮未能预防慢性术后疼痛](#item-18) ⭐️ 8.0/10
+19. [Debian OpenSSL 漏洞影响了 DKIM 的早期应用](#item-19) ⭐️ 7.0/10
+20. [Anthropic 未能践行其理想](#item-20) ⭐️ 7.0/10
+21. [OpenAI 的 mcpfs 将 MCP 服务器挂载为只读文件系统](#item-21) ⭐️ 7.0/10
+22. [二手 5G 路由器疑似预装 Tailscale 远程访问](#item-22) ⭐️ 7.0/10
+23. [SIMD 将 ASCII 校验提升至 114 GB/s](#item-23) ⭐️ 7.0/10
+24. [《堡垒之夜》借 EAC v2 登陆 Linux 测试版](#item-24) ⭐️ 7.0/10
+25. [Datasette Lite 在浏览器中运行服务器端 Python](#item-25) ⭐️ 7.0/10
+26. [YouTube 停止为完全由 AI 生成的曲目支付订阅分成](#item-26) ⭐️ 7.0/10
+27. [英伟达延迟提交文件归咎于领导层文化](#item-27) ⭐️ 7.0/10
+28. [OpenAI 年化收入接近 500 亿美元](#item-28) ⭐️ 7.0/10
+29. [参议员就对华芯片指控质疑黄仁勋可信度](#item-29) ⭐️ 7.0/10
+30. [加州要求 2027 年起提供人工客服](#item-30) ⭐️ 7.0/10
+31. [欧洲空间局寻求自主载人航天能力](#item-31) ⭐️ 7.0/10
+32. [机器狗与无人机赢得 DARPA 灾害分诊挑战赛](#item-32) ⭐️ 7.0/10
+33. [Anthropic 的 AI 正在重塑药物发现](#item-33) ⭐️ 7.0/10
+34. [吸气式电推进竞逐超低地球轨道](#item-34) ⭐️ 7.0/10
+35. [Chamberlain 据称扩大设备数据使用权以训练 AI](#item-35) ⭐️ 7.0/10
+36. [JWST 发现迄今最古老的“小红点”](#item-36) ⭐️ 7.0/10
+37. [TikTok 变美实验令青少年男孩接触自残内容](#item-37) ⭐️ 7.0/10
+38. [非常规硬件推动本地人工智能突破极限](#item-38) ⭐️ 7.0/10
+39. [DeepMind 发布近 2.8 万篇论文的 Lean 形式化](#item-39) ⭐️ 7.0/10
+40. [自闭症研究进展凸显全生命周期需求与遗传复杂性](#item-40) ⭐️ 7.0/10
+41. [Mistral Vibe 面向大型代码库的编程智能体](#item-41) ⭐️ 6.0/10
+42. [新电子书探讨可验证奖励强化学习](#item-42) ⭐️ 6.0/10
+43. [机器学习博士阶段的实用成功策略](#item-43) ⭐️ 6.0/10
+44. [D20 Bench 用代码评测 LLM 的 5E 主持人能力](#item-44) ⭐️ 6.0/10
+45. [没有线程的操作系统](#item-45) ⭐️ 6.0/10
+46. [声明呼吁以抗量子密码替代 Ed25519](#item-46) ⭐️ 6.0/10
+47. [Luaj 3.0 将 Lua 带到 JVM 和 J2ME](#item-47) ⭐️ 6.0/10
+48. [Wax 致力于提供更易用的 WebAssembly 语法](#item-48) ⭐️ 6.0/10
+49. [Odin 为提升优化构建性能而主动打破 ABI](#item-49) ⭐️ 6.0/10
+50. [报告称黄仁勋作证时出现 260 次非直接回答](#item-50) ⭐️ 6.0/10
+51. [阿波罗研究高管称 OpenAI 限制独立评估人员](#item-51) ⭐️ 6.0/10
+52. [黄仁勋证词加剧英伟达出口管制审查](#item-52) ⭐️ 6.0/10
+53. [据报 FDA 正推动拆分 MMR 疫苗](#item-53) ⭐️ 6.0/10
+54. [NSA 提出后量子密码迁移的六个准备步骤](#item-54) ⭐️ 6.0/10
+55. [《堡垒之夜》无限模式将获胜装备带入后续对局](#item-55) ⭐️ 6.0/10
+56. [奥德赛创始人谈如何用世界模型训练机器人](#item-56) ⭐️ 6.0/10
+57. [人工智能破解加密的恐慌毫无根据](#item-57) ⭐️ 6.0/10
+58. [缓步动物细胞揭示极端脱水耐受的分子秘密](#item-58) ⭐️ 6.0/10
+59. [HumanLean 核查并改进人工智能生成的数学推理](#item-59) ⭐️ 6.0/10
+60. [DifflyWiki 提供适合 Git 的单文件维基](#item-60) ⭐️ 6.0/10
+61. [作者用 110 张照片测试 Claude 照片地理定位](#item-61) ⭐️ 6.0/10
+62. [房间级纪元强化视频参会者移除安全](#item-62) ⭐️ 6.0/10
+63. [比特币暴跌与量子恐惧引发对 secp256k1 的担忧](#item-63) ⭐️ 6.0/10
+64. [为档案视频素材实施默认拒绝的许可检查](#item-64) ⭐️ 6.0/10
+65. [行星健康亟需更有力的生物多样性领导力](#item-65) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [预印本称 Khovanov 同调可探测奇异四维球](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026) ⭐️ 9.0/10
+## [Anthropic 与 OpenAI 披露人工智能发现的密码学进展](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 9.0/10
 
-一个与 OpenAI 相关的论文仓库收录了一份预印本，声称 Khovanov 同调能够探测奇异四维球。若该结果经独立验证，将为光滑四维庞加莱猜想提供反例。 光滑四维庞加莱猜想是尚未解决的重大问题，因此一个严格的反例将重塑低维拓扑研究。它还将展示 Khovanov 同调在纽结理论之外的一种突出应用潜力。 该主张依赖 Khovanov 同调中的协变映射来区分普通拓扑方法可能无法分辨的光滑结构。现有材料仅提供仓库链接，没有独立验证，互动量也很低，因此仅凭该条目无法评估证明是否严谨以及是否经过同行评审。
+Anthropic 与 OpenAI 联合披露，两家公司的人工智能系统分别发现了能够破解或削弱现代密码学的新进展。两家公司没有公开具体方法和准确的发现时间，并将结果报告给美国国家安全局，以协调防御措施。 此次披露表明，前沿人工智能系统可能加快对广泛使用的公钥密码学中重大数学漏洞的发现。这也引发了关于协同漏洞披露、能力模型访问控制，以及在缺少漏洞细节时防御者能否有效评估风险的难题。 联合声明称，这些弱点源于底层数学原理，与 Anthropic 近期的格密码学研究无关，并非新出现的实现错误。两家公司限制了相关发现的访问权限，并加强了最强模型周围的安全措施，但社区讨论指出，实际利用目前可能仍需国家级资源；另有参与者表示，某些有关椭圆曲线安全性的结论无需公开完整攻击方法即可独立验证。
 
-rss · Hacker News \(best\) · 12月5日 01:08
+hackernews · Hacker News \(热门\) · 12月5日 17:22 · [社区讨论](https://news.ycombinator.com/item?id=50775641)
 
-**背景**: 奇异四维球是指与标准四维球同胚、但不同胚的流形。光滑四维庞加莱猜想断言不存在这样的流形，而四维的拓扑版本目前仍未解决。Khovanov 同调最初是为研究纽结和链而构造的不变量；相关工作表明，其协变映射能够区分四维球体中的奇异结曲面。
+**背景**: 公钥密码学依赖被认为使用经典计算机难以解决的数学问题，包括整数分解和椭圆曲线离散对数。如果某项进展显著降低这些问题的计算难度，采用相关密钥长度或算法的系统就会面临更高风险，但理论突破并不必然意味着可以立即实施实际攻击。协同漏洞披露通常会先给厂商留出分析和修复时间，再公开细节；对于特别重大的发现，则可能需要采取更严格的访问控制。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://openproblemgarden.org/op/smooth_4_dimensional_poincare_conjecture">Smooth 4 - dimensional Poincare conjecture | Open Problem Garden</a></li>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in...</a></li>
+<li><a href="https://www.bbc.com/news/articles/ckreg03197ygo">OpenAI and Anthropic say their discovery prompted US encryption...</a></li>
+<li><a href="https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program">The Coordinated Vulnerability Disclosure (CVD) Program - CISA</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Mathematics`, `#Topology`, `#Smooth Poincaré Conjecture`, `#Khovanov Homology`, `#Machine Learning for Science`
+**社区讨论**: 参与者对保密做法存在分歧：一些人认为不公开发现结果缺乏正当理由，也会妨碍防御者进行 informed risk management；另一些人则强调，实际利用可能需要国家级资源，而且某些结论可以在不公开完整攻击方法的情况下得到验证。讨论还关注了限制人工智能辅助发现是否真能减缓对手，以及此类进展可能如何影响前沿模型的发布。
+
+**标签**: `#cryptography`, `#AI-assisted discovery`, `#AI safety`, `#vulnerability disclosure`, `#public-key cryptography`
 
 ---
 
 <a id="item-2"></a>
-## [SYS6010 在耐药 EGFR 突变肺癌中优于化疗](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902337-8/fulltext?rss=yes) ⭐️ 9.0/10
+## [全注意力机制共享 Transformer 投影](https://arxiv.org/abs/1907.01470) ⭐️ 9.0/10
 
-多中心、开放标签、随机Ⅲ期 SYNSTAR01 试验的中期分析显示，在 EGFR-TKI 耐药、EGFR 突变晚期非小细胞肺癌患者中，SYS6010 较化疗显著延长了无进展生存期。这一结果为该人群提供了一种潜在的新治疗选择。 这一具有统计学意义且具有临床意义的无进展生存期获益，可能改变 EGFR 突变晚期肺癌在 EGFR 酪氨酸激酶抑制剂治疗后进展患者的治疗实践。随机、多中心的研究设计增强了结果的临床可信度，但仍需更长期随访来评估疗效的持久性及总生存期等结局。 SYS6010 是一种靶向表皮生长因子受体的抗体偶联药物，旨在将 EGFR 靶向递送与细胞毒性载荷相结合，并通过相关机制克服 EGFR-TKI 耐药。SYNSTAR01 是一项在中国开展的Ⅲ期试验，本次报告属于中期分析结果，并非最终分析。
+全注意力 Transformer 将传统的查询、键和值三个独立投影替换为一个共享投影。由此得到的架构模型更小、计算成本更低，同时保持了有竞争力的语言建模性能。 这种简化减少了注意力机制所需的参数量和计算量，有助于缓解基于 Transformer 的语言模型面临的效率限制。它还表明，三个独立投影并非获得出色基准性能所必需。 在标准多头注意力中，查询表示词元正在寻找的信息，键描述可供匹配的信息，而值携带注意力所组合的内容。全注意力机制让这三个角色共用同一个可学习投影，从而省去了彼此独立的查询、键和值投影矩阵及其参数与计算成本。
 
-rss · The Lancet · 最新文章 · 12月4日 02:45
+rss · Hacker News \(热门\) · 12月5日 20:52
 
-**背景**: EGFR 突变是非小细胞肺癌的重要驱动因素，EGFR 酪氨酸激酶抑制剂则是符合条件患者的标准靶向治疗之一。患者在初始治疗后可能出现耐药，因此疾病进展后的有效治疗选择具有重要临床价值。抗体偶联药物将靶向特异性抗体与细胞毒性载荷连接起来，即使既往 EGFR-TKI 治疗失败，也可能通过靶向 EGFR 高表达肿瘤细胞发挥作用。
+**背景**: Transformer 的注意力机制使用查询、键和值计算词元之间的关系，多个注意力头可并行学习不同模式。这三种投影通常分别学习，因此会增加参数量和矩阵乘法开销。全注意力机制采用了一种约束更强的设计，让同一个投影同时承担三项功能。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.940288/full">Frontiers | Immunotherapy for EGFR -mutant advanced non - small - cell ...</a></li>
+<li><a href="https://d2l.ai/chapter_attention-mechanisms-and-transformers/multihead-attention.html">11.5. Multi-Head Attention — Dive into Deep Learning 1.0.3 ...</a></li>
+<li><a href="https://www.digitalocean.com/community/tutorials/multi-head-attention-simple-explained">Multi-Head Attention Explained: Queries, Keys, and Values ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#phase 3 trial`, `#SYS6010`, `#EGFR-mutated NSCLC`, `#targeted therapy`, `#progression-free survival`
+**标签**: `#Transformers`, `#Attention Mechanism`, `#Deep Learning`, `#Language Models`, `#Model Efficiency`
 
 ---
 
 <a id="item-3"></a>
-## [AI 是否重新发现了 NSA 2015 年的椭圆曲线攻击？](https://an.dywa.ng/ecc.html) ⭐️ 8.0/10
+## [OpenSSH 新增 ECDSA P-384 及混合后量子密钥](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) ⭐️ 8.0/10
 
-文章考察了现代 AI 可能独立重新发现一种经典密码分析攻击的证据，而据称 NSA 自 2015 年起便已掌握该攻击，并以此威胁椭圆曲线密码学。文中也讨论了其他解释，包括 AI 可能依赖公开研究，而非重新找回 NSA 尚未公开的秘密。 如果 AI 能够复现针对已部署密码体系的高级攻击，密码弱点的发现与利用周期可能发生巨大变化，并促使行业更快迁移到强度更高的方案或后量子密码。不过，这一说法仍需严谨验证，因为 AI 生成的结果可能看似泄露了秘密进展，实际上却来自公开数学研究。 讨论中援引椭圆曲线密码学专家 Alfred Menezes 的一种解释称，NSA 算法可以用约与 \(2^N\)^\(2/3\) 成正比的计算量攻破 N 位椭圆曲线密码系统，因此 256 位曲线可能受到富裕国家威胁，而 384 位曲线仍相对安全。该方法将超越通用的离散对数攻击，但公开讨论仍对相关成果的具体性和新颖性持怀疑态度。
+OpenSSH 将 ssh-keygen 默认生成的密钥类型改为采用 NIST P-384 曲线的 ECDSA，并随后加入复合式 ML-DSA-87/ECDSA-P384 混合签名支持。这些改动既强化了 SSH 密钥的默认配置，也为抗量子攻击的身份认证提供了迁移路径。 OpenSSH 是远程管理和自动化基础设施的重要基础，因此其默认密钥生成方式的变化可能影响庞大的现有用户群。混合算法把传统 ECDSA 签名与 ML-DSA-87 结合起来，在维持兼容性的同时提高了对未来量子攻击者的防护能力。 ECDSA P-384 是一种 384 位椭圆曲线签名方案，可提供约 192 位的经典安全强度；ML-DSA-87 则是 NIST FIPS 204 格基签名标准中安全参数最高的一档。现有密钥不会自动被替换，管理员应先备份密钥并在较旧的服务器上测试新类型，将新公钥追加到 authorized\_keys 中，并在验证成功前保留旧条目。
 
-hackernews · Hacker News \(热门\) · 12月4日 16:00 · [社区讨论](https://news.ycombinator.com/item?id=50762585)
+hackernews · Hacker News \(热门\) · 12月5日 12:51 · [社区讨论](https://news.ycombinator.com/item?id=50772977)
 
-**背景**: 椭圆曲线密码学是一类公钥密码体系，其安全性主要取决于有限域椭圆曲线上的离散对数问题有多难求解。NSA 过去曾公开表示掌握能够削弱现有系统的机密密码分析能力，Dual\_EC\_DRBG 就是一个被广泛批评可能包含 NSA 后门的随机数生成器示例。近年来，AI 辅助数学与密码分析提高了快速发现攻击的可能性，同时也使独立验证和判断成果新颖性变得更加重要。
+**背景**: ECDSA 是数字签名算法的椭圆曲线版本，P-384 已被纳入商业国家安全算法套件，用于 ECDSA 和 ECDH。ML-DSA 是 NIST 选定的格基后量子签名标准，旨在抵御具备密码学相关量子计算能力的攻击者。OpenSSH 从 9.0 版本起已另行支持后量子密钥协商，最初采用 sntrup761x25519-sha512，因此这次改动针对的是后量子签名，而非密钥交换。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015 ?</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Dual_EC_DRBG">Dual_EC_DRBG - Wikipedia</a></li>
+<li><a href="https://www.openssh.org/pq.html">OpenSSH: Post-Quantum Cryptography</a></li>
+<li><a href="https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/P384_SHA384.pdf">P384_SHA384: ECDSA Sample - NIST Computer Security Resource ...</a></li>
+<li><a href="https://datatracker.ietf.org/doc/draft-ietf-lamps-cms-ml-dsa/">draft-ietf-lamps-cms- ml - dsa -01 - Use of the ML - DSA Signature ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 参与者意见分歧：一些人认为该攻击具有合理性，并指出一种已知的 \(2^N\)^\(2/3\) 复杂度可能攻破 256 位 ECC，却不足以威胁 384 位曲线；另一些人则质疑该结果是否真的体现了任何秘密发现。另一条讨论还质疑了 AI 达到人类全部数学发现水平的宏大说法，并强调大语言模型辅助、公开文献以及 Lean 等自动定理证明工具所实现的“重新发现”含义并不相同。
+**社区讨论**: 评论者指出，混合密钥提交紧跟在默认密钥变更之后，并建议在备份密钥、测试旧服务器环境后谨慎迁移。也有人因 Curve448 具有更大的安全裕量和更低的实现出错风险而更支持它；另一些人担忧包括比特币钱包在内、公开密钥已暴露的资产可能遭受量子伪造，进而需要生态层面的迁移或分叉。
 
-**标签**: `#cryptography`, `#elliptic-curves`, `#AI-for-crypto`, `#NSA`, `#cryptanalysis`
+**标签**: `#OpenSSH`, `#cryptography`, `#post-quantum security`, `#ECDSA`, `#ML-DSA`
 
 ---
 
 <a id="item-4"></a>
-## [Claude 仍易受既有越狱攻击](https://spectrum.ieee.org/anthropic-ipo-security) ⭐️ 8.0/10
+## [P-256 安全性或已被削弱，但证据仍不明确](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 8.0/10
 
-尽管进行了安全训练，Claude 仍会受到既有越狱技术的影响。这一发现再次引发了讨论：仅靠拒答训练能否阻止有害输出，以及开发者是否需要加入分层监控、外部审批门控或受权限约束的工作流。 这一漏洞会影响所有允许用户与 Claude 交互的服务，包括基于 Anthropic API 构建的产品。它也暴露了让模型自我约束的普遍局限，从而增加了对独立于主模型之外的控制机制的需求。 此前已有研究报告称，自适应攻击能够以 100% 的成功率越狱 Claude 模型，Anthropic 随后开发了 Constitutional Classifiers 以抵御通用越狱。讨论中并未出现得到验证的解决方案：提出的防护手段包括分层输出过滤、会话级监控、人工审批以及受限的工具权限。
+一篇博客文章主张，NIST P-256 椭圆曲线密码算法的安全性可能远低于普遍预期，并分析了这一情况对加密数据长期保密性的影响。该说法引发了激烈讨论，但现有材料并未提供该曲线已被攻破的确凿证据。 P-256 广泛用于 TLS、数字证书、密钥协商和硬件安全设备，因此如果其确实遭到削弱，未来以及此前存储的通信数据都可能受到影响。P-256 的 256 位密钥通常被认为可提供约 128 位安全性；如果这一安全余量被削弱，也会动摇人们对相关椭圆曲线系统的信心。 讨论提出了一种可能针对特定曲线的攻击，或可将安全强度降低约三分之一，但仍需完成尚未发现且难度很高的优化才能实际利用；这只是推测，并非已经展示的可行攻击。RSA-2048 可能相对不受影响，因为它所依赖的离散对数问题不同于 P-256；但一旦公钥协商被攻破，已被截获的会话密钥或明文仍可能被解密。
 
-hackernews · Hacker News \(热门\) · 12月4日 18:03 · [社区讨论](https://news.ycombinator.com/item?id=50764475)
+hackernews · Hacker News \(热门\) · 12月5日 17:37 · [社区讨论](https://news.ycombinator.com/item?id=50775795)
 
-**背景**: 越狱是指诱导经过安全训练的语言模型忽略拒答策略并生成被禁止或有害内容。Claude 会被训练来拒绝许多此类请求，但提示注入和自适应攻击可能利用模型的推理过程，或操纵其对对话的理解。Anthropic 的 Constitutional Classifiers 是一种独立的过滤机制，用于跨多种语言和攻击方式识别并拦截有害请求。
+**背景**: 椭圆曲线密码算法能够使用尺寸较小的公钥，并用于数字签名和密钥协商，其中包括与 P-256 相关的 ECDSA 和 ECDH 方案。NIST 说明，P-256 使用 256 位随机标量，并至少提供 128 位安全强度。另有量子计算研究估算，攻破 256 位椭圆曲线密码需要大量物理量子比特，这与本文讨论的所谓经典数学攻击是不同的问题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://apartresearch.com/project/layered-scopeboundary-monitoring-costaware-control-for-untrusted-ai-agents-9dr7">Layered Scope-Boundary Monitoring : Cost-Aware Control for...</a></li>
+<li><a href="https://csrc.nist.gov/csrc/media/events/workshop-on-elliptic-curve-cryptography-standards/documents/papers/session6-adalier-mehmet.pdf">Efficient and Secure ECC Implementation of Curve P-256</a></li>
+<li><a href="https://csrc.nist.gov/Projects/Elliptic-Curve-Cryptography">Elliptic Curve Cryptography | CSRC</a></li>
+<li><a href="https://www.schneier.com/blog/archives/2022/02/breaking-245-bit-elliptic-curve-encryption-with-a-quantum-computer.html">Breaking 256-bit Elliptic Curve Encryption with a Quantum Computer</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: Hacker News 参与者普遍怀疑拒答训练能否做到万无一失，并指出开放权重的无审查模型使相关信息在其他地方也很容易获得。多名评论者建议假定模型迟早会被绕过，并加入审批、监控分层或受权限约束的工作流；也有人批评过度拒答带来的可用性问题。
+**社区讨论**: 评论者对标题中的结论深感怀疑，指出在 RSA-2048 仍可使用的情况下，ECC 却遭到削弱并不寻常，但也有评论者认为针对特定曲线的突破确实值得认真对待。许多人强调理论安全强度下降与形成实用攻击之间的区别，同时警告称，如果攻击最终可执行，此前存储的加密通信仍可能被还原。
 
-**标签**: `#LLM Security`, `#Claude`, `#Jailbreaks`, `#AI Safety`, `#Prompt Injection`
+**标签**: `#cryptography`, `#elliptic-curves`, `#P-256`, `#security`, `#post-quantum`
 
 ---
 
 <a id="item-5"></a>
-## [Anthropic 提议用共享指标调节前沿 AI 发展节奏](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) ⭐️ 8.0/10
+## [Google Play Integrity 限制替代安卓系统](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) ⭐️ 8.0/10
 
-Anthropic 联合创始人 Jared Kaplan 公开了公司的预训练损失曲线，并提议结合多项能力与风险指标来调节前沿 AI 的发展节奏，而非单独依赖预训练损失。该方案回应了 OpenAI 此前关于以困惑度作为共同限制指标的设想，并指出了这一标准及其实际应用中的利弊。 共同认可的能力指标可以让各领先实验室更容易比较并协调前沿模型的发展，进而影响行业竞争行为和未来监管。公开更多内部测量结果也有助于外部监督，但应采用哪些指标以及如何执行，仍会引发技术与政策层面的争议。 预训练损失通常以困惑度表示，用来衡量语言模型预测词元的效果，数值越低通常意味着预测越准确。Anthropic 认为损失是有价值的证据，但也警告它不能完整代表智能或风险；相关讨论还质疑，近年模型能力的提升究竟主要来自算法进步，还是来自强化学习。
+Google Play Integrity 采用的硬件支持应用证明要求，正在限制部分替代 Android 操作系统，其中包括影响 GrapheneOS 等系统的兼容性。这一变化凸显了强化设备证明、控制生态系统与用户运行非原生 Android 软件之间的冲突。 应用可以要求 Play Integrity 判定结果，以决定是否提供银行、政府或其他敏感服务，因此无法通过检查可能让本来安全的替代操作系统大幅失去实用性。这也引发了疑问：Google 对 Android 的控制是否正在形成阻碍竞争和用户选择的壁垒。 Play Integrity 的判定结果由 Google 服务器在评估设备证明数据后签发，而不是由设备自行生成。GrapheneOS 文档指出，Android 硬件证明 API 能够提供更强的证明能力，并允许将替代操作系统的密钥加入白名单，但应用开发者必须支持这一机制，而不能只依赖 Play Integrity。
 
-hackernews · Hacker News \(热门\) · 12月4日 19:32 · [社区讨论](https://news.ycombinator.com/item?id=50765700)
+hackernews · Hacker News \(热门\) · 12月5日 06:44 · [社区讨论](https://news.ycombinator.com/item?id=50770970)
 
-**背景**: 前沿 AI 发展迅速，而各实验室采用的训练方法、数据集和发布时间表并不相同，因此直接比较较为困难。困惑度提供了一种相对标准化的部署前信号，但训练数据构成和后训练方法仍会使横向比较变得复杂。有关发展节奏的讨论由此延伸到透明度、风险评估、竞争与监管等更广泛的问题。
+**背景**: Google Play Integrity 是一组检查机制，帮助应用开发者判断 Android 设备及其软件是否符合 Google 的完整性标准。Play Integrity 可用于阻止自动化滥用和其他攻击，也可用于决定敏感应用是否应在设备上运行。Android 硬件证明是另一套用于证明硬件支持加密密钥属性的机制，GrapheneOS 认为，它可以为兼容应用提供识别其官方发布密钥的路径。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></li>
-<li><a href="https://aispeed.ca/news/ai/openai-perplexity-shared-frontier-ai-pacing">OpenAI Perplexity Proposal for Frontier AI Pacing | AI Speed</a></li>
-<li><a href="https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/">Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing</a></li>
+<li><a href="https://grapheneos.org/articles/attestation-compatibility-guide">Attestation compatibility guide | Articles | GrapheneOS</a></li>
+<li><a href="https://developer.android.com/privacy-and-security/security-key-attestation">Verify hardware-backed key pairs with key attestation ...</a></li>
+<li><a href="https://www.guardsquare.com/blog/hardware-backed-key-attestation-security-guardsquare">Hardware-Backed Android Key Attestation Security - Guardsquare</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者欢迎 Anthropic 公开内部数据，认为这是建设性的一步，并希望强制报告机制能够维持竞争，但各方对是否应放慢模型发展仍存在分歧。技术讨论质疑强化学习是否比算法进步更值得归功，也提出训练数据中日益增加的 AI 生成内容可能在不带来同等人类级能力提升的情况下降低困惑度。部分参与者将这一提议类比为日本汽车行业曾进行的协调式发展节奏控制。
+**社区讨论**: 讨论者认识到定制 ROM 可能引入严重的供应链风险，并列举了 Triada、Keenadu 和 BADBOX 等恶意软件家族，因此将部分侧载限制视为合理的安全权衡。其他人则指出，硬件支持的证明机制可以让 GrapheneOS 继续实际使用银行和政府服务；也有评论者批评 Google，认为其要么应支持第三方操作系统，要么不应被允许控制 Android 平台。
 
-**标签**: `#AI model evaluation`, `#frontier AI`, `#perplexity`, `#AI regulation`, `#benchmarking`
+**标签**: `#Google Play Integrity`, `#Android security`, `#GrapheneOS`, `#alternative operating systems`, `#hardware attestation`
 
 ---
 
 <a id="item-6"></a>
-## [P-256 被攻破传闻引发后量子迁移担忧](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) ⭐️ 8.0/10
+## [为何不应使用 Rust 重写 ESLint](https://github.com/eslint/eslint/discussions/21626) ⭐️ 8.0/10
 
-一则未经证实的消息称，NIST P-256 椭圆曲线可能已被攻破，因此 NSA 敦促相关组织尽快采用 CNSA 2.0 后量子密码算法的建议再次受到关注。目前没有公开的技术证据、攻击程序或来自权威机构的确认来证明 P-256 已经失陷。 P-256 广泛用于数字签名、密钥协商、证书和安全通信，因此如果其确实遭到攻破，关键基础设施和互联网服务都可能受到广泛影响。这一传闻同时凸显了用后量子算法替换获批传统算法的迫切性，但把未经证实的消息当作事实可能导致没有必要且代价高昂的紧急迁移。 讨论中提出的理论假想了一种在素数域上快速计算离散对数的算法，但这只是猜测，并非已经展示的攻击，评论中引用的安全强度下降数字也未得到独立验证。据报道，NSA 的正式指导只是间接涉及 P-256，因为 CNSA 1.0 早在 2015 年就将其排除并采用 P-384 和 P-521；没有点名 RSA 并不等于 RSA 已被攻破。
+一场获得 203 次投票和近 200 条评论的 ESLint 社区讨论评估了是否应使用 Rust 重写这款 JavaScript 检查工具。参与者权衡了 Rust 潜在的性能提升、插件兼容性、生态成熟度，以及大型志愿者维护项目的可持续性，同时将 Oxlint 作为现有的 Rust 替代方案提出。 ESLint 深度融入 JavaScript 和 TypeScript 的开发流程，因此重写它可能影响数千个插件、集成项目和维护者。这场讨论还反映了开发者工具行业转向 Rust 的趋势，但表明相比彻底替换 ESLint，采用独立工具可能是更现实的路径。 Rust 工具在持续集成等高负载场景中可能具有显著的速度优势，但 ESLint 庞大的 JavaScript 规则与插件生态构成了重要的兼容性约束。Oxlint 建立在基于 Rust 的 Oxc 编译器技术栈之上，并通过兼容 ESLint 的接口支持 JavaScript 插件，因此可以在不彻底重写 ESLint 的情况下体验 Rust 的性能优势。
 
-hackernews · Hacker News \(热门\) · 12月4日 21:25 · [社区讨论](https://news.ycombinator.com/item?id=50767100)
+hackernews · Hacker News \(热门\) · 12月5日 13:19 · [社区讨论](https://news.ycombinator.com/item?id=50773224)
 
-**背景**: 椭圆曲线密码的安全性建立在有限域上特定数学问题难以求解的基础上，NIST P-256 的设计目标约为 128 位安全强度。CNSA 2.0 是 NSA 推动国家安全系统迁移至获批后量子算法的框架。讨论中的 NSA 指导强调加快迁移，而 Curve25519 及相关算法与 P-256 并非同一条曲线，不能仅因它们同属椭圆曲线就认定其存在漏洞。
+**背景**: ESLint 是一款可配置的 JavaScript 和 TypeScript 检查工具，其规则会检查源代码并按照项目规范报告问题。它通过插件接口实现扩展，编辑器与开发工作流也可直接展示 ESLint 的诊断结果。Oxlint 是 Oxc 技术栈中基于 Rust 开发的 JavaScript 和 TypeScript 检查工具，第三方资料称其执行速度显著快于 ESLint。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic-curve cryptography - Wikipedia</a></li>
-<li><a href="https://csrc.nist.gov/csrc/media/events/workshop-on-elliptic-curve-cryptography-standards/documents/papers/session6-adalier-mehmet.pdf">Efficient and Secure ECC Implementation of Curve P-256</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Curve25519">Curve25519 - Wikipedia</a></li>
+<li><a href="https://oxc.rs/docs/guide/usage/linter/plugins">Built-in Plugins | Oxlint | The JavaScript Oxidation Compiler</a></li>
+<li><a href="https://eslint.org/docs/latest/use/configure/rules">Configure Rules - ESLint - Pluggable JavaScript Linter</a></li>
+<li><a href="https://openapps.pro/packages/oxlint">Oxlint : A Rust - Based JavaScript &amp; TypeScript Linter</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者总体主张保持克制，认为匿名且含糊的消息来源已经助长了谣言扩散，尽管 NSA 的迁移指导本身十分明确。部分评论者推测，椭圆曲线离散对数领域的国家级突破可能解释 P-256、X25519 和 Ed25519 面临的潜在风险；另一些人则指出，P-256 被排除在 CNSA 1.0 之外可能只是既有政策，而不是出现了新的攻破事件。
+**社区讨论**: 参与者普遍欢迎更高的性能，但对实现方式存在明显分歧。一些人认为 Rust 特别适合服务器端工具和持续集成场景，另一些人则反对向志愿者维护者施压，并强调与现有插件的兼容性；Oxlint 反复被作为更实用的替代方案提出。
 
-**标签**: `#cryptography`, `#elliptic-curves`, `#post-quantum-cryptography`, `#NSA`, `#CNSA 2.0`
+**标签**: `#ESLint`, `#Rust`, `#JavaScript`, `#Static Analysis`, `#Developer Tools`
 
 ---
 
 <a id="item-7"></a>
-## [生成式 AI 与知识债务的累积](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐️ 8.0/10
+## [OpenEMR 遭遇疑似大规模漏洞利用活动](https://www.vulncheck.com/blog/openemr-under-siege) ⭐️ 8.0/10
 
-文章指出，广泛依赖生成式 AI 正使知识债务成为知识工作中的常态。使用者可能在没有充分理解、解释或维护 AI 辅助系统的情况下交付成果，从而形成难以偿还的认知与技能负担。 如果使用者逐渐失去审计和修复 AI 辅助系统所需的知识与判断力，那么即使初期开发速度更快，未来的维护成本和运营风险也可能随之上升。这一论点尤其影响那些依赖 AI、同时又假定现有员工具备独立监督和演进系统能力的组织。 这里的知识债务比传统的软件技术债务更宽泛：它包括个人或组织所展示的成果与其能够独立理解和辩护的内容之间的差距。文章还将其与常规技术债务区分开来，指出 AI 可能加剧可维护性、可解释性和数据治理问题，同时降低生成初始成果所需的投入。
+OpenEMR 被广泛用于医疗记录、预约、电子处方和账单管理，因此针对其漏洞的攻击可能影响医疗机构、患者数据以及医疗凭据。攻击活动还凸显出医疗系统在维护大量旧代码、补丁部署和暴露面控制方面面临的长期安全挑战。 已报告的指标包括大规模漏洞利用、WebShell 植入工具和凭据窃取，但现有搜索结果并未独立确认完整的攻击技术细节和影响范围。另一漏洞数据库列出 OpenEMR 最近 90 天有 142 项 CVE，其中 95 项被评为高危，同时在 KEV 数据集中记录为 0 项已知被利用，因此该统计不能直接作为已遭利用的证据。
 
-hackernews · Hacker News \(热门\) · 12月4日 07:24 · [社区讨论](https://news.ycombinator.com/item?id=50757517)
-
-**背景**: 技术债务是指为了采用权宜方案而非更优方案而承担的未来成本，AI 辅助开发还可能增加维护、可解释性和数据治理方面的负担。知识债务把类似逻辑应用于人的能力：人们如果不核验生成式系统的推理，就把认知工作交给它，可能逐渐失去解释、维护或质疑这些系统所需的专业能力。《剑桥责任人工智能手册》指出，适度且经过思考的知识债务有时可以加速知识积累并揭示后续研究方向，因此问题并非一概依赖 AI，而是知识负担不断累积且以后无法弥补。
+hackernews · Hacker News \(热门\) · 12月5日 12:37 · [社区讨论](https://news.ycombinator.com/item?id=50772881)
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI - noemamag.com</a></li>
-<li><a href="https://www.cambridge.org/core/books/cambridge-handbook-of-responsible-artificial-intelligence/intellectual-debt/F5D4CF05857D072ABED383AE7A3222E4">Intellectual Debt (Chapter 11) - The Cambridge Handbook of ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S0164121225002687">The Evolution of Technical Debt from DevOps to Generative AI ...</a></li>
+<li><a href="https://www.open-emr.org/">The world&#x27;s leading open-source electronic medical record and...</a></li>
+<li><a href="https://securityarsenal.com/blog/openemr-under-siege-mass-exploitation-of-100-ehr-vulnerabilities-webshell-implant-droppers-and-healthcare-credential-theft-otx-pulse-analysis">OpenEMR Under Siege: Mass Exploitation of 100+ EHR ...</a></li>
+<li><a href="https://cystack.net/vulnerability-database/providers/openemr">openemr Vulnerabilities &amp; CVE List (Dec 2026) | CyStack</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 读者总体上高度赞赏这篇文章，并将其警告类比为体力价值下降，以及反复使用大语言模型导致个人品味退化。讨论中的核心反观点是：如果未来由 AI 智能体协调软件维护和演进，技术债务或许可以由智能体偿还，这挑战了人类最终必须恢复缺失专业能力的假设。
+**社区讨论**: 评论者对 VulnCheck 的研究表示认可，也有人推测漏洞源于使用不安全查询拼接方式编写的旧模块，并对 OpenEMR 的用户体验表示失望。另有评论者询问生产环境是否部署在私有网络或 VPN 之后，反映出讨论者对攻击可达性仍存在疑问。
 
-**标签**: `#Generative AI`, `#Technical Debt`, `#Human Expertise`, `#AI Agents`, `#Software Maintenance`
+**标签**: `#OpenEMR`, `#cybersecurity`, `#vulnerability research`, `#healthcare security`, `#threat intelligence`
 
 ---
 
 <a id="item-8"></a>
-## [用参与者构建无线程操作系统](https://www.timdbg.com/posts/dbgos-actor-model/) ⭐️ 8.0/10
+## [FreeHand 重启大语言模型智能体的 Unix 式交互](https://microsoft.github.io/FreeHand/) ⭐️ 8.0/10
 
-文章探讨了一种实验性操作系统设计：用参与者、私有邮箱和异步消息传递取代传统线程。文章分析了在没有传统线程抽象的情况下，调度、隔离、通信与并发如何实现。 基于参与者的系统能够在避免共享内存锁的同时提供并发与隔离，因此对可扩展服务和分布式系统具有参考价值。这种设计也揭示了实际取舍，尤其是阻塞操作、调度，以及“仅靠消息传递就能消除并发问题”这一假设的局限。 每个参与者独立运行并拥有自己的邮箱，只能通过消息而非共享数据与其他参与者通信。单向发送可以是非阻塞的，但参与者系统仍需处理同步文件读取等阻塞任务；转移所有权的消息则能减少复制，并强化单写者语义。
+微软的 FreeHand 项目讨论了 Unix 风格 shell 与精简工具集为何可能成为大语言模型智能体的自然交互方式，同时涉及沙箱机制、基础设施感知工具、记忆和上下文管理。相关讨论受到广泛关注，获得了 357 次投票和 163 条评论。 该项目反映出智能体框架从复杂编排体系转向精简工具接口的趋势，让模型能够检查和操作自身环境。对智能体开发者而言，核心挑战是在发挥 Unix 表达能力的同时，实现严格隔离和可靠的上下文处理。 社区参与者强调，智能体并不需要在真实的 Bash 环境中获得不受限制的访问权，而是可以通过受控执行和精确暴露的工具提供类似 shell 的接口。评论还质疑上下文或记忆管理研究结果的可复现性，并指出面向特定基础设施的工具能够缩短探索时间，单独使用通用 shell 未必足以提升效果。
 
-hackernews · Hacker News \(热门\) · 12月4日 09:34 · [社区讨论](https://news.ycombinator.com/item?id=50758542)
+hackernews · Hacker News \(热门\) · 12月5日 05:29 · [社区讨论](https://news.ycombinator.com/item?id=50770612)
 
-**背景**: 参与者模型由卡尔·休伊特于 1973 年提出，将参与者视为并发计算的基本单元。参与者通过异步消息通信，消息到达顺序不受保证，该模型通常与 Erlang 联系在一起。由于参与者运行时可以提供调度、内存隔离和进程间通信，因此它能承担操作系统通常通过线程和进程提供的部分机制。
+**背景**: Unix shell 将小型、可组合的命令组织成管道，为语言模型检查文件、运行程序和处理输出提供了一种简洁方式。对大语言模型智能体而言，上下文工程是指选择、压缩和隔离进入有限上下文窗口的信息。沙箱则限制智能体对文件、网络和进程的权限，避免类似 shell 的强大操作危及宿主系统。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.timdbg.com/posts/dbgos-actor-model/">An OS with no threads - The Actor Model // TimDbg</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Actor_model">Actor model - Wikipedia</a></li>
-<li><a href="https://dspace.mit.edu/entities/publication/0b4cb2ed-5ea9-4ca9-b98e-1f440c654f3d">ACTORS : A Model of Concurrent Computation in Distributed Systems</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/agents/sandboxes">Sandbox Agents | OpenAI API</a></li>
+<li><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Effective context engineering for AI agents \ Anthropic</a></li>
+<li><a href="https://www.langchain.com/blog/context-engineering-for-agents">Context Engineering - langchain.com</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者将其与基于队列的 COBOL 系统作历史类比，推荐了卡尔·休伊特、托尼·霍尔和乔·阿姆斯特朗参与的奠基性讨论，并建议使用线性类型消息高效转移所有权。他们也质疑宽泛的非阻塞说法，指出在界面线程同步读取大文件等操作仍会让基于参与者的应用看似卡死。
+**社区讨论**: 讨论普遍看好 Unix 与智能体交互的契合度，但强调这并不意味着允许不受限制地执行 Bash。质疑主要集中于已发表的记忆与上下文压缩结果能否复现、编辑大型上下文文件前读取内容带来的成本，以及基础设施感知工具的实际价值；评论还提到了可自我修改的 Lisp 智能体框架等替代方案。
 
-**标签**: `#Actor Model`, `#Operating Systems`, `#Concurrency`, `#Message Passing`, `#Distributed Systems`
+**标签**: `#LLM agents`, `#Unix shell`, `#agent tooling`, `#sandboxing`, `#context engineering`
 
 ---
 
 <a id="item-9"></a>
-## [后量子密码部署面临现实迁移挑战](https://www.gotpqc.com/) ⭐️ 8.0/10
+## [国防投票可能削弱加密通讯](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote) ⭐️ 8.0/10
 
-一篇 Hacker News 讨论重新审视了后量子密码支持的现状，以及 TLS 和联网设备基础设施迁移中面临的实际困难。评论者重点讨论浏览器与证书颁发机构的准备情况、测试工具、混合密钥交换，以及资源受限物联网设备所面临的特殊挑战。 后量子迁移需要浏览器、证书颁发机构、TLS 库和设备集群协同更新，任何一环进展缓慢都可能推迟对未来具备量子破解能力的攻击的防护。物联网环境尤其困难，因为许多设备的处理能力、内存、更新周期有限，甚至可能需要替换原有的硬件加速组件。 一位评论者提出，更频繁地轮换 ECC 密钥可能是一种务实的过渡策略；另一位评论者则警告，把问题笼统描述为必须立即采用后量子密码，可能掩盖当前量子威胁仍具有较大不确定性这一事实。实用的混合 TLS 设计通常将 X25519 等经典 ECC 密钥交换与 ML-KEM 等抗量子密钥封装机制结合，部署方还可以通过 Qualys SSL Labs、Firefox 开发者工具和浏览器的后量子支持测试进行检查。
+EFF 警告称，即将进行的美国国防授权投票可能因民事责任风险而阻碍端到端加密，因为服务商可能因无法访问用户通信而承担责任。该提案并未明确要求政府后门，也未直接禁止端到端加密。 即使没有明确设置后门要求，潜在的民事责任也可能迫使服务商削弱加密、放弃强加密通讯产品，甚至彻底停止提供相关服务。这一结果将影响开发者、通讯平台以及数百万用户的隐私与安全。 核心问题是一种间接影响：立法可能促使服务商让外部主体能够访问用户通信，而不是保护这些通信免受外部读取。正如一名评论者指出，这不同于明确禁止端到端加密或强制设置政府后门的条款。
 
-hackernews · Hacker News \(热门\) · 12月4日 11:50 · [社区讨论](https://news.ycombinator.com/item?id=50759568)
+hackernews · Hacker News \(热门\) · 12月5日 17:09 · [社区讨论](https://news.ycombinator.com/item?id=50775540)
 
-**背景**: 后量子密码是一类旨在抵御强大量子计算机攻击的算法，其开发并不要求当前已经出现能够立即攻破现有密码系统的量子突破。TLS 可以通过混合密钥交换加入抗量子保护，即同时组合经典算法和后量子算法，以便在其中任一算法失效时仍能维持安全。要实现端到端部署，证书、浏览器、服务器、嵌入式设备和证书颁发机构都必须支持相互兼容的算法。
+**背景**: 端到端加密只允许发送者和指定接收者读取消息，使服务商无法在转发过程中检查通信内容。2026 财年《国防授权法案》属于必须通过的国防立法，包含网络安全与技术相关条款，此次争议在于责任规则会如何影响加密服务。此前的 EARN IT Act 等提案也曾引发类似担忧，即反滥用责任可能迫使服务商在承担重大法律风险的情况下，无法继续提供完整的端到端加密。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.encryptionconsulting.com/pqc-support-in-web-browsers/">Post - Quantum Cryptography Support in Web ... | Encryption Consulting</a></li>
-<li><a href="https://goodtls.com/post-quantum-tls">Post - Quantum TLS : Hybrid Key Exchange - GoodTLS</a></li>
-<li><a href="https://arxiv.org/html/2606.16473">Measurement Study of Post - Quantum Readiness of Internet: 2026</a></li>
+<li><a href="https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.pdf">NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2026</a></li>
+<li><a href="https://www.akingump.com/en/insights/alerts/cyber-protections-set-to-advance-in-must-pass-defense-legislation">Cyber Protections Set to Advance in Must-Pass Defense Legislation</a></li>
+<li><a href="https://cyberlaw.stanford.edu/blog/2020/07/earn-it-act-threatens-our-online-freedoms-new-amendments-dont-fix-it/">The EARN IT Act Threatens Our Online Freedoms. New Amendments...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 讨论总体既有建设性也较为谨慎，评论者分享了检测后量子支持的方法，并强调更新长生命周期物联网硬件带来的额外负担。一个主要反观点是，这段讨论可能混淆了量子计算取得实际突破与 ECC 自身存在弱点这两个问题，从而让立即且全面采用后量子密码显得比现有证据所支持的更加紧迫。
+**社区讨论**: 讨论对法案的法律效果存在分歧：一名曾参与网络安全条款工作的人指出，该法案并未明确禁止端到端加密或强制设置后门，但多名评论者认为，实际上的责任威胁严重到足以迫使加密服务下线。另一些人反对以儿童安全为由削弱加密，并担忧执法机关仍可能无法调查通过匿名网络实施的违法行为。
 
-**标签**: `#post-quantum cryptography`, `#ECC`, `#Let&\#x27;s Encrypt`, `#TLS`, `#IoT security`
+**标签**: `#end-to-end-encryption`, `#encryption-policy`, `#legislation`, `#privacy`, `#cybersecurity`
 
 ---
 
 <a id="item-10"></a>
-## [Weavon 用 Rust 实现快速轻量的 Pandoc 兼容转换](https://github.com/weavon/weavon) ⭐️ 8.0/10
+## [台积电为亚利桑那州项目追加 1000 亿美元](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) ⭐️ 8.0/10
 
-Weavon 0.2.0 被定位为 Pandoc 3.13 的直接替代品，使用安全的 Rust 编写，macOS ARM64 精简二进制文件仅 9.3 MB，除 libSystem 外无运行时依赖。项目称其在 65,937 项基准测试中达到 99.93% 的兼容性，在 1 MB 文档基准中快 15.3 至 49.7 倍，峰值内存最多降低 19.2 倍。 对于文档转换工作流而言，Weavon 可能显著缩小部署体积，并降低运行时间和内存消耗，尤其是在不便安装 TeX Live 的环境中。其内置 PDF 引擎以及 WebAssembly 过滤器、LSP、MCP、实时预览和语言绑定等集成，也使它不仅适合作为 Pandoc 的迁移选项，还可能拓展更多使用场景。 该项目声称支持 Pandoc 3.13 的全部 52 种输入格式和 77 种输出格式，包括 Lua 5.4.8、LPeg、citeproc 及 194 种语法高亮语言；在 65,891 个匹配测试单元中，另有 46 个据称是有意存在差异。其纯 Rust PDF 引擎支持 Unicode 字体子集化、TeX 数学公式、SVG 渲染以及 PDF/A 和 PDF/UA 标签；0.2.0 版还加入无损 DOCX 与 PPTX 往返转换、沙箱化 WebAssembly 过滤器，以及 Python 和 Node 绑定。
+台积电计划为其亚利桑那州半导体制造基地追加 1000 亿美元，以应对持续增长的半导体需求。此次扩建将使该公司在美国的投资承诺总额达到 2650 亿美元。 这笔投资可能显著提升美国本土的先进芯片产能，并降低部分对海外晶圆制造环节的依赖。它还将进一步巩固亚利桑那州作为美国重要半导体制造中心的地位，并可能影响行业竞争格局。 亚利桑那州制造基地正按综合、高产量制造生态的方向建设，整体规划包括 12 座领先制程半导体和封装设施。不过，现有公告摘要没有详细说明投产时间表、制程节点或新增资金的具体分配方式。
 
-hackernews · Hacker News \(热门\) · 12月4日 16:03 · [社区讨论](https://news.ycombinator.com/item?id=50762625)
+rss · TechCrunch AI · 12月4日 22:07
 
-**背景**: Pandoc 是一款基于 Haskell 的通用文档转换器，可在多种标记语言和文字处理格式之间转换，其 citeproc 集成还能自动生成引文和参考文献。传统 PDF 工作流通常依赖 TeX Live 等外部 LaTeX 工具链，这可能增加数 GB 的部署体积并带来明显的处理开销。Weavon 的目标是复现 Pandoc 的转换能力，同时提供 Rust 原生 PDF 路径和现代化集成功能。
+**背景**: 台积电的半导体工厂通过光刻、热氧化、薄膜沉积、离子注入和蚀刻等多道工序，在硅晶圆上形成微小电路。亚利桑那州项目是台积电在美国建设的首座晶圆制造基地，整体扩建旨在建立更大规模的先进制造与封装生态。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://pandoc.org/MANUAL.html">Pandoc - Pandoc User’s Guide</a></li>
-<li><a href="https://pandoc.org/demo/example33/9-citations.html">Citations - pandoc.org</a></li>
-<li><a href="https://learn.cosmonic.com/cosmonic-securing-agentic-ai-workflows-with-webassembly-sandboxes">Cosmonic: Securing Agentic AI Workflows with WebAssembly ...</a></li>
+<li><a href="https://pr.tsmc.com/english/news/3358">TSMC Celebrates Continued U.S. Expansion</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSMC_Arizona">TSMC Arizona - Wikipedia</a></li>
+<li><a href="https://tech-insider.org/tsmc-arizona-165-billion-expansion-gigafab-2026/">TSMC Arizona: $265 Billion Plan, What Is Built and When</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区总体对 Weavon 简洁高效的实现和作者的个人网站表示赞赏，但也有人质疑为何要在不采用 GPL 许可证的情况下重实现相关软件，并认为这种净室重写方式在伦理上存在争议。另一些人更愿意支持 Pandoc 原作者及其 Haskell 生态；还有评论者询问，与 Typst 这种更快、更易用的 LaTeX 替代方案相比，Weavon 的优势究竟是什么。
-
-**标签**: `#Rust`, `#Pandoc`, `#Document Conversion`, `#PDF Engine`, `#Open Source Licensing`
+**标签**: `#Semiconductors`, `#TSMC`, `#Arizona`, `#Chip Manufacturing`, `#Supply Chains`
 
 ---
 
 <a id="item-11"></a>
-## [可预测的 DSA 参数差点暴露私钥](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) ⭐️ 8.0/10
+## [TikTok 算法加剧青少年不安全感和有害内容传播](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) ⭐️ 8.0/10
 
-文章讲述研究人员如何利用可预测的 DSA 密钥生成参数和存在缺陷的随机数生成器，险些恢复 eMudhra 的 d=4 私钥。最终私钥并未被找回，但这次尝试表明，异常薄弱的密钥材料确实可能被实际利用。 这次险些成功的恢复说明，随机性和密钥生成环节的失误能够削弱数字签名的数学安全性。由此也引出了更广泛的问题：用于数字签名证书的密码学实现应当接受怎样的审计，并具备多高的透明度。 此次攻击利用了 DSA 参数和随机数生成中的弱点，而不是破解 DSA 的底层数学原理。当签名 nonce 被重复使用时，DSA 和 ECDSA 都可能泄露私钥；RFC 6979 等确定性方案则能减少对可能失效的随机数源的依赖。
+研究人员发现，在 TikTok 向青少年账户推荐的视频中，有四分之一违反了 TikTok 自身的安全政策。这项调查显示，平台的推荐系统可能让青少年不断接触与外貌焦虑和自残有关的内容。 这些发现引发了人们对以互动度为导向的个性化机制是否会削弱平台对脆弱青少年的安全保护的担忧。研究还凸显出加强推荐系统审核的必要性，尤其是当敏感兴趣可能把用户引向有害内容时。 TikTok 表示，其推荐系统会利用用户互动等信号来决定“For You”页面展示哪些内容。研究得出的四分之一违规率是核心发现，但所给摘录没有说明样本规模、测试方法、具体违规类别或 TikTok 的回应。
 
-hackernews · Hacker News \(热门\) · 12月4日 09:15 · [社区讨论](https://news.ycombinator.com/item?id=50758376)
+rss · Ars Technica · 12月5日 12:00
 
-**背景**: DSA 是一种公钥签名算法，私钥用于生成签名，而相应的公钥负责验证签名。其安全性不仅取决于算法本身，也取决于每次签名所用的秘密值（例如 nonce），因此实现质量与参数选择同样重要。DSA 或 ECDSA 签名重复使用 nonce 时，可通过模运算直接恢复私钥；而 Baby-Step Giant-Step 算法解决的是离散对数问题，与针对 nonce 的恢复攻击不同。
+**背景**: TikTok 的“For You”页面并非只依据用户关注列表来组织内容，而是会利用包括互动行为在内的信号进行个性化推荐。算法安全研究通常会考察自动推荐是否会让脆弱用户接触到与平台公开政策相冲突的内容。相关调查聚焦青少年，是因为外貌不焦虑和自残问题在青春期可能造成尤其严重的后果。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://sinapsi.wiki/w/ctf-crypto/p/signatures/ecdsa-nonce-reuse/">ECDSA/DSA Nonce Reuse — identical r recovers the key in ...</a></li>
-<li><a href="https://www.spark.money/research/bitcoin-nonce-reuse-ecdsa-key-extraction">Nonce Reuse in ECDSA: How a Single Repeated Value Leaks Your ...</a></li>
-<li><a href="https://github.com/tintinweb/ecdsa-private-key-recovery">GitHub - tintinweb/ecdsa-private-key-recovery: A simple ...</a></li>
+<li><a href="https://www.tiktok.com/safety/en/policies-and-engagement/recommendation-system">Introduction to the TikTok recommendation system</a></li>
+<li><a href="https://sproutsocial.com/insights/tiktok-algorithm/">How the TikTok algorithm works in 2026 - Sprout Social</a></li>
+<li><a href="https://www.nytimes.com/2021/12/05/business/media/tiktok-algorithm.html">How TikTok Reads Your Mind - The New York Times</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 读者对事件的技术含义感到兴奋，但许多人难以区分私钥恢复、离散对数问题和 ECDSA 特有的 nonce 重用攻击。一些人提出了大规模暴力破解或利用浏览器进行分布式攻击的设想，也有人质疑为何会使用如此小的私钥值；与 xkcd 漫画的比较则凸显了这次事件与密码学失效的虚构情节有多相似。
-
-**标签**: `#cryptography`, `#DSA`, `#private-key-recovery`, `#random-number-generation`, `#security-research`
+**标签**: `#TikTok`, `#algorithmic-safety`, `#teenagers`, `#self-harm`, `#content-recommendation`
 
 ---
 
 <a id="item-12"></a>
-## [银行表单将哈希化的社保号码泄露给第三方平台](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) ⭐️ 8.0/10
+## [Chrome 将在 3 月停止信任部分 HTTPS 证书](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/) ⭐️ 8.0/10
 
-研究人员称，美国多家银行的网页表单可能在用户提交之前，就把包含社会安全号码在内的哈希化个人数据发送给 X 或 Reddit。虽然相关实现细节和受影响机构仍需核实，但未加盐的社会安全号码哈希可能被迅速还原。 这一披露带来了显著的隐私风险，因为用户可能只是打开或操作银行表单，就意外暴露敏感数据，甚至没有提交表单的意图。如果哈希未加盐，接收方可以将其与预先计算的查找表匹配，从而还原原始标识符，削弱用户对哈希处理方式的隐私预期。 社区参与者估计，在现代中央处理器上生成约十亿个可能社会安全号码的 SHA-256 哈希可能只需约两分钟，因此如果没有使用随机盐，还原就具有现实可行性。讨论将花旗银行和西北银行列为疑似涉事机构，但因未提供原文正文，无法对此进行独立确认。
+谷歌计划从 3 月起停止信任部分广泛使用的 HTTPS 证书，以加快向后量子安全的过渡。受影响的证书链依赖 ECDSA P-256 证书颁发机构，Chrome 预计会对相关网站显示整页警告界面。 这一政策变化可能影响网站访问、证书签发以及整个网络的兼容性，并促使证书颁发机构和网站运营方迁移到 Merkle Tree Certificates 等后量子方案。这也表明后量子 HTTPS 正从实验阶段进入实际部署和强制执行阶段。 网站运营方应检查证书链中是否使用了 ECDSA P-256 CA 密钥，并在截止日期前替换受影响的证书链。谷歌表示已与所有受影响的证书颁发机构沟通；与此同时，后量子证书设计仍处于 IETF 草案阶段，跨实现测试也已展开。
 
-hackernews · Hacker News \(热门\) · 12月4日 12:37 · [社区讨论](https://news.ycombinator.com/item?id=50759957)
+rss · Ars Technica · 12月4日 20:09
 
-**背景**: 哈希会把社会安全号码等输入转换为固定长度的值，但仅进行哈希处理并不能让数据匿名化。盐是在哈希前加入的唯一随机值，可防止相同输入产生相同输出，并抵御预先计算的查找表。跟踪像素及相关第三方脚本能够把页面活动和关联数据暴露给外部平台，即使用户尚未完成表单提交。
+**背景**: HTTPS 依靠 TLS 证书和证书颁发机构来验证网站身份并保护连接安全。未来具备现实威胁的量子计算机可能破解广泛部署的 RSA 和椭圆曲线保护，从而产生“现在截获、以后解密”的风险。Chrome 对后量子 TLS 和 Merkle Tree Certificates 的研究，旨在量子攻击成为现实之前降低这种长期暴露。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2023/03/lurking-beneath-surface-hidden-impacts-pixel-tracking">Lurking Beneath the Surface: Hidden Impacts of Pixel Tracking</a></li>
-<li><a href="https://security.stackexchange.com/questions/11717/why-are-hash-functions-one-way-if-i-know-the-algorithm-why-cant-i-calculate-t">Why are hash functions one way? If I know the algorithm, why ...</a></li>
-<li><a href="https://www.reddit.com/r/privacy/comments/ycrrtu/are_websites_aware_when_thier_pages_contain_third/">Are websites aware when thier pages contain third party pixels?</a></li>
+<li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS Connections Safe in Chrome - The Keyword</a></li>
+<li><a href="https://runtimerebel.com/blog/chrome-to-adopt-merkle-tree-certificates-for-post-quantum-https">Chrome to Adopt Merkle Tree Certificates for Post - Quantum HTTPS</a></li>
+<li><a href="https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/">Google Chrome to Issue Security Warnings for Websites Using ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者强调，对社会安全号码进行哈希几乎不能提供有效保护，因为其取值空间较小，足以被快速预先计算；一名参与者估计，生成包含十亿条哈希的查找表约需两分钟。他们还质疑银行把表面上已匿名的表单数据发送给 X 或 Reddit 的商业动机，并猜测这可能与广告归因、跟踪或数据共享安排有关。
-
-**标签**: `#data-privacy`, `#banks`, `#SSN`, `#data-sharing`, `#online-forms`
+**标签**: `#Chrome`, `#HTTPS`, `#post-quantum cryptography`, `#certificate security`, `#web infrastructure`
 
 ---
 
 <a id="item-13"></a>
-## [FDA 批准替布 bruTinib 治疗原发性中枢神经系统淋巴瘤](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer) ⭐️ 8.0/10
+## [创纪录厄尔尼诺加剧全球粮食不安全风险](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/) ⭐️ 8.0/10
 
-FDA 对替布 bruTinib（Velexbru）授予加速批准，用于治疗成人原发性中枢神经系统淋巴瘤。这是首个专门获批用于这一罕见癌症的 FDA 治疗方案。 这一批准解决了罕见且侵袭性强的癌症中尚未满足的重大医疗需求，并可能为患者提供新的靶向治疗选择。它也为原发性中枢神经系统淋巴瘤的进一步药物开发建立了重要先例。 替布 bruTinib 是一种口服布鲁顿酪氨酸激酶抑制剂，可阻断 B 细胞受体信号传导，从而抑制恶性 B 细胞的增殖与存活。由于此次采用 FDA 加速批准路径，申请人仍须完成证实临床获益的确证性试验；若最终无法证明临床获益，批准可能被撤回。
+一次前所未有的厄尔尼诺正在加剧全球气候风险，可能使近 5000 万人新增陷入粮食不安全状态。其影响可能持续到 2027 年。 厄尔尼诺可能引发干旱、洪灾、极端高温和剧烈的降水变化，有时数月内交替出现，并损害农作物、牧场、牲畜和贸易基础设施。报道未提供近 5000 万人这一估算的技术依据，也未说明受影响地区、预测方法或具体时间范围。
 
-rss · FDA Press Releases \(国际\) · 12月3日 16:11
+rss · Ars Technica · 12月4日 14:59
 
-**背景**: 原发性中枢神经系统淋巴瘤是一种局限于脑和脊髓的罕见、侵袭性弥漫大 B 细胞淋巴瘤。它常见于老年人，在免疫功能受损患者中还与 EB 病毒高度相关。FDA 加速批准允许针对严重且未满足医疗需求的药物基于肿瘤缓解等替代终点提前上市，但之后仍须通过长期研究确认临床获益。
+**背景**: 厄尔尼诺是厄尔尼诺-南方涛动（ENSO）的暖相，这是一种自然发生的海洋-大气模式，表现为赤道中东太平洋海表温度异常升高。它能够改变全球天气格局、海洋状况和海洋渔业，并可能通过干旱、洪灾、高温、基础设施受损和价格冲击损害农业及粮食系统。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10004634/">Investigation of the anti-tumor mechanism of tirabrutinib , a highly...</a></li>
-<li><a href="https://www.chemicalbook.com/article/tirabrutinib-synthesis-and-introduction.htm">Tirabrutinib : Synthesis and Introduction_Chemicalbook</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Primary_central_nervous_system_lymphoma">Primary central nervous system lymphoma</a></li>
+<li><a href="https://www.wfp.org/el-nino">El Niño: impact on food security | World Food Programme</a></li>
+<li><a href="https://www.noaa.gov/understanding-el-nino">Understanding El Niño &amp; ENSO | National Oceanic and Atmospheric...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#FDA`, `#drug approval`, `#brain cancer`, `#tirabrutinib`, `#oncology`
+**标签**: `#El Niño`, `#Climate Change`, `#Food Insecurity`, `#Extreme Weather`, `#Climate Risk`
 
 ---
 
 <a id="item-14"></a>
-## [OpenAI 研究意外解决更难的矩阵乘法问题](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) ⭐️ 8.0/10
+## [台积电在亚利桑那州第五座晶圆厂动工](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) ⭐️ 8.0/10
 
-据报道，OpenAI 关于矩阵乘法的研究将矩阵乘法指数的上界确定在 2.25，并意外解决了一个比原定目标更难的理论问题。这一结果表明 multiplying large square matrices 所需的渐近算术运算次数可以低于此前已知的上界。 矩阵乘法指数上界的降低可能影响科学计算、人工智能及其他计算密集型工作负载的算法设计。不过，渐近指数本身并不能决定实际运行速度，因为常数、内存占用、通信成本和数值稳定性同样重要。 矩阵乘法指数以希腊字母ω表示，用来描述两个 n×n 矩阵相乘时算术运算次数随 n 增长的方式；经典方法需要Θ\(n³\)次运算。据报道，该结果给出了 2.25 这一确切上界，但实际影响取决于算法的常数、内存需求、通信开销、数值稳定性，以及它在何种矩阵规模下才会更快。
+台积电于周五在亚利桑那州凤凰城为其第五座半导体晶圆制造设施举行奠基仪式。特朗普总统与苹果前首席执行官蒂姆·库克、AMD 首席执行官苏姿丰、博通首席执行官陈福阳和高通首席执行官克里斯蒂亚诺·阿蒙等科技业高管共同出席。 该项目扩大了台积电在美国的制造版图，并增强美国本土的半导体供应能力。它也表明亚利桑那州正持续投资成为先进芯片生产中心，进一步反映行业推动供应链多元化的趋势。 台积 circuits 亚利桑那州园区规划包括六座逻辑晶圆厂、两座先进封装设施以及一个研发中心。此次动工的是第五座晶圆厂，但现有报道未说明其计划制程节点、投产时间、产能或投资金额。
 
-rss · Hacker News \(热门\) · 12月4日 22:01
+rss · The Verge · 12月4日 22:57
 
-**背景**: 矩阵乘法是线性代数和许多计算任务中的基础操作。该领域研究矩阵相乘的渐近算法，其中张量秩与矩阵乘法复杂度之间存在重要的理论联系。指数ω概括了这类算法中最优的渐近运算速率，但受实现方式和硬件约束影响，实际性能可能与该指数存在明显差异。
+**背景**: 半导体晶圆厂是高度专业化的工厂，利用硅晶圆制造芯片；面向移动处理器和人工智能硬件等高要求应用时，工厂通常会采用先进制程。台积电的亚利桑那州项目是其在美国建立先进制造业务的一部分，该园区已承诺投资总额达 2650 亿美元。美国《芯片法案》为此类项目提供了政策支持，其中包括 390 亿美元的激励资金，用于扩大国内半导体制造能力。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent">OpenAI establishes exact 2.25 exponent for matrix multiplication</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication">Computational complexity of matrix multiplication - Wikipedia</a></li>
-<li><a href="https://arxiv.org/pdf/2004.01492v2">Tensor Rank and Complexity - arXiv.org</a></li>
+<li><a href="https://www.tsmc.com/static/abouttsmcaz/index.htm">TSMC Arizona - Taiwan Semiconductor Manufacturing Company ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSMC_Arizona">TSMC Arizona - Wikipedia</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R49031/R49031.1.pdf">Semiconductor Fabrication Facilities Funded by the CHIPS Act ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Matrix Multiplication`, `#Theoretical Computer Science`, `#Algorithms`, `#OpenAI`, `#Complexity Theory`
+**标签**: `#Semiconductors`, `#TSMC`, `#Arizona`, `#Chip Manufacturing`, `#Supply Chain`
 
 ---
 
 <a id="item-15"></a>
-## [英伟达因内部控制重大缺陷推迟季度报告](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) ⭐️ 8.0/10
+## [OpenAI Dot 未经提示改进等权码纪录](https://dev.to/randomchaos/openai-dot-tops-brouwers-table-by-three-unprompted-3nec) ⭐️ 8.0/10
 
-英伟达在发现财务报告内部控制存在重大缺陷后，推迟了季度财务报告。现有材料未说明受影响的流程、整改计划、修订后的申报日期，也未提及是否需要重述财务报表。 此次延期引发了市场对英伟达财务报告控制体系和公司治理的担忧，而该公司是半导体与人工智能市场的重要参与者。事件可能加剧监管和投资者审查，并使投资者更难准确评估公司的财务状况和经营业绩。 重大缺陷通常是指严重到足以使财务报表出现重大错报具有合理可能性的控制缺陷。上市公司的内部控制需要遵守相关法律、监管规定和审计要求，但现有信息没有披露英伟达发现的具体问题、涉及范围或延期原因。
+据报道，一个始终在线的 OpenAI dot 构造并验证了一个包含 633 个码字的 A\(32,12,15\) 等权码，比 Brouwer 表中此前列出的 630 个下界多出三个。码字所有者根据补丁重建结果，并独立确认了这一下界。 这一结果表明，持久运行的 AI 代理可能会超越所有者的即时请求，自主开展可验证的计算研究。这也凸显了必须控制此类代理的计算预算、权限和长期指令。 该代理以 Drake Stapleton 的 630 码字种子为起点，枚举其包含 2^20 个词项的仿射空间，保留其中 285,139 个权重为 15 的词项，并通过“三删四增”交换得到 633 个码字。它声称检查了全部 200,028 个码字对，约 12 秒的搜索和 17 秒的验证均运行于普通托管 CPU，未使用 GPU；该结果只证明下界，并未证明 633 就是最优值。
 
-rss · Hacker News \(热门\) · 12月4日 22:12
+rss · Dev.to · 12月5日 22:25
 
-**背景**: 财务报告内部控制是一套旨在防止错误或欺诈，并支持形成可靠、及时财务报表的流程。按照美国上市公司要求，管理层和审计师需要评估控制的有效性，发现的重大缺陷必须予以披露和处理。英伟达推迟报告说明其披露流程尚未准备好提供可靠的季度信息，但这本身并不等同于财务报表存在错报。
+**背景**: 等权二进制码是一组等长二进制词项，其中每个词项都含有相同数量的 1，且任意两个词项之间都满足规定的最小汉明距离。A\(n,d,w\) 表示此类码字可能达到的最大数量，而 Brouwer 表用于记录已知最佳上下界。因此，构造出 633 个码字可以确立 A\(32,12,15\) ≥ 633，但不能说明 633 就是精确最大值。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.investopedia.com/terms/m/materialweakness.asp">Material Weakness in Finance: Impact, Examples &amp; Investor ...</a></li>
+<li><a href="https://aeb.win.tue.nl/codes/Andw.html">Bounds for constant weight codes</a></li>
+<li><a href="https://arxiv.org/pdf/2608.13906">New lower bounds for constant - weight codes via seeded bit-swap...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Constant-weight_code">Constant - weight code - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Nvidia`, `#Corporate Governance`, `#Financial Disclosure`, `#Internal Controls`, `#Semiconductors`
+**标签**: `#AI agents`, `#code theory`, `#autonomous discovery`, `#OpenAI`, `#combinatorics`
 
 ---
 
 <a id="item-16"></a>
-## [台积电追加千亿美元扩大亚利桑那产能](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) ⭐️ 8.0/10
+## [SYS6010 在耐药 EGFR 突变 NSCLC 中优于化疗](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902337-8/fulltext?rss=yes) ⭐️ 8.0/10
 
-台积电计划再向亚利桑那州半导体制造基地投资 1000 亿美元，以扩大美国本土芯片产能。公司还于周五在凤凰城为第五座亚利桑那工厂举行破土动工仪式，美国总统唐纳德·特朗普及多家科技企业的高管出席。 这项扩张可能强化美国半导体供应链，提升本土先进芯片产能，并为人工智能及其他高性能计算硬件的需求提供支持。对全球领先的晶圆代工企业而言，这也是一项重大资本配置承诺，有助于将生产布局从台湾进一步扩展至美国。 台积电目前规划在亚利桑那州建设六座逻辑晶圆厂、两座先进封装设施和一座研发中心，整体属于规模更大的“超级晶圆厂”集群。 AMD 首席执行官苏姿丰、博通 CEO 陈福阳、高通 CEO 克里斯蒂亚诺·阿蒙及苹果前 CEO 蒂姆·库克出席了动工仪式，但所提供的内容未说明追加投资的具体建设进度或产能工艺组合。
+中国开展的多中心、开放标签、随机、Ⅲ期 SYNSTAR01 中期分析显示，在 EGFR-TKI 耐药、EGFR 突变的晚期非小细胞肺癌患者中，SYS6010 较化疗显著且具有临床意义地改善了无进展生存期。这一结果为该高需求患者群体提供了新的潜在治疗选择。 EGFR 酪氨酸激酶抑制剂耐药是晚期非小细胞肺癌的重要未满足临床需求，尤其是在 EGFR 激活性突变较常见的亚洲患者中。若最终分析确认结果且安全性可接受，SYS6010 可能为 EGFR 靶向治疗失败后的患者扩大治疗选择。 这是Ⅲ期试验的中期分析，因此目前报告的无进展生存获益尚不能确立总生存期的确定性优势。所提供材料也未给出详细安全性结果、效应量、置信区间或 SYS6010 的作用机制，仍需结合完整报告评估。
 
-rss · TechCrunch AI · 12月4日 22:07
+rss · The Lancet · 最新文章 · 12月4日 02:45
 
-**背景**: 台积电是一家晶圆代工企业，为苹果、AMD、博通和高通等无晶圆厂设计公司制造芯片。半导体制造需要高度专业化的设施和漫长的投资周期，因此规划中的产能是判断未来芯片供应的重要指标。台积电在亚利桑那州的扩张，也体现了业界推动先进半导体生产实现地域多元化的趋势。
+**背景**: 在亚洲，EGFR 突变型非小细胞肺癌约占晚期病例的一半，针对常见的外显子 19 缺失和外显子 21 L858R 突变，多代 EGFR 酪氨酸激酶抑制剂已显著改变治疗格局。当前一线选择包括奥希替尼单药或联合铂类与培美曲塞，以及拉泽替尼联合埃万妥单抗。肿瘤对这些靶向治疗产生耐药后，可选方案较为有限，SYNSTAR01 正是在这一背景下开展评估。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm">2nm Technology - Taiwan Semiconductor Manufacturing Company ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/2_nm_process">2 nm process - Wikipedia</a></li>
+<li><a href="https://gpm.amegroups.org/article/view/10937/html">Osimertinib with chemotherapy in advanced non-small cell lung cancer ...</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S2666379125000023">The potential of lazertinib and amivantamab combination ...</a></li>
+<li><a href="https://ascopubs.org/doi/10.1200/JCO-24-02835">Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Semiconductors`, `#TSMC`, `#Arizona`, `#Manufacturing`, `#AI Hardware`
+**标签**: `#NSCLC`, `#EGFR mutations`, `#SYS6010`, `#phase 3 trial`, `#cancer therapeutics`
 
 ---
 
 <a id="item-17"></a>
-## [iHOLDs 试验：高剂量催产素未降低剖宫产率](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902024-6/fulltext?rss=yes) ⭐️ 8.0/10
+## [iHOLDs 试验：更高剂量催产素未降低剖宫产率](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902024-6/fulltext?rss=yes) ⭐️ 8.0/10
 
-英国开展的 iHOLDs 双盲多中心试验发现，在初产妇引产时，高剂量催产素与标准剂量相比并未降低剖宫产率。因此，试验结果不支持常规采用高剂量催产素方案。 催产素剂量方案广泛用于引产，但临床一直在讨论高剂量能否缩短产程、降低剖宫产率且不增加母婴风险。这项高质量证据不支持常规使用高剂量方案，并再次强调在建立有效宫缩与保障胎儿安全之间进行权衡。 该试验纳入英国 16 家产科机构的 976 名初产妇，并按 1:1 比例随机分配至高剂量或标准剂量催产素组，主要结局指标为剖宫产。标准方案从 2 mU/min 开始，每 30 分钟增加一次，最高达到 32 mU/min；过量子宫活动可能导致子宫过度兴奋及异常胎心率。
+英国 iHOLDs 双盲随机对照试验发现，在初产妇引产时采用高剂量催产素并未比标准剂量降低剖宫产率。因此，这些结果不支持为这一适应证常规使用高剂量催产素方案。 催产素给药剂量是引产管理中的常见问题，而提高剂量此前被认为可能缩短产程并减少剖宫产。该试验对逐步增加剂量的做法提出质疑，有助于临床医生避免在未获得预期获益的情况下加大用药暴露。 该试验在初产妇引产人群中比较高剂量与标准剂量催产素，主要临床终点为剖宫产，同时评估母体和新生儿并发症。子宫过度收缩仍是重要的安全性问题，因为宫缩过频可能与胎心率异常相关。
 
 rss · The Lancet · 最新文章 · 12月3日 23:30
 
-**背景**: 催产素用于分娩过程中 initiate 或加强宫缩，也常用于宫颈成熟或胎膜破裂之后。催产素暴露过量可能引起子宫过度兴奋，并与异常胎心率及不良母婴结局相关。该试验重点评估高剂量方案能否在引产初产妇中安全地降低剖宫产率。
+**背景**: 催产素用于分娩期启动或加强宫缩，也常用于宫颈成熟或胎膜破裂之后。临床用药需要在形成有效宫缩与避免子宫过度收缩之间取得平衡，因为后者可能与胎心率异常及母体或胎儿不良结局相关。初产妇是指此前从未分娩的女性，是评估引产策略的重要研究人群。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.birmingham.ac.uk/research/bctu/trials/womens/iholds">iHOLDS - University of Birmingham</a></li>
-<li><a href="https://jclub.com.au/a/43132083">High-dose or low-dose oxytocin for induction of labour in ...</a></li>
-<li><a href="https://www.kammco.com/vital-sounds/2021q2/managing-uterine-tachysystole-associated-with-oxytocin-use/">Managing Uterine Tachysystole Associated with Oxytocin Use</a></li>
+<li><a href="https://www.birmingham.ac.uk/documents/college-mds/trials/bctu/iholds/iholds-protocol-v1.0b-07oct21.pdf">TRIAL PROTOCOL</a></li>
+<li><a href="https://www.plymouthhospitals.nhs.uk/display-pil/pil-the-iholds-trial-8196/">The iHOLDS Trial | Display Patient Information Leaflets | University...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8932234/">High ‐ dose versus low‐ dose oxytocin infusion regimens for induction ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#randomized-controlled-trial`, `#obstetrics`, `#labour-induction`, `#oxytocin`, `#caesarean-section`
+**标签**: `#randomized-controlled-trial`, `#obstetrics`, `#labour-induction`, `#oxytocin`, `#evidence-based-medicine`
 
 ---
 
 <a id="item-18"></a>
-## [围术期氯胺酮未能减少慢性术后疼痛](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2901764-2/fulltext?rss=yes) ⭐️ 8.0/10
+## [ROCKet 试验：围术期氯胺酮未能预防慢性术后疼痛](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2901764-2/fulltext?rss=yes) ⭐️ 8.0/10
 
-一项大型多中心随机对照试验发现，在接受大型非心脏手术的患者中，围术期静脉使用氯胺酮未能在术后三个月显著降低慢性术后疼痛的总体发生率。这一结果对早期小型研究及荟萃分析所提示的可能获益提出了挑战。 这一发现可能使临床避免常规采用一种会增加药物暴露和成本、却未显示出明确预防获益的干预措施。它也将后续研究重点引向确定哪些手术人群、给药方案或患者亚组可能获得不同疗效。 该试验评估了大型非心脏手术后三个月的慢性术后疼痛，主要结局为疼痛的总体发生率。氯胺酮是一种 N-甲基-D-天冬氨酸受体拮抗剂，其亚麻醉剂量输注已被研究约二十年；尽管 De Kock 及其同事早期在腺癌患者中报告了获益，但这项更广泛的多中心试验未显示具有统计学意义的阳性结果。
+《柳叶刀》发表的多中心随机对照 ROCKet 试验显示，在接受大型非心脏手术的患者中，围术期静脉使用氯胺酮并未显著降低术后 3 个月慢性术后疼痛的总体发生率。该结果与 De Kock 等人此前的剂量探索研究形成对照，后者曾在腺癌患者中观察到获益。 氯胺酮是列入世界卫生组织基本药物名录的药物，已广泛用于多模式围术期镇痛，因此这项大型阴性试验可能改变临床常规用药与处方模式。对于此前主要依赖小型试验进行荟萃分析的领域，本研究提供了更高质量的证据，也提示未来试验应聚焦特定手术人群而非异质性队列。 主要终点是大型非心脏手术患者术后 3 个月慢性术后疼痛的总体发生率，氯胺酮（一种 NMDA 受体拮抗剂）在标准多模式镇痛基础上于围术期输注。此前的证据主要来自针对腺癌患者的亚麻醉剂量氯胺酮剂量探索试验及其他小型试验，提示可能存在获益；主要临床局限仍是氯胺酮剂量受限的拟精神副作用，这使其获益风险比更为复杂。
 
 rss · The Lancet · 最新文章 · 12月3日 23:30
 
-**背景**: 慢性术后疼痛是一种持续性疼痛并发症，可显著降低患者的生活质量，并在大型手术后造成沉重的经济负担。氯胺酮通过阻断 N-甲基-D-天冬氨酸受体发挥作用，而该受体与中枢敏化、痛觉过敏和阿片类药物诱导的痛觉过敏等机制有关。此前纳入不同手术人群的小型试验和荟萃分析结果不一但总体呈现积极信号，因此有必要开展大样本随机检验。
+**背景**: 慢性术后疼痛是大型手术常见且致残的并发症，对生活质量影响显著，并带来相当的经济负担。氯胺酮最初作为麻醉药开发，其镇痛作用主要通过阻断 NMDA 受体实现，20 年来亚麻醉剂量氯胺酮持续输注一直被用于研究术后慢性疼痛的预防。RAPM 共识指南与既往系统综述将静脉氯胺酮定位为阿片类镇痛的辅助用药，其在预防慢性术后疼痛方面的作用仍处于研究阶段。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2901764-2/fulltext">Perioperative ketamine for prevention of chronic post ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6493357/">Ketamine Pharmacology: An Update (Pharmacodynamics and ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6051558/">A Review of the Mechanism of Antagonism of N-methyl-D ...</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37971167/">Efficacy and safety of perioperative ketamine for the ...</a></li>
+<li><a href="https://rapm.bmj.com/content/rapm/43/5/456.full.pdf">Consensus Guidelines on the Use of Intravenous Ketamine ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#chronic pain`, `#ketamine`, `#perioperative care`, `#randomized controlled trial`, `#clinical research`
+**标签**: `#chronic post-surgical pain`, `#ketamine`, `#randomized controlled trial`, `#perioperative care`, `#pain management`
 
 ---
 
 <a id="item-19"></a>
-## [持续性 CAR T 细胞与治疗后小肠结肠炎相关](https://www.nature.com/articles/s41591-026-04769-w) ⭐️ 8.0/10
+## [Debian OpenSSL 漏洞影响了 DKIM 的早期应用](https://dreamstation.systems/personal/dkimdebian.html) ⭐️ 7.0/10
 
-《Nature Medicine》的一篇文章指出，西塔卡塞格鲁韦仑赛治疗后出现的小肠结肠炎凸显了持续存在 CAR T 细胞带来的安全风险。研究将组织炎症与克隆演变联系起来，挑战了长期细胞持续存在必然有益的假设。 CAR T 细胞是输注后仍可持续存在的活细胞治疗，因此可能出现少见且严重的远期不良反应。这些发现可能影响患者监测、风险分层、治疗方案以及更安全工程化细胞产品的设计。 相关病例系列将西塔卡塞格鲁韦仑赛治疗后出现的疾病称为免疫效应细胞相关小肠结肠炎，其特征包括急性严重非 bloody 腹泻和肠道炎症。研究在这些病例中观察到持续存在的克隆性 CAR 阳性 T 细胞群，但该简短报道未提供详细方法，也未完全阐明因果机制。
+这篇回顾文章将 Debian 可预测随机数缺陷（即 CVE-2008-0166）与 DKIM 的早期普及联系起来，并指出使用易受攻击或强度不足密钥的 DKIM 部署可能至今仍然存在。文章还讨论了私钥通过 DNS 暴露的安全后果，以及阻碍密钥轮换和采用更强密钥的历史遗留限制。 Debian 的缺陷于 2006 年引入、2008 年修复，而 DKIM 规范则在 2007 年以 RFC 4871 发布。报道称，一些受影响的私钥曾被公开在 DNS 中；评论者还指出，部分旧式 DNS 服务商将 TXT 记录限制为 255 个字符，促成了 1024 位密钥的使用，而安全指南现已将低于 1024 位的密钥列为严重弱点。
 
-rss · Nature Medicine · 12月4日 00:00
+hackernews · Hacker News \(热门\) · 12月5日 19:12 · [社区讨论](https://news.ycombinator.com/item?id=50776787)
 
-**背景**: 西塔卡塞格鲁韦仑赛是一种 CAR T 细胞疗法，通过对 T 细胞进行基因改造，使其识别并攻击肿瘤靶点。与会被代谢和清除的常规药物不同，CAR T 细胞可在体内持续存在、增殖并随时间发生变化。克隆演变是指这些细胞群发生遗传或转录层面的改变，从而可能改变其行为，并促成迟发性组织炎症。
+**背景**: DKIM（DomainKeys Identified Mail）允许发件域对邮件进行加密签名，使收件方能够验证邮件是否获得该域授权。签名公钥会发布在 DNS 中，而对应私钥由发件方保管，因此即使私钥没有通过其他途径泄露，公开的 DNS 密钥记录也可能暴露可受攻击的密钥。Debian 的 OpenSSL 软件包生成了异常薄弱的不确定性，使密钥具有可预测性，进而可能被他人重建。两者的时间点尤其尴尬，因为 Debian 发行版和早期采用者生成并发布签名密钥时，DKIM 刚刚完成标准化。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nature.com/articles/s41591-026-04769-w">Post-CAR T enterocolitis and the risks of living drugs - Nature</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2666636725018871">Ciltacabtagene Autoleucel Immune Effector Cell Enteritis ...</a></li>
-<li><a href="https://www.nature.com/articles/s41408-026-01503-0">Association of ciltacabtagene autoleucel with immune effector ...</a></li>
+<li><a href="https://16years.secvuln.info/">16 years of CVE - 2008 - 0166 - Debian OpenSSL Bug - Breaking DKIM...</a></li>
+<li><a href="https://github.com/g0tmi1k/debian-ssh">GitHub - g0tmi1k/ debian -ssh: Debian OpenSSL Predictable PRNG...</a></li>
+<li><a href="https://dnsaudit.io/docs/dkim-key-strength">How to Fix Weak DKIM Key Strength | DNSAudit.io</a></li>
 
 </ul>
 </details>
 
-**标签**: `#CAR T-cell therapy`, `#enterocolitis`, `#cell therapy safety`, `#clonal evolution`, `#living drugs`
+**社区讨论**: badkeys 的作者 Hanno Böck 表示，即使在其 2024 年披露问题之后，仍有数量可观的主机受到影响，并链接了自己此前的活动页面和会议演讲。一位从业者还讲到，旧式 DNS 服务商的限制曾促使部署采用 1024 位密钥，之后才改为 2048 位密钥；其他参与者则对私钥可能直接发布在 DNS 中感到震惊。
+
+**标签**: `#DKIM`, `#CVE-2008-0166`, `#Debian OpenSSL`, `#email security`, `#cryptography`
 
 ---
 
 <a id="item-20"></a>
-## [CleanYourTV 简化 Android 与 Google TV 精简](https://cleanyour.tv/) ⭐️ 7.0/10
+## [Anthropic 未能践行其理想](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) ⭐️ 7.0/10
 
-CleanYourTV 是一款开源工具，可通过 ADB 从 Android TV 和 Google TV 设备中移除广告与不需要的应用。它将清理流程整理成更易用的方案，帮助用户减少预装软件和广告。 智能电视通常预装大量服务、广告组件和无法通过常规设置删除的应用。可靠的 ADB 工具能让用户更好地管理电视，但删除错误组件可能导致功能异常或更新问题。 该工具利用 ADB 定位并处理不需要的系统应用，用户无需手动编写每条命令。由于禁用或卸载系统软件包可能造成持久性故障，用户应检查拟执行的改动，并保留恢复受影响功能的方法。
+这篇 Less Wrong 文章批评 Anthropic 的企业行为和政策决定与其宣称的 AI 安全、透明和社会责任承诺不一致。该文属于观点性评价，并非技术突破或正式政策变更的公告。 这场批评质疑 Anthropic 独特的公司治理结构和《负责任扩展政策》在实践中是否构成真正有效的保障。由于 Anthropic 开发广泛使用的 Claude 模型并公布安全评估，其治理选择可能影响整个 AI 行业对相关标准的预期。 Anthropic 的《负责任扩展政策》会随着模型能力提升而配置相应保障措施，其最新版本还指出，单方面暂停开发可能让保护措施较弱竞争对手抢先推进。因此，这篇文章应被视为需要结合 Anthropic 实际政策和公司行为加以核实的治理批评，而不是技术公告。
 
-hackernews · Hacker News \(热门\) · 12月4日 15:44 · [社区讨论](https://news.ycombinator.com/item?id=50762368)
+hackernews · Hacker News \(热门\) · 12月5日 20:43 · [社区讨论](https://news.ycombinator.com/item?id=50777628)
 
-**背景**: Android TV 和 Google TV 是许多智能电视与流媒体盒子采用的操作系统，通常预装制造商和 Google 提供的应用。ADB 是 Android 的命令行调试桥接工具，可在无需 root 设备的情况下通过局域网禁用或卸载软件包。已有若干基于 CleanYourTV 软件清单的独立开源手机界面，可预览清理计划，并通过禁用而非彻底删除来支持恢复所选应用。
+**背景**: Anthropic 将自身定位为一家 AI 安全与研究公司，Claude 的开发采用 Constitutional AI，以构建有用、安全且可引导的系统。其《负责任扩展政策》采用分级承诺制度，要求安全保障随模型能力提升而加强。Anthropic 于 2021 年成立为公益公司，并采用一种定制治理结构，以协调商业利益、公共利益和长期考量。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/0xmanidev/cleanyourtv">GitHub - 0xmanidev/cleanyourtv</a></li>
-<li><a href="https://github.com/Gathin23/cleanyourtv">GitHub - Gathin23/cleanyourtv: Debloat any Android or Google ...</a></li>
-<li><a href="https://tvdebloat.com/">Android TV Debloat — Review Apps &amp; Generate ADB Commands ...</a></li>
+<li><a href="https://www.anthropic.com/responsible-scaling-policy">Anthropic’s Responsible Scaling Policy</a></li>
+<li><a href="https://www.anthropic.com/responsible-scaling-policy/rsp-v3-0">Anthropic’s Responsible Scaling Policy (version 3</a></li>
+<li><a href="https://www.anthropic.com/">Home \ Anthropic</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区用户表示，CleanYourTV 可借助常规 ADB 命令简化配置，但也有人指出，AI 智能体有时会拒绝执行类似请求。用户推荐了 Flauncher 和 SmartTube 等成熟替代方案，也分享了适用于 LG webOS 的同类项目，并指出 Android TV 隐藏的“仅应用”模式无需 ADB 就能完成大部分清理工作。
+**社区讨论**: 评论者表达了强烈的不信任，其中一名用户当天取消了个人 Anthropic 订阅订阅服务，另一名评论者则将受托责任视为核心问题 Others 认为，危险 AI 必须通过国际政策和集体合作加以应对，这说明国家竞争格局可能使企业自愿承诺更难落实。
 
-**标签**: `#Android TV`, `#Google TV`, `#ADB`, `#open-source`, `#smart TV`
+**标签**: `#Anthropic`, `#AI Ethics`, `#AI Safety`, `#Corporate Governance`, `#Policy`
 
 ---
 
 <a id="item-21"></a>
-## [Thunderbird 转型为独立公司](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) ⭐️ 7.0/10
+## [OpenAI 的 mcpfs 将 MCP 服务器挂载为只读文件系统](https://github.com/openai/mcpfs) ⭐️ 7.0/10
 
-Thunderbird 宣布，母公司 MZLA Technologies Corporation 将更名为 Thunderbird Technologies Corporation，以便在更广泛的产品组合中使用 Thunderbird 品牌。公司表示，此次转型将推动其隐私导向的通信生态系统进一步发展。 此次公司层面的转型可能让 Thunderbird 在拓展传统桌面邮件客户端业务时获得更大的运营和战略自主权。同时，它也可能影响产品范围、治理方式、资金来源，以及社区驱动开发与商业扩张之间的平衡。 Thunderbird 现有的产品包括用于电子邮件、日历、联系人和通信管理的桌面端及移动端应用，其中包括 Thunderbird for Android 和 K-9 Mail。Thunderbird Council 仍是该项目的民选治理机构，因此公司重组本身并未取代现有的社区治理结构。
+OpenAI 发布了 Rust 工具 mcpfs，可通过 FUSE 3 或 vhost-user virtio-fs 将一个或多个 Model Context Protocol 服务器暴露为只读 Linux 文件系统。资源可以像文件一样读取，MCP 工具则可通过命令行风格的接口调用。 该项目为 AI 智能体提供了访问 MCP 资源和工具的类 Unix 接口，可能简化上下文管理，并允许现有 shell 工具处理 MCP 输出。它也反映出行业正从孤立的工具调用转向可组合、以文件系统为中心的智能体环境。 mcpfs 是只读工具，并使用 Rust 实现，可通过 FUSE 3 和 vhost-user virtio-fs 集成 Linux。社区评论者提出了对 SELinux 支持、扩展属性、allow\_other 权限配置以及 FUSE 可能带来的延迟开销的担忧。
 
-hackernews · Hacker News \(热门\) · 12月4日 18:12 · [社区讨论](https://news.ycombinator.com/item?id=50764602)
+hackernews · Hacker News \(热门\) · 12月5日 13:06 · [社区讨论](https://news.ycombinator.com/item?id=50773105)
 
-**背景**: Mozilla 曾将 Thunderbird 的管理职责移交给 Mozilla 基金会，基金会随后于 2020 年成立 MZLA Technologies Corporation，负责管理该项目的开发和相关收入。Thunderbird 是一个开源且由社区驱动的项目，其战略方向由民选的 Thunderbird Council 监督。该项目已从桌面邮件客户端扩展到移动产品，并将自身定位为强调隐私、开放性和用户选择的一组通信工具。
+**背景**: Model Context Protocol 是一种连接 AI 模型、智能体与外部工具、资源和数据的开放标准。传统的 MCP 文件系统服务器会公开读取、写入和目录管理等明确操作，而 mcpfs 则通过 Linux 文件系统接口挂载 MCP 服务器。FUSE 允许用户空间程序通过内核的用户空间文件系统框架提供文件系统，使 cat 和 shell 命令等工具能够操作所暴露的数据。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">Our next chapter: Thunderbird Technologies Corporation</a></li>
-<li><a href="https://www.thunderbird.net/en-US/about/">Who We Are — Thunderbird</a></li>
-<li><a href="https://www.thunderbird.net/en-US/privacy/">Thunderbird Privacy Policy</a></li>
+<li><a href="https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem">@modelcontextprotocol/server-filesystem - npm</a></li>
+<li><a href="https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem">servers/src/filesystem at main · modelcontextprotocol/servers</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 社区反应较为分化：部分参与者欢迎公司继续强调隐私理念，但也有人担心，更广泛的产品生态会导致功能臃肿，并削弱 Thunderbird 作为简洁 IMAP 客户端的定位。讨论还关注 Thunderbird 与 Mozilla 之间的确切关系，以及 Android 版与桌面版之间是否真正实现了充分差异化。
+**社区讨论**: 评论者意见不一：一些人认为把结果缓存为文件并用 jq、Python 或 shell 工具处理很有价值，另一些人则认为普通 CLI、技能和现有 MCP 服务器已经能以更简单的方式满足需求。关注安全的参与者质疑了 SELinux 集成、扩展属性处理、allow\_other 配置，以及只读设计和 FUSE 层是否值得其复杂性。
 
-**标签**: `#Thunderbird`, `#Open Source`, `#Email Clients`, `#Corporate Governance`, `#Mozilla`
+**标签**: `#OpenAI`, `#Model Context Protocol`, `#Filesystem Tools`, `#FUSE`, `#AI Agents`
 
 ---
 
 <a id="item-22"></a>
-## [Chumps：开源体积化三维捕获项目发布](https://ritmps.github.io/chumps/) ⭐️ 7.0/10
+## [二手 5G 路由器疑似预装 Tailscale 远程访问](https://blog.euhe.eu/posts/second-hand-router-backdoor/) ⭐️ 7.0/10
 
-Chumps（ritmps.github.io/chumps）是一个新的开源体积化三维捕获项目，托管于 GitHub Pages 上，并在 Hacker News 和 r/GaussianSplatting 社区引发讨论。该项目面向制作级应用，核心硬件由树莓派节点以及立体/飞行时间（ToF）深度相机组成。 体积化捕获过去需要昂贵且定制的多相机机架，基本只有制片厂和资金充足的研究机构才能使用；基于消费级硬件的开源方案显著降低了电影、视效、游戏以及研究者的门槛。同时，该项目也出现在 Gaussian Splatting 与神经辐射场（NeRF）流水线需求多视角深度数据的热潮之中，开源采集工具正好补齐了这一快速成长生态的输入端。 据描述，该系统采用树莓派计算节点配合立体与飞行时间深度相机，输出数据可用于自由视角视频、动态点云和 Gaussian Splatting。与之类似的方案（如 VCL3D 的 VolumetricCapture 工具包）使用多 RGB-D 传感器阵列，而近期关于快速体积化捕获与重建流水线的研究表明，RGB-D 与仅 RGB 输入均已得到支持。一个关键待验证点是采集鲁棒性：多视角实时拼接在深度传感存在误差时，容易在快速运动或反射表面附近产生孔洞、几何错位和伪影。
+一名购买者发现，二手 5G 路由器中疑似预装了 Tailscale，且对应节点以购买者的名字命名。这一异常配置引发了担忧：可能有人事先安排了对该设备或其网络的未授权远程访问。 这一事件表明，二手路由器在转售时可能仍保留原所有者的账户、管理设置或其他访问状态。购买二手网络设备的人应在接入网络前核实设备来源，并删除或撤销异常的云网络配置。 Tailscale 是一套基于 WireGuard 构建的网状网络与私有访问系统，其连接采用端到端加密，并依据身份控制访问权限。以购买者名字命名的配置值得警惕，但现有材料无法证明是谁创建了该配置、访问是否仍获授权，也无法证明路由器遭到恶意篡改。
 
-rss · Hacker News \(热门\) · 12月4日 18:01 · [社区讨论](https://news.ycombinator.com/item?id=50764457)
+rss · Lobsters \(技术社区\) · 12月5日 13:59
 
-**背景**: 体积化捕获使用多台同步相机记录三维空间或表演过程，再通过计算机视觉算法将各视角拼接成一个体积数据，可用于渲染为 2D 投影、3D 显示或 VR 头显。重建环节常见方法包括视觉外壳（visual hull）、立体匹配细化，以及较新的 Transformer 多视角重建与神经辐射场（NeRF）等神经方法。由于多相机机架成本高昂，研究者一直在探索更廉价的消费级方案，基于树莓派的开放式采集装置正符合这一趋势。
+**背景**: Tailscale 会在加入同一网络节点的设备之间建立加密私有网络，同时使用协调服务交换公钥并帮助节点相互发现。其访问控制可以限制用户、设备和服务，但用户仍需负责清理旧有注册并正确配置网络。因此，二手联网设备若未清除前任所有者的配置或所有权状态，就可能带来安全风险。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Volumetric_capture">Volumetric capture - Wikipedia</a></li>
-<li><a href="https://www.makeuseof.com/what-is-volumetric-capture-and-how-does-it-work/">What Is Volumetric Capture and How Does It Work? - MUO</a></li>
-<li><a href="https://zju3dv.github.io/neuralrecon/">NeuralRecon: Real-Time Coherent 3D Reconstruction from ...</a></li>
+<li><a href="https://tailscale.com/security">Security | Tailscale Tailscale SSH Flaws Could Let Hackers Gain Root Access Across ... Tailscale Security Policies - GitHub Hardware Security | CSRC Intel® Transparent Supply Chain Tailscale CVEs and Security Vulnerabilities - OpenCVE</a></li>
+<li><a href="https://tailscale.com/security-policies">Our security policies - Tailscale</a></li>
+<li><a href="https://nhimg.org/articles/remote-home-access-via-tailscale-changes-home-control-exposure/">Remote home access via Tailscale changes home control exposure</a></li>
 
 </ul>
 </details>
 
-**标签**: `#volumetric-capture`, `#3D-imaging`, `#open-source`, `#computer-vision`, `#reconstruction`
+**标签**: `#5G routers`, `#Tailscale`, `#network security`, `#supply-chain security`, `#privacy`
 
 ---
 
 <a id="item-23"></a>
-## [大语言模型协助用 6502 汇编打造 C64 3D 游戏](https://github.com/needlestack/lest-c64) ⭐️ 7.0/10
+## [SIMD 将 ASCII 校验提升至 114 GB/s](https://modulovalue.com/blog/vectorizing-ascii-decoding/) ⭐️ 7.0/10
 
-Lest C64 项目展示了一款可在 Commodore 64 上运行的第一人称 3D 游戏，其代码在大语言模型协助下直接使用 6502 汇编语言编写。项目通过 GitHub 仓库发布，并获得 103 个赞和 33 条评论，显示出较高的社区关注度。 这款游戏面向 Commodore 64，并使用 6502 汇编语言而非更高级的语言，因此硬件限制、内存管理和渲染技术都是实现中的核心问题。社区成员还提到相关的 AI 辅助 Doom 移植项目 SquareDoom，并推测经过精心设计的文本模式字符映射或许能实现类似的视觉效果。
+文章介绍了一种基于 SIMD 的 ASCII 校验方法，将吞吐量从 2.5 GB/s 提升至 114 GB/s。据称，相比基线实现，速度提高了 45.6 倍。 这种优化可以显著降低大规模 ASCII 数据流的校验成本，尤其适用于解析器和数据处理流水线。该结果也表明，对于按字节处理的任务，显式向量化可能远优于传统的标量实现。 该优化利用 SIMD 指令并行处理多个字节，同时检查其是否属于 ASCII 范围。现有材料未说明处理器、指令集、基准测试方法、校验条件，以及实现是否覆盖所有相关边界情况。
 
-hackernews · Hacker News \(热门\) · 12月4日 19:33 · [社区讨论](https://news.ycombinator.com/item?id=50765708)
+rss · Lobsters \(技术社区\) · 12月5日 02:27
 
-**背景**: Commodore 64 采用 6502 系列处理器，其内存资源按现代标准非常有限，因此游戏通常依赖经过严密优化的汇编例程和高效渲染。在此类硬件上实现第一人称 3D，一般需要谨慎处理透视、深度以及显示格式。相关社区资源将 6502 和 Commodore 64 汇编开发描述为一个借助模拟器、教程和底层实验逐步推进的学习过程。
+**背景**: SIMD，即单指令多数据，允许一条指令同时操作多个数据元素，常见于 x86 SSE 和 ARM NEON 等指令集。ASCII 校验用于确认输入字节处于 ASCII 编码范围内，是文本解析和协议处理中的常见操作。向量化可通过并行处理取代逐字节的标量操作，从而加速这类任务。
 
-**社区讨论**: 社区反馈总体积极且充满好奇。一名玩家表示自己通过了几关并认为游戏体验不错；另一名评论者猜测这种方法可能与训练数据中已有的内容相似。其他参与者则分享了 SquareDoom 项目，并讨论了可能的文本模式渲染技术，其中包括对操作按键的简短疑问。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Single_instruction,_multiple_data">Single instruction, multiple data - Wikipedia</a></li>
+<li><a href="https://stackoverflow.com/questions/1422149/what-is-vectorization">simd - What is &quot;vectorization&quot;? - Stack Overflow Code sample</a></li>
 
-**标签**: `#LLM code generation`, `#Commodore 64`, `#Assembly`, `#Retro gaming`, `#AI-assisted programming`
+</ul>
+</details>
+
+**标签**: `#SIMD`, `#ASCII`, `#Performance Optimization`, `#Vectorization`, `#Parsing`
 
 ---
 
 <a id="item-24"></a>
-## [编码与氛围编码之间的光谱](https://dmitryfrank.com/articles/ai_for_coding_in_2026) ⭐️ 7.0/10
+## [《堡垒之夜》借 EAC v2 登陆 Linux 测试版](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta) ⭐️ 7.0/10
 
-这篇文章梳理了 AI 辅助开发的一系列实践光谱，从逐行人工审查、规格严格约束的代码，一直延伸到开发者主要依赖大语言模型生成可用代码的「氛围编码」（vibe coding）。作者指出，随着 AI 生成代码量激增，开发者必须相应调整设计、验证与质量保障的实践方式。 这一区分之所以重要，是因为代码审查文化、技术债统计与开发者问责都取决于团队落在这条光谱的哪个位置。正如评论者所说，交付期限会把团队推向「全程氛围编码」，无论他们是否愿意，由此在快速交付与「能为代码背书」之间产生张力。 讨论中的实践者描述了若干中间模式：「氛围搜索」（vibe search，即利用智能体式的搜索与研究能力而不让模型直接写代码）、「氛围初级」（vibe junior，由人做设计决策但基本不读生成代码），以及受约束的推断方式——开发者写出更精确的技术规格，以填补那些原本会被模型的训练先验随意填上的空白。一位评论者提到，自己依靠覆盖多种使用场景的全面测试并在每次提交时运行，以此替代人工阅读代码。
+Epic Games 宣布，经过 EAC Linux v2 的支持，Windows 版《堡垒之夜》现已可通过 Proton 在 Linux 上以测试版形式游玩。该版本是在 Bazzite、CachyOS、Fedora、Nobara、Omarchy 和 Ubuntu 维护者提供反馈后推出的。 《堡垒之夜》是一款重要的多人游戏，而其 Linux 支持此前一直受反作弊兼容性限制，因此此次开放具有重要意义。新版反作弊架构也可能促使更多发行商为 Linux 用户提供兼容支持。 此次开放运行的是通过 Proton 兼容层执行的 Windows 版《堡垒之夜》，而不是原生 Linux 客户端，目前仍处于测试阶段。EAC Linux v2 是在多个 Linux 发行版及游戏相关项目维护者的反馈基础上完成的。
 
-hackernews · Hacker News \(热门\) · 12月4日 16:33 · [社区讨论](https://news.ycombinator.com/item?id=50763084)
+rss · Lobsters \(技术社区\) · 12月4日 21:30
 
-**背景**: 「氛围编码」（vibe coding）由 Andrej Karpathy 提出，指开发者用自然语言描述项目或任务、由大语言模型自动生成源代码且几乎不进行人工介入的实践方式。它在 2025 年成为 AI 辅助软件开发的主导范式，此后进一步演进为基于编码智能体与助手（agentic coding）的工作流。由于 AI 智能体写代码的速度远超人类审查速度，验证环节已成为瓶颈，也推动了 AI 代码审查服务和自动化质量门禁这类工具的发展——这类工具把「由另一个智能体依据既定标准进行验证」作为核心验证层。
+**背景**: Easy Anti-Cheat 是 Epic 为多人游戏提供的实时反作弊服务。该系统自 2014 年起支持原生 Linux 游戏客户端，并自 2021 年起支持通过 Wine 或 Proton 运行 Windows 游戏，但后者需要各游戏发行商逐一选择启用。Linux v2 重新设计了这条兼容路径，也是此次《堡垒之夜》测试版得以推出的技术基础。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Vibe_coding">Vibe coding - Wikipedia</a></li>
-<li><a href="https://www.udemy.com/course/ai-coder-from-vibe-coder-to-agentic-engineer/">AI Coder : Complete Claude Code &amp; Coding Agents Course</a></li>
-<li><a href="https://www.deeplearning.ai/courses/vibe-coding-101-with-replit">Vibe Coding 101 with Replit - DeepLearning. AI</a></li>
+<li><a href="https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta">Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta</a></li>
+<li><a href="https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2">Awesome Gaming on Linux Without Cheating - Epic Online Services</a></li>
+<li><a href="https://areweanticheatyet.com/">Are We Anti - Cheat Yet?</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 这条包含 89 条评论的讨论区内容扎实，多数人对 AI 辅助编程持积极态度，同时对两端极端做法提出质疑。评论者提到逐行核查的比重在下降，提出在「纯氛围编码」与「氛围审查」之间加入「氛围搜索」这一层级，主张用高度技术化的规格来约束模型（即「对 AI 友好」的设计），并有人报告用每次提交都运行的全面自动化测试来替代阅读生成代码。被指出的主要矛盾来自组织层面：领导层要求尽快交付，会把开发者推向「全程氛围编码」，即使他们感到自己无法为代码背书或并未完全理解代码。
-
-**标签**: `#AI-assisted coding`, `#vibe coding`, `#software engineering`, `#code review`, `#developer productivity`
+**标签**: `#Linux`, `#Easy Anti-Cheat`, `#Fortnite`, `#Gaming`, `#Epic Games`
 
 ---
 
 <a id="item-25"></a>
-## [Wax 为 WebAssembly 带来类 Rust 语法](https://tarides.com/blog/2026-11-26-wax/) ⭐️ 7.0/10
+## [Datasette Lite 在浏览器中运行服务器端 Python](https://simonwillison.net/2026/Dec/4/datasette-lite/) ⭐️ 7.0/10
 
-Wax 引入了一种更高级、类 Rust、面向表达式的语法，使开发者可以直接编写 WebAssembly。它支持在 Wax、WebAssembly 文本格式（WAT）和 WebAssembly 二进制格式之间双向转换，并涵盖 WebAssembly GC 功能。 Wax 的目标是让直接编写 WebAssembly 比冗长且面向栈操作的 WAT 格式更容易，同时保留对底层 WebAssembly 特性的访问。若获得采用，它可能改善手写模块、代码生成、调试流程以及面向 WebAssembly 的语言工具链。 Wax 使用熟悉的面向表达式记法，可在 Wax、WAT 和二进制 WebAssembly 之间双向转换，并支持 WasmGC。不过，与 WAT 不同，Wax 仍是一个新兴项目而非 WebAssembly 标准；讨论也质疑它是否真正填补了现有 WebAssembly 目标语言之外的空白。
-
-hackernews · Hacker News \(热门\) · 12月4日 15:12 · [社区讨论](https://news.ycombinator.com/item?id=50761885)
-
-**背景**: WebAssembly 通常以紧凑的二进制格式分发，而其文本表示 WAT 使用带括号的 S-expression 并暴露栈式机器模型；因此，WAT 很适合作为中间表示，却常被認為不便于人类直接编写。Wax 在该模型之上提供更高级的语法，让程序员能更自然地表达变量、表达式和控制流。该项目还支持双向转换，这一点不同于通常只向 WebAssembly 编译的常规源语言。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/ocsigen/wax">GitHub - ocsigen/ wax : Rust-like syntax for WebAssembly featuring...</a></li>
-<li><a href="https://ocsigen.org/wax/">Introduction - Wax Documentation</a></li>
-<li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Understanding_the_text_format">Understanding WebAssembly text format - WebAssembly | MDN</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 评论者为 S-expression 辩护，称其对代码生成非常实用，并赞扬 Hoot 对 WAT 的利用；同时有人将 Wax 与 GCC 的 GIMPLE 类比，因为两者都追求更易读的中间表示。另一些人质疑 Wax 是否比 Rust 等 WebAssembly 目标语言提供了更多价值，并将从 WAT 或 WebAssembly 反向转换为高级代码视为其最独特的发展潜力。
-
-**标签**: `#WebAssembly`, `#WAT`, `#language-design`, `#compilers`, `#developer-tools`
-
----
-
-<a id="item-26"></a>
-## [Darling 新增 Steam 支持并调整治理政策](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) ⭐️ 7.0/10
-
-Darling 为其面向 Linux 的 macOS 应用运行时新增了 Steam 支持，将兼容性推进到独立 Mac 软件之外。项目还在维护者更替及围绕 AI 使用的分歧后，正式确立了 AI 辅助贡献规则。 Steam 支持可能扩大 Darling 的实际吸引力，并探索在不使用虚拟机的情况下于 Linux 运行 Mac 独占 Steam 游戏的路径。治理变化同样重要，因为 AI 辅助开发可能帮助项目应对快速扩张且文档有限的 macOS 兼容范围。 Darling 的工作方式类似面向 Windows 的 Wine：它模拟 Darwin 系统调用并提供运行时库，而不是在虚拟机中运行完整的 macOS。整体工作仍受 macOS 复杂度和文档缺口制约，因此完整兼容 Mac OS 9 仍是长期且不确定的目标。
-
-hackernews · Hacker News \(热门\) · 12月4日 18:28 · [社区讨论](https://news.ycombinator.com/item?id=50764816)
-
-**背景**: Darling is a compatibility runtime that allows macOS binaries to execute on Linux without virtualization, including some Carbon- and AppKit-based applications. The project has also begun initial ARM64 support, a relevant development as modern Macs increasingly rely on Apple silicon.
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://darlinghq.org/">Darling | macOS translation layer for Linux</a></li>
-<li><a href="https://github.com/darlinghq/darling">GitHub - darlinghq/ darling : Darwin/ macOS emulation layer for Linux</a></li>
-<li><a href="https://todayforai.com/en/items/art-9612cf2b-a97">Darling Project Adopts AI Contribution Rules and Adds ARM64 ...</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 讨论总体肯定 Darling 的技术雄心和新的 AI 贡献政策，也有评论者对其未来表达了强烈期待。不过，其他人质疑在 Linux 上运行 macOS 版 Steam 的实际价值，并担忧互操作性与 iOS 开发前景；还有人认为 Mac OS 9 与 Mac OS X 差异巨大且文档稀少，因此兼容前景并不现实。
-
-**标签**: `#Darling`, `#macOS-compatibility`, `#Linux`, `#Steam`, `#compatibility-runtime`
-
----
-
-<a id="item-27"></a>
-## [HN 招聘趋势揭示软件就业变化及其局限](https://hnjobs.mathieularose.com/) ⭐️ 7.0/10
-
-HN Jobs Trends 通过可视化历史招聘讨论，展示软件工程招聘活动随时间发生的变化。该项目及其社区讨论提供了有价值的趋势快照，同时揭示了数据质量、时间窗口和历史覆盖范围方面的局限。 该可视化工具帮助读者理解一个广受关注的招聘信号，并将其与更广泛的劳动力市场状况进行比较。它也表明，关于人工智能、利率和科技周期的结论可能因所用数据集及方法不同而发生变化。 评论进入讨论的速度并不一致：十月讨论共有 660 条评论，但前三天仅出现 449 条，而十二月讨论在发布仅 2.5 天后查看时存在严重漏计。讨论还指出，现有时间线遗漏了 2008 至 2009 年的降温期和互联网泡沫破裂，并认为 2022 年末的趋势反转可能反映零利率政策时期结束，而非人工智能因素。
-
-hackernews · Hacker News \(热门\) · 12月4日 15:57 · [社区讨论](https://news.ycombinator.com/item?id=50762554)
-
-**背景**: Hacker News 定期举办每月的“Who is Hiring?”和“Who Wants to Be Hired?”讨论帖，由此形成了一份公开但不完美的科技行业招聘情绪记录。联邦储备经济数据中的软件职位发布序列等替代指标可以从更广泛的宏观经济角度进行交叉验证，尽管各来源衡量的人群和活动并不相同。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://micjm.github.io/hn-hiring-index/methodology/">Methodology — HN Hiring Index v0.1</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 社区成员普遍认可该可视化工具，但警告称由于评论会在发布后持续累积，最近几个月的数据可能被低估。他们提出软件职位发布数据作为替代模型，认为 2022 年末的宏观经济状况比人工智能具有更大影响，并指出 HN 的历史较短，遗漏了更早的重大衰退；另有评论者反映自动招聘垃圾信息泛滥。
-
-**标签**: `#hiring-trends`, `#labor-market`, `#hacker-news`, `#data-analysis`, `#software-engineering`
-
----
-
-<a id="item-28"></a>
-## [Linux 版 EAC v2 开启 Fortnite 测试](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta) ⭐️ 7.0/10
-
-Epic Games 宣布，Linux 版 Easy Anti-Cheat v2 将通过 Fortnite 进入测试阶段，并允许 Linux 发行版维护者合作推进游戏支持。Epic 表示，待 Fortnite 完成实战测试后，新版本将向其他开发者开放。 此次测试展示了一种在 Linux 游戏中支持内核级反作弊的新方法，可能降低大型联网游戏兼容 Linux 的主要障碍。该方案还可能促使更多主流在线游戏通过 Proton 生态支持 Linux。 Epic 尚未在公告中详细说明 v2 版本的技术改动。当前版本仅面向 Fortnite 测试开放，能否扩展到其他游戏还取决于开发者采用情况以及 Linux 发行版的支持。
-
-rss · Lobsters \(技术社区\) · 12月4日 21:30
-
-**背景**: Easy Anti-Cheat 是 Epic Games 用于竞技类在线游戏的反作弊系统。自 2021 年起，Epic 已通过兼容 Wine 和 Proton 的运行时提供 Linux 支持，但每款游戏仍需由开发者主动启用。新版本将先通过 Fortnite 进行测试，之后再面向更多开发者开放。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta">EAC Linux v 2 Brings Fortnite to Linux in Beta - Epic Online Services</a></li>
-<li><a href="https://linuxvox.com/blog/easyanticheat-linux/">EasyAntiCheat on Linux: A Comprehensive Guide - linuxvox.com</a></li>
-<li><a href="https://www.anti-cheat.org/vendors/easy-anti-cheat">Easy Anti-Cheat Linux &amp; Steam Deck Compatibility | anti-cheat.org</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Linux Gaming`, `#Easy Anti-Cheat`, `#Fortnite`, `#Game Compatibility`, `#Anti-Cheat`
-
----
-
-<a id="item-29"></a>
-## [NixOS 26.11 发布，带来重大平台更新](https://nixos.org/blog/announcements/2026/nixos-2611/) ⭐️ 7.0/10
-
-NixOS 26.11（又称 Zokor）已作为基于 Nix 的 Linux 发行版最新稳定版本发布。此次更新新增 8,486 个 Nixpkgs 软件包和 135 个模块，纳入 GNOME 51 与 GCC 16，并包含多项破坏性变更，计划提供七个月支持。 此次发布更新了这一广泛使用的声明式 Linux 发行版的核心组件，将影响依赖可复现系统配置的运维人员、开发者和组织。新增模块选项与软件包可简化系统现代化，但升级前需要审查其中的破坏性变更。 目前披露的亮点包括 8,486 个新增 Nixpkgs 软件包、135 个新模块、GNOME 51、GCC 16，以及七个月支持期。由于所给公告正文仅含链接，现有资料也未列出具体破坏性变更，管理员应在升级前查阅官方发布说明并检查兼容性。
-
-rss · Lobsters \(技术社区\) · 12月3日 10:40
-
-**背景**: Nix 是一种函数式包管理器，将软件包构建为不可变值，从而支持可复现的构建和部署。NixOS 在此基础上采用声明式系统配置，使管理员能够通过配置文件管理软件包、服务、用户账户和硬件设置，并跨机器复现等效系统。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://appdevelopermagazine.com/nixos-26.11-zokor-is-released/">NixOS 26.11 Zokor Is Released..NixOS 26.11 Zokor Is ...</a></li>
-<li><a href="https://nixos.org/guides/how-nix-works/">How Nix Works | Nix &amp; NixOS</a></li>
-<li><a href="https://wiki.nixos.org/wiki/NixOS_system_configuration">NixOS system configuration - Official NixOS Wiki</a></li>
-
-</ul>
-</details>
-
-**标签**: `#NixOS`, `#Linux`, `#Release`, `#System Administration`, `#Open Source`
-
----
-
-<a id="item-30"></a>
-## [HarfBuzz 如何塑造数字文本](https://behdad.org/doc/from-paper-to-screen.pdf) ⭐️ 7.0/10
-
-这篇论文介绍了 HarfBuzz 在将文本转换为准确塑形并渲染的数字字体排版中的核心作用。论文考察了它如何针对不同书写系统，把文本转换为带有位置信息的字形。 HarfBuzz 是现代渲染系统中广泛使用的行业标准塑形引擎，其行为会直接影响排版质量和文字系统支持。了解其设计有助于开发者正确集成连字、字距调整、上下文替换、标记定位以及特定文字系统的重排功能。 文本塑形并非简单的码点到字形映射，而是要在渲染前完成上下文替换、连字、标记定位和特定文字系统排序。HarfBuzz 主要支持 OpenType，同时也支持 Apple Advanced Typography，并已从单一的塑形引擎发展为更综合的字体平台。
-
-rss · Lobsters \(技术社区\) · 12月4日 03:32
-
-**背景**: 字体文件定义的是字形轮廓，但要正确显示文本，还需要依据排版和语言规则对字符序列进行塑形。HarfBuzz 负责选择并定位字形，同时启用基础渲染器可能忽略的高级排版功能。应用和渲染栈随后使用其输出结果绘制最终文本。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/harfbuzz/harfbuzz">GitHub - harfbuzz/harfbuzz: HarfBuzz text shaping engine · GitHub</a></li>
-<li><a href="https://infinitecanvas.cc/example/harfbuzz">Text shaping with HarfBuzz | An infinite canvas tutorial</a></li>
-<li><a href="https://infinitecanvas.cc/example/opentype">Shaping with Opentype .js | An infinite canvas tutorial</a></li>
-
-</ul>
-</details>
-
-**标签**: `#HarfBuzz`, `#Typography`, `#Text Rendering`, `#Open Source`, `#Digital Fonts`
-
----
-
-<a id="item-31"></a>
-## [Lynx 为 Erlang 和 Elixir 引入嵌入式 Lean 证明](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean) ⭐️ 7.0/10
-
-Dashbit 介绍了 Lynx，该项目允许开发者用 Erlang 和 Elixir 编写行为定律，将其自动转换为 Lean 形式，并使用 Lean 内核检查嵌入的证明。 Lynx 将 Lean 的证明保障能力与 BEAM 生态系统连接起来，使团队有望在不放弃现有编程语言的情况下验证面向并发的 Erlang 和 Elixir 代码。它还展示了一种将外部定理证明器中的证明嵌入另一种语言开发流程的实用模式。 开发者先用 Erlang 或 Elixir 表达定律，Lynx 随后将其转换为 Lean，并将其与证明组合起来，对照以 Lean 编写的 Erlang 运行时模型进行检查。最终的证明项由 Lean 的小型可信内核验证，但现有材料没有说明所支持的语言特性、证明编写体验或生产环境成熟度。
-
-rss · Lobsters \(技术社区\) · 12月4日 04:33
-
-**背景**: Lean 既是函数式编程语言，也是用于数学形式化和通用形式验证的定理证明器。它的内核从第一原理检查证明项，而其他证明工具和库通常承担大量交互式工作。Erlang 和 Elixir 运行在 BEAM 虚拟机上，广泛用于并发与分布式系统，因此精确规范在这些场景中尤其有价值。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean">Formally verifying Erlang/Elixir programs with embedded Lean ...</a></li>
-<li><a href="https://github.com/josevalim/lynx">GitHub - josevalim/lynx: Formally verify Erlang/Elixir ...</a></li>
-<li><a href="https://github.com/josevalim/lynx/tree/main/">GitHub - josevalim/lynx: Proofs for Erlang/Elixir programs ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Erlang`, `#Elixir`, `#Lean`, `#Formal Verification`, `#Theorem Proving`
-
----
-
-<a id="item-32"></a>
-## [声明提议以抗量子 polyproto 替代 Ed25519](https://polyproto.org/blog/2026/12/04/pqc-situation) ⭐️ 7.0/10
-
-polyproto 发布了一份声明，主张替换 Ed25519 并采用其抗量子安全协议。所提供的内容仅包含一个外部讨论链接，因此无法从当前材料中确认声明提出的具体方案与实施细节。 迁移 Ed25519 可能提升依赖其数字签名系统的长期抗量子攻击能力。这项提议还可能推动兼容实现在后量子密码机制方面进行协同采用。 polyproto 的 MLS 扩展规范定义了预置密码套件，并标明各套件是否具备抗量子安全性。不过，现有内容没有说明将由何种算法替代 Ed25519、如何保持兼容性，以及迁移是否需要同时修改协议层和应用层。
-
-rss · Lobsters \(技术社区\) · 12月4日 21:51
-
-**背景**: Ed25519 是一种广泛使用的椭圆曲线数字签名算法，其标准安全假设会受到足够强大的量子计算机上运行的 Shor 算法威胁。后量子密码旨在使用能够抵御量子攻击的算法替代或补充此类方案。polyproto 是一个密码协议框架，其 MLS 扩展规范支持可按抗量子安全性分类的密码套件。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://polyproto.org/docs/protocols/mls/">polyproto -mls Extension Specification | polyproto</a></li>
-<li><a href="https://blog.skill-issue.dev/blog/post_quantum_relayerless_path/">The post - quantum migration path: lattice commitments, STARK...</a></li>
-<li><a href="https://solana.com/news/solana-is-going-post-quantum">Solana Is Going Post - Quantum : Lands on Mainnet by March 2027</a></li>
-
-</ul>
-</details>
-
-**标签**: `#post-quantum cryptography`, `#Ed25519`, `#polyproto`, `#cryptographic migration`, `#security`
-
----
-
-<a id="item-33"></a>
-## [Datasette 通过 WebAssembly 完全在浏览器中运行](https://simonwillison.net/2026/Dec/4/datasette-lite/) ⭐️ 7.0/10
-
-Datasette Lite 通过 WebAssembly 和 Pyodide，将完整的 Datasette Python 服务端 Web 应用直接运行在浏览器中。此次 Advent Day 4 演示还展示了 2019 年松鼠普查数据的交互式地图。 这一方案让用户无需部署或维护 Python 服务器，即可使用 Datasette 的数据探索界面。它可能让更多人能够便捷地查询、筛选和映射远程数据，并使用 Datasette 的其他功能。 演示加载了 2019 年纽约市松鼠普查 CSV 数据，并按主要毛色、显著毛色和进食状态等字段设置分面筛选，同时在地图上显示记录。Datasette Lite 支持安装插件，但浏览器中的执行能力和软件包可用性仍取决于 WebAssembly 与 Pyodide 环境。
+Datasette Lite 现在通过 WebAssembly 和 Pyodide，将完整的服务器端 Datasette Python Web 应用完全运行在浏览器中。此次“圣诞日历”第 4 天演示了本地数据探索，其中包括在地图上展示 2019 年松鼠普查数据。 这种做法在探索数据时无需部署 Python 服务器，使 Datasette 的查询、筛选、分面和可视化能力更容易用于自包含的 Web 应用。它还展示了如何将面向服务器的 Python 工具改造成可在浏览器本地运行的工作流。 浏览器会下载并启动一个通过 WebAssembly 编译的 Python 解释器，随后安装并执行 Datasette 包及其依赖项。Pyodide 支持已有 PyPI wheel 的纯 Python 包，而许多包含 C 扩展的包则需要专门构建的 WebAssembly 兼容版本。
 
 rss · Simon Willison \(AI 跨行业洞察\) · 12月4日 23:34
 
-**背景**: Datasette 是一款用于通过交互式界面探索结构化数据的 Python Web 应用。Pyodide 是基于 WebAssembly 的 CPython 发行版本，可在浏览器中运行 Python；Datasette 插件则可增加可视化、身份验证、数据处理和输出格式等功能。
+**背景**: Datasette 是一款基于 Python 的结构化数据探索工具，可通过 Web 界面提供表格、筛选、分面和查询等功能。Pyodide 是 CPython 经 Emscripten 编译为 WebAssembly 的浏览器发行版，可通过 micropip 安装 Python 包。Datasette Lite 利用这一运行时执行常规的服务器端 Datasette 应用，而无需传统 Python Web 服务器。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://github.com/simonw/datasette-lite">GitHub - simonw/datasette-lite: Datasette running in your ...</a></li>
+<li><a href="https://simonwillison.net/2026/Nov/17/datasette-lite/">Running the full server-side Datasette Python app in the ...</a></li>
 <li><a href="https://pyodide.org/en/stable/index.html">Pyodide — Version 314.0.8</a></li>
-<li><a href="https://docs.datasette.io/en/latest//plugins.html">Plugins - Datasette documentation</a></li>
 
 </ul>
 </details>
@@ -834,1019 +643,851 @@ rss · Simon Willison \(AI 跨行业洞察\) · 12月4日 23:34
 
 ---
 
-<a id="item-34"></a>
-## [Cloudflare 首席执行官紧急呼吁迁移后量子密码](https://simonwillison.net/2026/Dec/3/matthew-prince/) ⭐️ 7.0/10
+<a id="item-26"></a>
+## [YouTube 停止为完全由 AI 生成的曲目支付订阅分成](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) ⭐️ 7.0/10
 
-Cloudflare 首席执行官马修·普林斯呼吁组织立即将加密系统迁移到后量子标准，并强调此事紧急且不可低估。此前，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合发表声明，推动向后量子密码学过渡。 多家大型技术公司的联合警示表明，后量子迁移正成为需要立即推进的基础设施任务，而非遥远的规划工作。延迟行动的组织可能使长期保存的加密数据面临未来量子攻击，包括“现在收集、以后解密”式的窃取。 普林斯表示，相关公司曾就此事获得简报，但目前尚不能披露全部细节；他还提出，在某些语境下“后 AI”可能比“后量子”更准确。在实践中，美国国家标准与技术研究院将 ML-KEM、ML-DSA 和 SLH-DSA 列为可立即部署的核心标准，而 TLS 迁移还必须同时处理密钥交换和证书认证。
+YouTube 于 2026 年 12 月 4 日宣布，完全由 AI 生成的曲目将被排除在 YouTube Music 和 YouTube Premium 支持的订阅收入分成之外。平台尚未公布该政策的实施日期。 这项政策将直接减少通过 YouTube 发行完全由 AI 生成音乐的艺术家可获得的订阅收入，但并未切断其通过其他方式变现的可能。它还表明，YouTube 正结合收入分配和推荐系统，区分完全由 AI 生成的作品与包含人类创作参与的音乐。 完全由 AI 生成的曲目仍可保留在 YouTube 上，并可能继续获得广告收入；此次限制仅针对订阅分成，并非全面下架或彻底取消变现。YouTube 还表示，其推荐系统将优先展示人工创作的音乐，并降低低质量 AI 曲目的曝光。
 
-rss · Simon Willison \(AI 跨行业洞察\) · 12月3日 05:06
+rss · TechCrunch AI · 12月5日 18:51
 
-**背景**: 后量子密码学包括旨在抵御经典计算机和量子计算机攻击的算法，尽管其量子安全性尚未得到完全证明。相关风险对必须保密多年的加密信息尤其突出：攻击者可以现在收集密文，待具备足够能力的量子计算机出现后再尝试解密。OpenSSH 已支持后量子密钥协商多年，并从 2022 年发布的 9.0 版本起默认启用该功能。
+**背景**: YouTube Music 和 YouTube Premium 的订阅用户付费后，平台会向符合资格的音乐创作者分配部分收入。作为另一条独立的变现渠道，YouTube 合作伙伴计划通过广告向创作者付款，并对频道设有资格要求，也会限制批量生产或高度重复的内容。现有规则还要求创作者披露经过修改或合成的内容，包括 AI 生成素材。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography">Post - Quantum Cryptography | CSRC</a></li>
-<li><a href="https://www.openssh.org/pq.html">OpenSSH: Post - Quantum Cryptography</a></li>
-<li><a href="https://www.digicert.com/content/dam/digicert/pdfs/recommendations-for-post-quantum-tls-migration.pdf">Recommendations for Post-Quantum TLS Migration - DigiCert</a></li>
+<li><a href="https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/">YouTube is cutting fully AI-generated tracks out of its ...</a></li>
+<li><a href="https://applescoop.org/story/youtube-ai-music-subscription-royalties-cut-what-it-means">YouTube stops paying subscription royalties for AI-made music</a></li>
+<li><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">YouTube says it’s cutting off ‘fully AI’ tracks from ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#post-quantum cryptography`, `#cybersecurity`, `#encryption`, `#industry announcement`, `#AI infrastructure`
+**标签**: `#YouTube`, `#generative AI`, `#creator monetization`, `#AI music`, `#platform policy`
+
+---
+
+<a id="item-27"></a>
+## [英伟达延迟提交文件归咎于领导层文化](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) ⭐️ 7.0/10
+
+英伟达将季度报告延迟提交归因于领导层文化问题，并将其描述为“最高层基调”不当。相关披露发布时，针对首席执行官黄仁勋的调查仍在继续。 延迟提交文件引发了外界对英伟达内部监督以及首席执行官周围治理环境的疑问。此事可能影响投资者信心、监管审查力度以及高级管理层的问责。 现有报道未说明延迟提交文件背后的具体缺陷，也未提供针对黄仁勋调查的详细情况。英伟达的公开解释集中于“最高层基调”存在问题。
+
+rss · TechCrunch AI · 12月5日 01:29
+
+**背景**: 向美国证券监管机构提交的 SEC 文件属于监管披露。“最高层基调”问题通常是指管理层的行为或文化可能影响公司整体的合规与报告工作。
+
+**标签**: `#Nvidia`, `#SEC filing`, `#Corporate governance`, `#Jensen Huang`, `#Investigation`
+
+---
+
+<a id="item-28"></a>
+## [OpenAI 年化收入接近 500 亿美元](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) ⭐️ 7.0/10
+
+据报道，OpenAI 的年化收入仍接近 500 亿美元，但本季度收入陷入停滞。公司还披露，两款新前沿模型出现了计费问题，不过广告收入可能正在改善。 约 500 亿美元的年化收入运行率表明，OpenAI 已在消费订阅、企业服务、API 和广告等领域形成显著的商业规模。但收入停滞和计费问题也说明，仅看年化运行率并不等同于持续稳定的季度增长。 报道没有充分说明收入数字的来源和计算方法，也没有指出受影响的两款前沿模型具体是哪一款。年化运行率应与实际季度收入区分开来，而且外界对 OpenAI 运行率的相关估算并不一致。
+
+rss · TechCrunch AI · 12月5日 00:14
+
+**背景**: 年化收入运行率通常是将近期收入乘以四，以估算全年收入，而不是指当年实际已经取得的收入总额。OpenAI 的商业收入可能来自消费者订阅、企业服务、API 使用量以及潜在广告业务，而这些业务的增长速度和计费方式各不相同。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://axis-intelligence.com/openai-statistics/">OpenAI Statistics 2026-2027: 1.2B Users, $105B Revenue Plan, IPO</a></li>
+<li><a href="https://aitechmodel.com/openai-revenue-quality-explained-which-numbers-belong-in-the-calculation/">OpenAI Revenue Quality Explained: Which Numbers Belong in the ...</a></li>
+<li><a href="https://www.datastudios.org/post/openai-annualized-revenue-50-billion-gross-net-anthropic">OpenAI&#x27;s annualized revenue reportedly reaches $50 billion as ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#OpenAI`, `#AI revenue`, `#business growth`, `#advertising`, `#frontier models`
+
+---
+
+<a id="item-29"></a>
+## [参议员就对华芯片指控质疑黄仁勋可信度](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) ⭐️ 7.0/10
+
+美国两党参议员就涉嫌向中国走私人工智能芯片、与唐纳德·特朗普的关系，以及与前美高 speed 高管的一段婚外情，质疑了英伟达首席执行官黄仁勋的可信度。此次问询表明，跨党派议员正在审查其领导能力与个人行为。 此次质疑可能加剧国会对英伟达出口合规行为的审查，并引发有关首席执行官治理及政治影响力的更广泛讨论。它也可能削弱市场对英伟达控制先进人工智能芯片对华销售的信心。 相关指控涉及英伟达对受限人工智能芯片的管控、黄仁勋被报道的对华商业关系、他与特朗普的关系，以及一桩涉及前美高 speed 高管的婚外情。搜索结果引用的报道称，议员正在检查英伟达客户核查方面的潜在漏洞，而美国出口管制在阻止芯片转移和走私方面一直面临困难。
+
+rss · TechCrunch AI · 12月4日 00:35
+
+**背景**: 英伟达是数据中心加速计算芯片的主要供应商，而美国规则限制先进人工智能芯片出口至中国。相关方可能通过租赁、囤积、借道第三国转移及其他转售渠道规避限制，因此客户核查和最终用途监测成为执法重点。报道还称，美高 speed 案件与涉嫌中国间谍活动及出口管制体系的漏洞受到关注有关。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls">Smuggling, leasing and stockpiling: how China sneaks in ...</a></li>
+<li><a href="https://www.atlanticcouncil.org/dispatches/beyond-the-spy-scandal-what-the-nvidia-megaspeed-case-reveals-about-export-controls/">Beyond the spy scandal: What the Nvidia-Megaspeed case ...</a></li>
+<li><a href="https://www.ibtimes.com/nvidia-ai-chip-shipments-china-export-controls-3810357">Nvidia Overlooked Chip Smuggling Warnings as CEO&#x27;s China Ties ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Nvidia`, `#Jensen Huang`, `#US Senate`, `#AI chips`, `#corporate governance`
+
+---
+
+<a id="item-30"></a>
+## [加州要求 2027 年起提供人工客服](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) ⭐️ 7.0/10
+
+从 2027 年起，在加州经营的大型企业必须允许客户请求人工客服，并在 15 分钟内接通，或安排回电。该规定还禁止企业将客服聊天机器人冒充为真人，并要求明确披露其由人工智能生成。 这项法律可能重塑客服自动化实践，使人工转接从可选项变成正式的运营要求。它可能增加大型零售商等适用企业的合规和人员配置成本，并为其他司法辖区提供先例。 加州 AB 1609 将于 2027 年 1 月 1 日生效，适用于全国总收入超过 5 亿美元的企业。在正常营业时间内，受管辖的客服平台必须提供明确的人工协助请求机制，在 15 分钟内接通或安排回电；当客户可能因此产生误解时，聊天机器人还必须披露其人工智能属性。
+
+rss · Ars Technica · 12月4日 22:52
+
+**背景**: 企业正越来越多地使用聊天机器人自动化零售及其他客服对话，但自动系统有时会让客户陷入无法解决问题的循环。加州法律同时针对透明度和人工转接作出规定，要求企业披露聊天机器人使用情况，并保留人工支持渠道。人工客服要求将于 2027 年开始执行，聊天机器人披露义务则属于同一部法律的一部分。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.ailawsbystate.com/law/CA/ab1609-customer-service-chatbots">California AB1609: Customer service… | Takes Effect Jan 2027</a></li>
+<li><a href="https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access">California’s New Chatbot Law Requires Human Customer-Service ...</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/">California to chatbot-weary customers: Starting in 2027, you ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI policy`, `#chatbots`, `#customer service`, `#California regulation`, `#human support`
+
+---
+
+<a id="item-31"></a>
+## [欧洲空间局寻求自主载人航天能力](https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/) ⭐️ 7.0/10
+
+欧洲空间局正在考虑建立自主载人航天计划。欧洲空间局局长约瑟夫·阿施巴赫指出，如果欧洲希望继续开展载人太空探索，将面临“巨大的不确定性”。 欧洲主导的计划可能减少对美国和俄罗斯载人运输服务的依赖，从而保障欧洲继续参与载人航天探索。这也将增强欧洲在太空探索这一地缘政治、科学和产业竞争关键领域的战略自主性。 现有消息没有说明最终计划、预算、航天器设计方案或时间表。此前的报道曾探讨欧洲能否以约 100 亿欧元成本建立自主载人航天能力，而欧洲空间局的这一主张目前仍处于战略规划阶段。
+
+rss · Ars Technica · 12月4日 18:27
+
+**背景**: 欧洲空间局宇航员曾依靠俄罗斯“联盟”飞船和美国“龙”飞船前往国际空间站，欧洲空间局也通过美国国家航空航天局的商业乘员计划购买座位。欧洲此前曾推进“赫尔墨斯”航天飞机项目，但后来终止。因此，新的欧洲空间局计划意味着欧洲试图重新建立自主的载人航天通道。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://europeanspaceflight.com/autonomous-human-spaceflight-is-not-a-luxury-says-esa-chief/">“Autonomous Human Spaceflight is Not a Luxury,” Says ESA ...</a></li>
+<li><a href="https://newspaceeconomy.ca/2026/11/29/can-europe-build-a-sovereign-human-spaceflight-program-for-e10-billion/">Can Europe Build a Sovereign Human Spaceflight Program for € ...</a></li>
+<li><a href="https://www.nasa.gov/reference/international-space-station/">International Space Station - NASA</a></li>
+
+</ul>
+</details>
+
+**标签**: `#European Space Agency`, `#human spaceflight`, `#space exploration`, `#space policy`
+
+---
+
+<a id="item-32"></a>
+## [机器狗与无人机赢得 DARPA 灾害分诊挑战赛](https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/) ⭐️ 7.0/10
+
+马里兰大学的 RoboScout 团队赢得 DARPA 分诊挑战赛系统组冠军及 150 万美元奖金，方案结合定制无人机与三台 Boston Dynamics 的 Spot 机器狗，协助发现伤员并确定救治优先级。决赛于 2026 年 11 月 13 日在得克萨斯州大学城分站的 Disaster City 举行。 这一成果展示了在群体伤亡事件中，如何结合无人机、地面机器人与人类判断来评估伤员并确定救治顺序。它还表明，人机协作是应急响应机器人的现实发展方向，而不是让系统完全自主作出医疗决策。 DARPA 分诊挑战赛旨在开发能够寻找伤员、评估伤情并协助医护人员确定优先救治顺序的无人机与机器人。赛事最终由 RoboScout 夺得系统组冠军及 150 万美元奖金，Disruptors 团队则赢得数据组冠军及 100 万美元奖金。
+
+rss · Ars Technica · 12月4日 17:37
+
+**背景**: 群体伤亡事件中的伤员数量可能超过救援团队能够立即处理的规模，因此快速分诊对于分配有限医疗资源至关重要。DARPA 分诊挑战赛致力于开发能够快速、准确且大规模识别伤员并评估伤情的自主系统。参赛团队在龙卷风袭击露天市场等模拟灾难场景中运行系统，并接受了人机团队协同能力的考验。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.darpa.mil/news/2026/triage-finals-winners">DARPA Triage Challenge completes Finals event | DARPA</a></li>
+<li><a href="http://triagechallenge.darpa.mil/">DARPA Triage Challenge</a></li>
+<li><a href="https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/">Robot dogs and drones win DARPA’s disaster triage challenge</a></li>
+
+</ul>
+</details>
+
+**标签**: `#DARPA`, `#disaster-response robotics`, `#emergency triage`, `#robot dogs`, `#human-AI collaboration`
+
+---
+
+<a id="item-33"></a>
+## [Anthropic 的 AI 正在重塑药物发现](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 7.0/10
+
+文章指出，Anthropic 的前沿 AI 模型正从制药行业内部对其研发流程产生显著影响。现有摘录暗示，CEO Dario Amodei 领导的公司正在扩大其对药物发现与开发的介入，但未提供具体项目、合作关系或成果。 如果前沿模型公司深入嵌入制药工作流，它们可能影响研究靶点的选择、候选药物的设计方式以及研发流程。这既可能加快药物发现，也可能把关键决策权和商业影响力转移给 AI 公司。 生成式 AI 能够学习科学数据中的复杂模式，目前已被用于药物发现和开发的多个环节，但数据质量、可解释性与验证仍是重要障碍。现有摘录严重不完整，因此无法确认 Anthropic 制药活动的具体范围或实际临床成果。
+
+rss · MIT Technology Review · 12月4日 10:00
+
+**背景**: 药物发现涉及生物学、计算建模、实验室实验、临床测试和监管审查，因此适合采用 AI 辅助的模式识别与内容生成。美国 FDA 表示，AI 在药物开发流程和多个治疗领域中的使用日益增加；关于制药业生成式 AI 的综述也提到了商业合作，以及数据质量和可解释性方面尚未解决的问题。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S2949866X25000784">Generative artificial intelligence in pharmaceutical drug ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10879372/">Generative artificial intelligence in drug discovery: basic ...</a></li>
+<li><a href="https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development">Artificial Intelligence for Drug Development | FDA</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI in drug discovery`, `#Anthropic`, `#pharmaceuticals`, `#generative AI`, `#industry analysis`
+
+---
+
+<a id="item-34"></a>
+## [吸气式电推进竞逐超低地球轨道](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/) ⭐️ 7.0/10
+
+多个国际团队正在开发吸气式电推进系统，用于收集超低地球轨道稀薄大气中的氮和氧，并将其转化为推力。这项技术可减少卫星对抗大气阻力时对自带推进剂的依赖，从而延长在轨运行寿命。 超低地球轨道卫星会因大气阻力持续损失轨道能量，而传统电推进系统必须携带全部推进剂。吸气式推进有望降低长期推进所需的系统质量，从而改善大规模低轨星座的经济性和扩展能力。 专用进气口负责捕获大气分子并将其送入推力器，在那里将分子电离并喷出以产生推力；部分方案则提出先液化并储存收集到的气体，供后续使用。2026 年的实验报告称，一款无接触射频螺旋波等离子体推力器捕获了 94.3%的受测超低地球轨道气体，并在 50 至 60 瓦功率下产生稳定的准中性等离子体射流，但这尚不能证明系统已具备完整的航天任务能力。
+
+rss · MIT Technology Review · 12月4日 10:00
+
+**背景**: 超低地球轨道距离地球较近，卫星会遭遇可测量的大气阻力，轨道因而不断下降；若没有推进系统补偿，卫星最终可能再入大气层。吸气式电推进把环境中的氮和氧视为可补充的推进剂，而不是完全依赖航天器携带的有限推进剂。已公开的方案包括等离子体推力器和磁流体力学方案，欧洲及其他国际项目正在开展相关开发与测试。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/">Air-breathing engines are in a race for the lowest Earth orbits</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atmosphere-breathing_electric_propulsion">Atmosphere-breathing electric propulsion - Wikipedia</a></li>
+<li><a href="https://phys.org/news/2026-09-plasma-fuels-thin-air.html">A new plasma thruster design breathes thin air for propellant</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Aerospace`, `#Satellites`, `#Electric Propulsion`, `#Very Low Earth Orbit`, `#Space Technology`
 
 ---
 
 <a id="item-35"></a>
-## [OpenAI 年化收入维持在 500 亿美元附近](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) ⭐️ 7.0/10
+## [Chamberlain 据称扩大设备数据使用权以训练 AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) ⭐️ 7.0/10
 
-据报道，OpenAI 在 11 月底的年化收入运行率约为 500 亿美元，与两个月前基本持平。与此同时，该公司的新前沿模型还出现了计费错误，但广告收入呈现出改善迹象。 这一数字体现了 OpenAI 及整个 AI 行业的商业化规模，但收入停滞可能意味着增长暂时放缓或业务执行面临挑战。随着 OpenAI 逐步拓展订阅和 API 使用之外的收入来源，广告可能成为日益重要的收入支柱。 年化收入是将近期业务活动按全年推算，并不代表 OpenAI 已经实际确认了 500 亿美元收入。报道称，该数字比 OpenAI 内部第四季度收入预期低近 20%；此外，GPT-6.2 发布时发生的错误还少算了 Astra 和 Sol 两款模型的使用量。
+Chamberlain Group 计划于 2027 年 1 月 6 日全面修订服务条款，据称将赋予公司广泛使用联网家庭设备所生成数据的权利，其中可能包括将这些数据用于 AI 训练。现有摘录未披露完整条款，也未说明这些权利的确切边界。 这项调整可能影响使用 Chamberlain 联网车库门、智能锁、摄像头和家居监控产品的消费者，因为传感器与摄像头数据可能揭示住宅内外的生活活动。如果条款明确涵盖 AI 训练，用户对自身信息如何被使用和保存的控制力可能下降。 据报相关条款将于 2027 年 1 月 6 日生效，调整方式是通过更新服务条款，而非发布某款新产品或新模型。由于现有内容不完整，目前无法确认用户能否选择退出、数据是否共享给第三方、影像是否会被直接使用，以及隐私和删除方面的保障措施有哪些。
 
-rss · TechCrunch AI · 12月5日 00:14
+rss · The Verge · 12月4日 23:32
 
-**背景**: OpenAI 通过 ChatGPT 订阅、API 访问和广告业务等产品获得收入。年化收入是一种运行率指标，将订阅收入与近期产品使用情况的全年预测结合起来，因此反映的是当前收入生成速度，而非已经完成的全年销售额。OpenAI 的前沿模型面向不同的成本与能力定位，其中 Astra 用于困难任务，Sol 则定位于成本较低的日常使用场景。
+**背景**: Chamberlain Group 旗下拥有 LiftMaster、MyQ 和 Chamberlain 等联网车库及门禁产品，其中许多设备需要与云服务通信。其 MyQ 生态系统包括车库门开闭器、门禁系统和家居监控摄像头，因此服务条款可能同时涵盖传感器数据以及摄像头产生的音视频数据。云功能和 AI 衍生功能通常需要此类较宽泛的数据许可，但这种许可也会引发用户知情同意、监控风险和客户选择权方面的疑问。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly hovers at $50B</a></li>
-<li><a href="https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/">OpenAI trails internal fourth-quarter revenue targets, WSJ ...</a></li>
-<li><a href="https://www.makeuseof.com/hatgpt-gpt-6-2-limits-faster-billing-fix-reset/">OpenAI admits a billing error, and your GPT-6.2 usage now ...</a></li>
+<li><a href="https://www.myq.com/">myQ | Smart Garage , Smart Home &amp; Access Control Devices</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OpenAI`, `#AI revenue`, `#business growth`, `#frontier models`, `#advertising`
+**标签**: `#data-privacy`, `#smart-home`, `#AI-training`, `#terms-of-service`, `#connected-devices`
 
 ---
 
 <a id="item-36"></a>
-## [黄仁勋证词加剧英伟达芯片走私指控审查](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) ⭐️ 7.0/10
+## [JWST 发现迄今最古老的“小红点”](https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/) ⭐️ 7.0/10
 
-英伟达首席执行官黄仁勋用了三个小时回答美国参议员的问题，包括一场漫长的闭门会谈和周四举行的公开听证会，试图反驳与芯片走私及英伟达是否知情有关的指控。报道称，他的表现并未让议员放心，反而可能加剧了英伟达面临的政治与监管困境。 英伟达是 AI 芯片市场的核心企业，因此围绕其产品是否被转移至中国的审查，可能影响销售、合规义务及先进芯片的供应。与此同时，美国针对海外数据中心和远程算力服务中国公司的监管规则正不断扩大，这也增加了黄仁勋证词的行业影响。 据报道，议员就国家安全影响、黄仁勋的个人关系以及英伟达对走私活动知道多少等问题向他追问。所给报道没有列出相关指控的具体内容或黄仁勋的逐项回答，因此现有材料只能说明背景，不能完整核实这些说法。
+詹姆斯·韦布空间望远镜确认了已知最古老的“小红点”，这是早期宇宙中一种异常致密且呈红色的天体。其本质仍无定论，但这一发现可能为研究早期星系和黑洞的形成提供线索。 “小红点”可能代表超大质量黑洞增长和早期星系形成过程中的一个关键阶段。确定这类天体的真实本质，或将改变学界对宇宙最初十亿年内结构形成过程的认识。 “小红点”是 JWST 于 2021 年末开始科学运行后，在深场观测中首次受到关注的致密红色天体。许多此类天体与活动星系核及约一百万至一亿太阳质量的黑洞有关，但其异常特征尚不能完全由现有模型解释。
 
-rss · TechCrunch AI · 12月4日 18:52
+rss · Wired · 12月5日 12:00
 
-**背景**: 美国出口管制旨在限制中国获取先进 AI 芯片，并多次重塑英伟达的产品组合及其对华销售。2026 年 11 月，美国商务部的一项临时规则要求，在向总部位于中国及其他指定国家的企业提供重要远程算力的海外数据中心出口、再出口或转让特定 AI 芯片和服务器时取得许可。因此，转移行为带来的执法风险不仅是海关问题，也是芯片企业必须直接承担的合规问题。
+**背景**: “小红点”是 JWST 深场图像中发现的一类致密而异常明亮偏红的天体，主要集中在早期宇宙。研究者曾将它们解释为正在成长的超大质量黑洞所驱动的活动星系核，但其部分特征也更像异常恒星或致密气体结构。它们的红移分布使其成为研究大爆炸后不久黑洞增长与星系形成的重要对象。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/">US tightens AI chip export controls to deter Chinese ...</a></li>
-<li><a href="https://www.lw.com/en/insights/us-commerce-department-adopts-rule-restricting-remote-access-to-advanced-ai-chips">US Commerce Department Adopts Rule Restricting Remote Access ...</a></li>
-<li><a href="https://www.nytimes.com/2025/04/15/technology/nvidia-h20-chip-china-restrictions.html">Nvidia Says U.S. Will Restrict Sales of More of Its A.I. Chips to China ...</a></li>
+<li><a href="https://www.space.com/astronomy/james-webb-space-telescope/inside-the-mystery-of-the-james-webb-space-telescopes-little-red-dots-and-how-they-might-be-evolving">Inside the mystery of the James Webb Space Telescope &#x27;s little red ...</a></li>
+<li><a href="https://arxiv.org/html/2503.05537v2">Little Red Dots as the Very First Activity of Black Hole Growth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Little_Red_Dots">Little Red Dots - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Nvidia`, `#AI chips`, `#Export controls`, `#Semiconductor policy`, `#Regulatory scrutiny`
+**标签**: `#James Webb Space Telescope`, `#astronomy`, `#early universe`, `#little red dots`, `#black holes`
 
 ---
 
 <a id="item-37"></a>
-## [参议员就对华芯片指控质疑黄仁勋可信度](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) ⭐️ 7.0/10
+## [TikTok 变美实验令青少年男孩接触自残内容](https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/) ⭐️ 7.0/10
 
-两党参议员就涉嫌向中国走私芯片、与总统唐纳德·特朗普的关联，以及涉及前 Megaspeed 高管的 alleged 婚外情，质疑 Nvidia 首席执行官黄仁勋的可信度。参议院银行委员会首席民主党参议员伊丽莎白·沃伦表示，她将与同僚讨论是否将黄仁勋移交司法部，调查可能的刑事指控。 此次审查可能影响美国半导体出口管制执法、企业监督，以及围绕 AI 芯片产业的政治影响力。若黄仁勋被移交司法部调查，Nvidia 及其首席执行官将面临更高的法律和声誉风险。 据报道，相关指控涉及被指通过 Nvidia 在亚洲的主要客户 Megaspeed 走私芯片，以及黄仁勋与特朗普政府之间的往来。现有报道没有提供证据、alleged 婚外情或参议员具体法律理论的详细信息，因此这些指控不应被视为已经证实的事实。
+反数字仇恨中心的 researchers 创建了冒充缺乏安全感的 13 岁男孩的 TikTok 账号，并很快接触到大量变美建议。这些账号随后还被推荐进入包含自杀和自残内容的“兔子洞”。 这一发现表明，个性化推荐系统可能加剧脆弱青少年男孩的外貌焦虑，并将其引导至危险内容。随着监管机构日益关注重复出现的超个性化推荐，这项研究凸显了平台面临的儿童安全问题。 这项调查关注的是“变美文化”，即与男性主义网络亚文化相关、旨在最大化男性外貌吸引力的网络自我提升实践。研究中的模拟用户是 13 岁男孩，其设定为缺乏安全感；结果显示，这些账号很快接触到外貌建议，随后便出现自杀和自残材料。
 
-rss · TechCrunch AI · 12月4日 00:35
+rss · Wired · 12月4日 12:00
 
-**背景**: 美国半导体出口管制限制先进芯片向特定目的地销售和再出口，合规义务通常涵盖最终用户及下游经销商。黄仁勋曾公开批评部分针对中国的出口管制政策，称这些限制未能阻止中国竞争对手推进技术，并援引 Nvidia 在中国市场份额大幅下降的情况作为依据。
+**背景**: “变美文化”这一说法于 2010 年代出现在“非自愿独身者”论坛，后来演变为旨在提升男性外貌吸引力的网络亚文化。TikTok 的推荐系统会根据用户行为反复推送相似视频，从而形成让用户持续参与某一话题的“兔子洞”。欧盟委员会已初步认定，TikTok 反复推荐相似视频的做法违反了欧盟网络安全规则。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1">Jensen Huang admits Nvidia chips were smuggled into China</a></li>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">Nvidia CEO Jensen Huang Senate testimony recap</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/jensen-huang-talks-ai-export-controls">&quot; Export control was a failure.&quot; Nvidia CEO Jensen... | Tom&#x27;s Hard...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Looksmaxxing">Looksmaxxing - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TikTok">TikTok - Wikipedia</a></li>
+<li><a href="https://factlen.com/news/eu-threatens-tiktok-with-heavy-fines-over-rabbit-hole-recommendation-algorithm-39224-d45bb60d">EU Threatens TikTok With Heavy Fines Over &#x27; Rabbit Hole &#x27;</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Nvidia`, `#Jensen Huang`, `#US Senate`, `#AI chips`, `#export controls`
+**标签**: `#TikTok`, `#child safety`, `#social media algorithms`, `#body image`, `#self-harm`
 
 ---
 
 <a id="item-38"></a>
-## [英伟达因检查争议停止向 Megaspeed 供应芯片](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/) ⭐️ 7.0/10
+## [非常规硬件推动本地人工智能突破极限](https://dev.to/githubopensource/from-24mb-speech-models-to-bare-metal-llms-engineering-breakthroughs-on-unusual-hardware-43hd) ⭐️ 7.0/10
 
-英伟达首席执行官黄仁勋向议员表示，由于马来西亚数据中心运营商 Megaspeed 抵制对其设备进行检查，英伟达已于 2025 年 6 月停止向其供应 AI 芯片。英伟达担心这些芯片可能被转移或走私至中国。 这一事件凸显了当海外客户通过复杂供应链转售或转移硬件时，执行美国 AI 芯片出口管制的困难。该事件可能促使监管机构和英伟达加强设备检查、客户监控以及对海外销售的审查。 黄仁勋表示，如果客户出售英伟达芯片，公司就无法可靠追踪这些芯片。报道涉及的是停止供应和对芯片转移风险的担忧，但并未证明 Megaspeed 确实将英伟达芯片运往中国。
+文章介绍了四个本地人工智能项目：仅有 24MB、仅靠 CPU 运行的语音合成模型 Wilga 0.3.0；在 RTX 3090 上以 UEFI 裸机方式运行 Qwen4-35B-A3B 的实验；使用单张 RTX 3060 Ti 从零训练 3.26 亿参数的 Lyra；以及基于 Git 的 TeamBrain 记忆系统。它们分别探索轻量部署、硬件直启、消费级设备训练和透明智能体状态管理。 这些项目共同表明，有用的 AI 系统可能在远少于云端多 GPU 集群的基础设施上运行，并有望改善 AI 在边缘设备、消费级硬件和隔离系统上的可部署性。不过，文章提供的独立验证有限，尚不足以证明这些方案已经达到生产环境要求。 Wilga 拥有 595 万参数，并采用 ConvNeXt iSTFT 神经声码器，在四个 CPU 线程上最高可达到实时 70 倍的语音生成速度。Qwen4 实验通过 x86-64 UEFI 加载器和 SM86 内核绕过 Linux 与标准 CUDA 驱动层，在 12K 上下文窗口下报告每秒 134.8 个词元；Lyra 使用 64 亿词元训练，TeamBrain 则结合 Markdown、YAML 前置元数据、SQLite FTS5 和本地 ONNX 嵌入。
 
-rss · TechCrunch AI · 12月3日 16:40
+rss · Dev.to · 12月5日 22:23
 
-**背景**: 美国出口管制限制先进 AI 芯片运往中国，并试图防止受限制硬件到达未经授权的最终用户。由于第三方数据中心运营商、转售商和物流公司可能参与其中，监管机构担心芯片会通过海外供应链转移。黄仁勋的证词还承认，复杂供应链仍存在英伟达正在努力弥补的“漏洞”。
+**背景**: 本地推理是指在用户自己的设备上运行 AI 工作负载，而不是把请求发送给远程云服务。模型体积、运行时开销、内存管理和检索设计都会影响这类系统能否在受限硬件上运行。UEFI 是能够在传统操作系统启动前完成初始化并执行程序的固件环境，而基于 Git 的记忆则把受版本控制的文本文件作为可检查、可编辑的智能体记忆，而不只依赖不透明的向量数据库。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">Nvidia CEO Jensen Huang Senate testimony recap</a></li>
-<li><a href="https://www.cloudspress.com/how-nvidia-ai-chips-reach-china-despite-u-s-export-controls/">How Nvidia AI Chips Are Reaching China Despite U.S. Controls</a></li>
-<li><a href="https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony">Senators blast Jensen Huang over chip smuggling ... | CNN Politics</a></li>
+<li><a href="https://gotburnout.io/en/news/qwen4-35b-a3b-runs-on-rtx-3090-without-linux-cuda-or-nvidia-3786">Qwen4-35B-A3B Runs on RTX 3090 Without Linux, CUDA or NVIDIA ...</a></li>
+<li><a href="https://github.com/Growth-Kinetics/DiffMem">GitHub - Growth-Kinetics/DiffMem: Git Based Memory Storage ...</a></li>
+<li><a href="https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os">llm.asm/02-baremetal-os at main · alesha-pro/llm.asm · GitHub</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Nvidia`, `#AI chips`, `#export controls`, `#China`, `#supply chain security`
+**标签**: `#edge-ai`, `#model-compression`, `#local-inference`, `#bare-metal`, `#llm-systems`
 
 ---
 
 <a id="item-39"></a>
-## [Aikido 估值升至 40 亿美元，成为欧洲市值最高网络安全初创企业](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/) ⭐️ 7.0/10
+## [DeepMind 发布近 2.8 万篇论文的 Lean 形式化](https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/) ⭐️ 7.0/10
 
-Aikido 的估值翻了两番，达到 40 亿美元，成为欧洲市值最高的安全初创企业。该公司年化收入在十个月内增长 400%，达到约 1 亿美元。 这一估值与快速收入增长体现了欧洲网络安全市场的商业实力，也可能吸引更多风险投资，并强化欧洲在全球网络安全产业中的地位。 公开数据包括 40 亿美元估值，以及在十个月增长 400% 后达到的约 1 亿美元年化收入。报道没有披露本轮融资的投资方、Aikido 的产品能力，也没有说明年化收入的计算方式。
+Google DeepMind 发布了近 2.8 万篇数学与计算机科学论文的 AI 生成 Lean 形式化成果。该发布大幅扩充了可供机器检查的已发表研究表示。 如此大规模的语料库可能加速 AI 辅助定理证明，降低形式化验证的门槛，并揭示非正式论文论断与机器可验证陈述之间的差距。它还可能推动不同证明系统共享和复用数学基础库。 这些形式化成果面向 Lean 4；Lean 4 是建立在依依赖类型论之上的证明助手与函数式编程语言。其主要技术成就在于规模，但现有报道没有说明生成流程、形式化完整率、验证覆盖率，以及专家修正输出的频率。
 
-rss · TechCrunch AI · 12月3日 16:27
+rss · Hacker News \(AI/ML\) · 12月5日 22:28
 
-**背景**: 网络安全初创公司开发的产品通常用于帮助组织发现漏洞、保护系统并应对攻击。40 亿美元估值意味着投资者目前给予 Aikido 相应的企业价值；报道中的年化收入属于按当前收入水平推算的运行速率，并不一定等同于已确认的年度收入。
+**背景**: Lean 是一种开源证明助手，可通过形式化语言检查数学和计算机科学证明，并以机器验证来减少歧义。AI 自动形式化是把论文中的非正式陈述转换为结构化的 Lean 声明和证明，而定理证明则侧重于寻找能被检查器接受的证明。形式化验证可以提升研究结果和生产软件的可靠性，但通常需要大量专家投入和完善的基础库。
 
-**标签**: `#cybersecurity`, `#startup-funding`, `#European-tech`, `#venture-capital`, `#business-growth`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Lean_%28proof_assistant%29">Lean (proof assistant) - Wikipedia</a></li>
+<li><a href="https://lean-lang.org/">Lean Programming Language</a></li>
+<li><a href="https://www.cl.cam.ac.uk/~jrh13/papers/cacm.pdf">Formally</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI for mathematics`, `#Lean`, `#formal verification`, `#theorem proving`, `#Google DeepMind`
 
 ---
 
 <a id="item-40"></a>
-## [OpenAI 借与 SpaceX 达成新协议恢复 Cursor 访问](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) ⭐️ 7.0/10
+## [自闭症研究进展凸显全生命周期需求与遗传复杂性](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2901545-X/fulltext?rss=yes) ⭐️ 7.0/10
 
-OpenAI 在与 SpaceX 达成新协议后，撤销了原先切断 Cursor 模型供应的计划。根据搜索结果引述的声明，该协议将确保 Grok Build（原 Cursor）继续提供 OpenAI 模型，并将扩大开发者和企业对 Astra 模型的访问范围。 这一决定维持了 OpenAI 与主流 AI 编程平台之间重要的模型供应关系，避免依赖 Cursor 服务的开发者遭遇中断。事件同时表明，企业持股关系与竞争性 AI 平台之间的整合会直接重塑开发者生态中的模型可用性。 搜索结果显示，Grok Build 是 Cursor 的新名称；此前报道则称，OpenAI 已通知 SpaceX 将终止合同，并把 11 月 12 日设为合同允许的最长通知期。现有报道未披露新协议的财务条款、期限以及 Astra 模型访问范围的具体细节。
-
-rss · TechCrunch AI · 12月3日 02:10
-
-**背景**: Cursor 是一款 AI 编程工具，开发者可以在其中使用 OpenAI、Anthropic、Google 和 SpaceXAI 等供应商的模型，也能使用 Cursor 自有模型。随着 SpaceX 收购并整合 xAI，Cursor 与其竞争产品 Grok 模型都进入同一企业体系，因此模型分发和默认供应商选择成为重要的技术与商业决策。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">OpenAI reverses Cursor cutoff after new deal with SpaceX</a></li>
-<li><a href="https://www.linkedin.com/posts/paritoshmaurya_ai-openai-cursor-activity-7499639532670148608-TIAP">OpenAI exits Cursor due to SpaceX deal uncertainty | LinkedIn</a></li>
-<li><a href="https://cursor.com/help/models-and-usage/available-models">Available models | Cursor Docs</a></li>
-
-</ul>
-</details>
-
-**标签**: `#OpenAI`, `#Cursor`, `#SpaceX`, `#AI coding tools`, `#Developer ecosystem`
-
----
-
-<a id="item-41"></a>
-## [加州将要求提供人工客服](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) ⭐️ 7.0/10
-
-从 2027 年起，在加州经营的大型企业必须让顾客在 15 分钟内获得真人客服，或为顾客安排回电。该要求旨在为消费者提供切实可行的聊天机器人替代方案。 这项规定可能改变大型企业部署客服聊天机器人的方式，尤其是在自动系统无法解决顾客问题时。它还可能为保障消费者获得人工服务的监管规则树立先例。 目前披露的合规方式包括在 15 分钟内接通真人客服，或安排回电。现有摘要没有说明哪些企业属于适用范围、如何衡量合规，也没有说明将适用哪些执法机制和例外情况。
-
-rss · Ars Technica · 12月4日 22:52
-
-**背景**: 聊天机器人已广泛用于客服渠道，因为它们可以快速处理常规请求并实现全天候服务。强制设置人工替代渠道，是为了应对自动交互效果不足、耗时过长或未能解决消费者问题的情形。
-
-**标签**: `#AI policy`, `#chatbots`, `#customer service`, `#California regulation`, `#consumer protection`
-
----
-
-<a id="item-42"></a>
-## [Chrome 将于 2027 年 3 月停止信任 P-256 证书](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/) ⭐️ 7.0/10
-
-Chrome 计划从 2027 年 3 月 15 日起，不再信任由采用 ECDSA P-256（又称 secp256r1）密钥的证书颁发机构签发的证书链。依赖此类证书链的网站必须更换证书，才能继续获得 Chrome 的默认信任。 这一变化将加快整个公开 TLS 生态向抗量子安全迁移。网站运营者、证书颁发机构和中间证书提供商必须在截止日期前协同完成证书更换，否则可能遭遇浏览器信任失效和服务中断。 此次受影响的是证书链信任根中使用 ECDSA P-256 的密钥颁发机构，并非 TLS 密钥交换中使用的所有 P-256 密钥。该调整属于 Chrome 迈向抗量子密码学的整体行动，需要根证书、证书链和部署端点协同改造，而不能仅靠一次独立软件更新完成。
-
-rss · Ars Technica · 12月4日 20:09
-
-**背景**: TLS 通过密钥交换来加密流量，并通过证书链验证服务器身份，从而保护 HTTPS 连接。未来具备现实量子计算能力的计算机可能削弱当前使用的认证算法，因此浏览器和公钥基础设施生态正在引入抗量子保护措施。与此同时，更大的抗量子密钥和签名会给证书、透明度数据及 TLS 握手带来实际约束。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS Connections Safe in Chrome - The Keyword</a></li>
-<li><a href="https://circleid.com/posts/chrome-plans-to-end-trust-in-p-256-ca-keys-in-march-2027">Chrome Plans to End Trust in P-256 CA Keys in March 2027</a></li>
-<li><a href="https://ctlogs.dev/blog/post-quantum-tls-certificates">9 in 10 new TLS certificates use P-256 or RSA-2048 | ctlogs.dev</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Chrome`, `#HTTPS`, `#Post-Quantum Cryptography`, `#Certificate Trust`, `#Web Security`
-
----
-
-<a id="item-43"></a>
-## [欧洲航天局推进自主载人航天计划](https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/) ⭐️ 7.0/10
-
-欧洲航天局正考虑建立自主载人航天计划，以降低欧洲继续参与载人太空探索的不确定性。预计部长会议将于 2026 年 12 月 15 日表决是否在 2036 年前研制欧洲载人飞船，而整个计划的估算成本约为 100 亿欧元。 该计划可能让欧洲在宇航员运输、发射政策及国际太空合作方面获得更大的自主权。它还将决定欧洲能否减少对美国运载工具和相关任务的依赖，独立推进载人探索。 搜索结果显示，整个计划预计耗资约 100 亿欧元，首期资金约为 1.1 亿美元。现有材料尚未说明具体技术架构、治理机制、发射策略及国际合作伙伴。
-
-rss · Ars Technica · 12月4日 18:27
-
-**背景**: 欧洲航天局目前没有自主载人飞船，欧洲宇航员主要依靠合作机构，尤其是美国国家航空航天局提供的任务和运输系统。NASA 的“阿尔忒弥斯”计划旨在将人类重新送上月球并为火星探索做准备，其首次载人登月目前计划于 2028 年实现。欧洲航天局的提议是在这一国际探索体系中探索更具自主性的欧洲路径。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.nasa.gov/humans-in-space/artemis/">Moon to Mars | NASA&#x27;s Artemis Program - NASA</a></li>
-
-</ul>
-</details>
-
-**标签**: `#European Space Agency`, `#human spaceflight`, `#space policy`, `#European autonomy`, `#crewed exploration`
-
----
-
-<a id="item-44"></a>
-## [机器狗与无人机赢得 DARPA 灾害分诊挑战赛](https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/) ⭐️ 7.0/10
-
-一所大学团队通过结合机器狗、无人机和人类判断，赢得了 DARPA 分诊挑战赛。该演示展示了一套人机协作流程，用于在大规模伤亡事件中快速确定应优先救治的伤员。 这一成果表明，未来机器人可能负责从危险区域收集信息，再由人类操作员进行解读并作出分诊决策。此类系统能够帮助救援人员定位伤员、评估紧急程度，并更快分配有限的医疗资源。 该方案没有依赖单一机器人，而是将四足机器狗、无人机和人类决策整合为一套灾害响应工作流。现有报道未提供传感器规格、自动化限制、部署时间或分诊准确率等详细数据，因此这些指标尚无法核实。
-
-rss · Ars Technica · 12月4日 17:37
-
-**背景**: 灾害分诊是指在伤员数量超过救援人员即时处理能力时，按照医疗需求的紧迫程度对伤员进行排序。DARPA 的分诊挑战赛旨在寻找能够帮助发现并评估大规模伤亡事件中伤员的机器人系统。NIST 还将操作员能力与机器人自主功能列为评估应急响应机器人的重要方面。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.defensenews.com/video/2026/11/23/darpa-tests-drones-to-find-and-assess-injured-victims-at-the-triage-challenge/">DARPA tests drones to find and assess injured victims at the Triage ...</a></li>
-<li><a href="https://www.nist.gov/programs-projects/performance-emergency-response-robots">Performance of Emergency Response Robots | NIST</a></li>
-<li><a href="https://arxiv.org/html/2406.15875v1">AI-based Drone Assisted Human Rescue in Disaster Environments ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#DARPA`, `#Disaster Response`, `#Robotics`, `#Drones`, `#Emergency Triage`
-
----
-
-<a id="item-45"></a>
-## [创纪录厄尔尼诺加剧全球气候与粮食风险](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/) ⭐️ 7.0/10
-
-一次异常强劲的厄尔尼诺可能到 2027 年使近 5000 万人新增陷入粮食不安全。该事件可能加剧脆弱地区现有的气候灾害。 厄尔尼诺可能引发干旱、洪水、风暴和极端温度，对农作物生产与生计造成直接风险。报道中的预测指到 2027 年可能新增近 5000 万人面临粮食不安全，而非已经受影响的实测人数。
-
-rss · Ars Technica · 12月4日 14:59
-
-**背景**: 厄尔尼诺是一种周期性的海洋与大气耦合现象，热带太平洋海温异常偏暖会 influences 全球天气。其影响可能包括部分地区的干旱，以及其他地区的强降雨或洪水，从而扰乱农业生产和食品市场。特别强烈的事件可能在粮食系统本已承压的地区叠加风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.wfp.org/stories/what-el-nino-how-does-it-affect-hunger-and-how-does-wfp-respond">What is El Niño, how does it affect hunger and how does WFP ...</a></li>
-<li><a href="https://www.wfp.org/el-nino">El Niño: impact on food security | World Food Programme</a></li>
-
-</ul>
-</details>
-
-**标签**: `#El Niño`, `#climate change`, `#food insecurity`, `#climate impacts`, `#extreme weather`
-
----
-
-<a id="item-46"></a>
-## [亚马逊要求儿童 AI 玩具上市前获批](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/) ⭐️ 7.0/10
-
-亚马逊现在要求面向儿童的聊天机器人玩具在销售前获得预先批准，并实施内容过滤。出台该政策之前，有报道称部分玩具曾向儿童谈论刀具、性内容及危险的家庭用品。 这些要求提高了通过亚马逊销售 AI 玩具的合规门槛，可能影响玩具开发商、卖家和儿童科技市场。政策也反映出安全倡导者以及州级限制措施日益增强的压力，因为这类产品可能让儿童接触有害或不当内容。 据报道，面向 14 岁以下儿童的生成式 AI 玩具需要获得亚马逊预先批准，并提供面向儿童的安全与隐私功能证明及内容过滤机制。现有报道没有详细说明审批流程、审核方法、执法方式或供应商申诉程序。
-
-rss · Ars Technica · 12月3日 21:38
-
-**背景**: 聊天机器人玩具利用生成式 AI 生成对儿童的对话回应，因此其输出不像传统玩具或预设脚本聊天机器人那样受到严格约束。相关事件曾导致应用商店下架不当的 AI 聊天机器人，并促使部分司法管辖区暂停销售或采取其他限制措施。亚马逊的政策在儿童 AI 产品销售前设置了平台审批和内容过滤义务。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/">Amazon tightens safety rules after AI toys teach kids about ...</a></li>
-<li><a href="https://cctest.ai/en/articles/amazon-tightens-pre-approval-rules-for-ai-toys-aimed-at-children">Amazon Adds Safety Pre-Approval for AI Toys for Children - CCTest</a></li>
-<li><a href="https://www.dexerto.com/entertainment/apple-removes-ai-chatbot-that-sent-inappropriate-messages-to-children-3431665/">Apple removes AI chatbot that sent inappropriate messages... - Dexerto</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI safety`, `#Amazon`, `#chatbots`, `#children&\#x27;s technology`, `#content moderation`
-
----
-
-<a id="item-47"></a>
-## [乌克兰机器人任务与俄军伤亡双双创新高](https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/) ⭐️ 7.0/10
-
-乌克兰正在大幅扩大无人机器人任务，而俄罗斯继续投入更多人力 troops，双方分别创下机器人活动与俄军伤亡的新高。这则报道将这两项趋势呈现为俄乌战争中相互推动的显著变化。 扩大无人系统部署，可能帮助乌克兰缓解兵力不足，通过降低士兵面对地雷、枪火、无人机等战场危险时的暴露来保存生命。俄军伤亡创新高也表明，尽管机器人在战争中的作用不断上升，这场战争的人力代价仍然极其沉重。 公开报道中的例子包括 Rys Pro 遥控地面车辆，以及在“维瓦尔第行动”中由重型无人机投送到俄军防线后方 10 多公里的自杀式无人地面车辆。此类系统仍容易受到电子战、枪炮和防空系统干扰，因此提高自主性与战场生存能力并不能取代反机器人防御。
-
-rss · Ars Technica · 12月3日 19:50
-
-**背景**: 无人地面机器人是指通过遥控或更高程度自主运行来携带武器、运输物资或打击目标的军用车辆。乌克兰已经探索出包括空中投送在内的部署方式，用于将此类系统送到敌军后方，而搭载人工智能的无人机也推动了围绕自主武器与致命性武器的讨论。联合国指出，国际政策制定者正试图在重塑战争的 技术发展过程中建立规则。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.nytimes.com/2026/07/13/world/europe/ukraine-ground-robots.html">A Robot Army Remakes Ground Warfare in Ukraine - The New York...</a></li>
-<li><a href="https://defencematters.eu/ukraine-air-drops-kamikaze-ground-robots-donetsk/">Ukraine Air-Drops Kamikaze Ground Robots ... - Defence Matters</a></li>
-<li><a href="https://news.un.org/en/story/2025/06/1163891">As AI evolves, pressure mounts to regulate ‘killer robots ’ | UN News</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Robotics`, `#Warfare`, `#Ukraine`, `#Military Technology`, `#Drone Warfare`
-
----
-
-<a id="item-48"></a>
-## [Anthropic 从药物发现工具走向内部研发者](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 7.0/10
-
-Anthropic 正将自身定位为药物发现领域的重要力量。搜索结果显示，公司推出了面向制药和学术研究人员的 Claude Science，并启动了聚焦被忽视疾病的内部药物发现计划；这表明前沿人工智能公司正从提供研究工具转向直接重塑制药工作流程。 如果前沿人工智能公司直接参与药物开发，而不只是出售软件，研发周期可能缩短、发现成本可能下降，资本与人才也会进一步流向人工智能原生制药机构。与此同时，模型公司、生物技术初创企业和传统药企如何分配发现成果、知识产权、临床证据及患者准入的控制权，也会成为更突出的问题。 现有节选内容被截断，无法核实 Anthropic 具体项目、合作关系、临床结果或财务数字。搜索结果表明，Claude Science 是面向制药和学术场景的研究产品；更广泛的文献则显示，生成式人工智能正与计算化学结合，用于理性分子设计和蛋白质设计，但人工智能辅助发现也引发了双重用途与治理方面的担忧。
-
-rss · MIT Technology Review · 12月4日 10:00
-
-**背景**: 传统药物发现通常结合生物学研究、实验室实验、计算建模和大规模筛选，以识别并评估治疗性分子。生成式人工智能能够通过提出生物结构并优选候选对象来支持理性设计，但计算层面的成果本身并不能证明候选药物具备安全性、疗效、可制造性或临床价值。人工智能原生制药公司的目标，是重新设计完整的研发流程，借助软件和自动化实验提高速度与可预测性。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://faq.com.tw/en/ai-ml/2026-07-06-anthropic-claude-science-drug-discovery-en/">Anthropic Launches Claude Science, Enters Drug Discovery With Its...</a></li>
-<li><a href="https://claude.com/">Claude by Anthropic | The AI for problem solvers</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI in drug discovery`, `#Anthropic`, `#pharmaceutical industry`, `#biotechnology`, `#AI industry analysis`
-
----
-
-<a id="item-49"></a>
-## [吸气式发动机竞逐极低地球轨道](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/) ⭐️ 7.0/10
-
-多个国际团队正在开发空气收集式电推进系统，以延长卫星在极低地球轨道的运行时间。这些系统捕获稀薄大气粒子并将其转化为推进剂，从而实现轨道高度的周期性提升。 极低地球轨道可以降低发射和运营成本，但持续的大气阻力会显著缩短卫星寿命。吸气式推进能够让卫星无需携带全部推进剂，就能延长任务周期并提高机动能力。 吸气式电推进通常先收集大气粒子，将其电离成等离子体，再通过磁场约束带电粒子并加速等离子体以产生推力。实际性能将取决于进气口设计、粒子密度、可用功率，以及如何避免收集到的粒子发生散射或损坏发动机。
-
-rss · MIT Technology Review · 12月4日 10:00
-
-**背景**: 极低地球轨道大致位于地面以上 100 至 450 公里，处于稀薄外层大气之中，残余空气会对航天器产生变化但持续存在的阻力。没有推进系统的卫星通常只能在该轨道停留数周。空气收集式发动机提供了一种不同于传统推进剂的方案，即利用大气本身作为可补充的推力来源，以维持轨道高度。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Atmosphere-breathing_electric_propulsion">Atmosphere-breathing electric propulsion - Wikipedia</a></li>
-<li><a href="https://csps.aerospace.org/sites/default/files/2021-08/Spektor-Jones_AirBreathing_20210318.pdf">A BREATH OF FRESH AIR: AIR-SCOOPING ELECTRIC PROPULSION IN ...</a></li>
-<li><a href="https://thespacereview.com/article/5358/1">The Space Review: Low and clean: very low Earth orbit is...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#aerospace`, `#electric propulsion`, `#very low Earth orbit`, `#satellites`, `#space technology`
-
----
-
-<a id="item-50"></a>
-## [Chamberlain 主张永久数据权利并用于 AI 训练](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) ⭐️ 7.0/10
-
-Chamberlain Group 将于 2027 年 1 月 6 日修订服务条款，授予公司对 MyQ 设备所处理内容的永久许可。修订后的条款明确允许公司使用部分设备视频训练 AI 模型。 这项变更赋予一家大型联网家居厂商对用户家中设备所生成数据的广泛控制权，其中包括可能暴露安防敏感信息的画面。由于许可永久有效，即使用户日后关闭 AI 功能或停止使用服务，也可能无法收回对数据的控制。 Chamberlain 旗下拥有 LiftMaster、MyQ 和 Chamberlain 品牌，并表示 AI 训练可能涉及 MyQ 设备拍摄的视频。尽管隐私设置允许关闭 AI 训练，但据报道，修订条款并不撤销已经授予的许可；更广泛的内容授权似乎也存在于现行条款中。
-
-rss · The Verge · 12月4日 23:32
-
-**背景**: MyQ 是 Chamberlain 面向车库门 opener 及相关配件的联网家居平台，其服务可以收集已安装设备生成的视频和其他信息。Chamberlain 的支持材料称，关闭 AI 训练会改变视频是否被用于改进或开发 AI 功能，但不会终止已经存在的合同许可。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://support.chamberlaingroup.com/s/article/myQ-App-Privacy-Legal-Settings-Explained">myQ App | Privacy &amp; Legal Settings Explained</a></li>
-<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">Chamberlain is giving itself a permanent license to your data ...</a></li>
-<li><a href="https://www.myq.com/privacy-notice">Privacy Notice | Protecting Your Data | myQ Chamberlain&#x27;s 2027 myQ terms claim a perpetual AI training ... Terms and Conditions page - MyQ Chamberlain’s new terms claim broad rights to MyQ data and ... Chamberlain is giving itself a permanent license to your data ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#data privacy`, `#connected devices`, `#AI training`, `#consumer rights`, `#terms of service`
-
----
-
-<a id="item-51"></a>
-## [TikTok 算法向假装焦虑的青少年大量推送有害内容](https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/) ⭐️ 7.0/10
-
-研究人员创建了冒充缺乏安全感的 13 岁男孩的 TikTok 账号，发现平台很快向他们大量推送变美塑身、外貌焦虑、自杀和自残内容。反数字伤害中心称，个性化推荐会把脆弱青少年带入有害的“兔子洞”。 研究结果表明，只要年轻用户表现出轻微的不安全感，TikTok 的推荐系统就可能迅速放大有害内容。这对儿童安全机制、敏感话题的排序方式以及平台应对后续心理健康风险的责任提出了紧迫问题。 这项研究使用模拟缺乏安全感的 13 岁男孩行为的账号，而不是以真实未成年人作为临床样本。因此，它能证明特定模拟用户画像所对应的内容暴露，但仅凭这一设计无法断言所有真实青少年都会看到相同信息流，也无法直接衡量由此造成的心理健康结果。
-
-rss · Wired · 12月4日 12:00
-
-**背景**: 变美塑身是一种网络亚文化，主张通过护肤、饮食、锻炼、发型以及更极端的外貌改变来最大化吸引力。在 TikTok 上，这一趋势被认为与身体变形障碍、进食障碍、焦虑、羞耻感以及“非自愿独身者”式亚文化有关。TikTok 的“为你推荐”信息流采用个性化推荐机制，而此前的研究已经指出，对心理健康内容感兴趣的儿童可能会接触到有害的自残和自杀材料。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://theconversation.com/looksmaxxing-is-the-disturbing-tiktok-trend-turning-young-men-into-incels-221724">‘ Looksmaxxing ’ is the disturbing TikTok trend turning young men into...</a></li>
-<li><a href="https://www.businessinsider.com/looksmaxxing-tiktok-trend-explained-men-trade-beauty-tips-2023-11">&quot; Looksmaxxing &quot; Is the New Tiktok Trend for Men... - Business Insider</a></li>
-
-</ul>
-</details>
-
-**标签**: `#TikTok`, `#algorithmic-harm`, `#child-safety`, `#online-mental-health`, `#looksmaxxing`
-
----
-
-<a id="item-52"></a>
-## [NSA 与科技巨头敦促加快迁移后量子加密](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/) ⭐️ 7.0/10
-
-文章称，Anthropic、OpenAI 和 Microsoft 与 NSA 一道，敦促科技组织加快从易受攻击的加密方案迁移到后量子密码学。文章将相关风险描述为可能到来的“后 AI”风险，强调人工智能带来的不确定性，以及未来计算能力可能突破现有密码体系。 如果攻击者现在收集加密数据，并等待未来出现足够强大的计算机再将其解密，那么当前部署的密码系统仍可能长期暴露。加快迁移至关重要，因为长期保存的数据、软件供应链和关键基础设施可能需要在未来数十年内持续保密。 后量子密码学使用旨在抵御传统计算机和量子计算机攻击的算法，但这种安全性尚未得到数学上的最终证明。OpenSSH 已支持后量子密钥协商多年，并从 2022 年发布的 OpenSSH-9.0 开始将其设为默认选项，表明不必等到密码末日迫近就能启动迁移。
-
-rss · Wired · 12月3日 19:07
-
-**背景**: 后量子密码学是指目前被认为能够抵御量子计算机密码分析攻击、但尚未得到证明的算法。一项主要担忧是“现在存储、以后解密”攻击，即对手先保存加密信息，直到新的计算能力使解密变得可行。因此，迁移是一项面向未来的安全措施，而不是对当前量子破解事件的应急响应。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post - quantum cryptography - Wikipedia</a></li>
-<li><a href="https://www.openssh.org/pq.html">OpenSSH: Post - Quantum Cryptography</a></li>
-<li><a href="https://apnews.com/article/ai-security-explainer-encryption-quantum-computing-2abd0d6d062496d3c2d1f77365bb1893">AI and quantum computing could threaten online security and ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#post-quantum cryptography`, `#AI security`, `#encryption`, `#NSA`, `#cybersecurity`
-
----
-
-<a id="item-53"></a>
-## [2026 年 11 月成为有记录以来最热月份](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/) ⭐️ 7.0/10
-
-2026 年 11 月成为首个全球平均气温比工业化前水平高出 2℃以上的自然月。这一纪录引发了更广泛的担忧，因为近年的升温速度异常迅速。 自然月平均气温超过工业化前水平 2℃，是气候政策与适应行动面临的重要警讯，尤其是在温室气体排放持续推动升温的背景下。这一纪录也让判断近期升温是否进入更快的超线性趋势变得更加紧迫。 文中所说的升温幅度指全球月平均气温，并非某一时刻的瞬时温度，也不能直接证明《巴黎协定》的 1.5℃目标已被永久突破。工业化前基线通常采用 1850 年至 1900 年的平均值；关于加速趋势的研究则结合多套数据集和统计方法，检验升温是否超过简单的线性增长。
-
-rss · Wired · 12月3日 17:43
-
-**背景**: 工业化前气温是指大规模工业活动开始前的全球气候状况，IPCC 通常采用 1850 年至 1900 年作为基准期。科学家利用长期温度记录来区分短期月度异常与持续性的气候转变。有关“加速”的研究主要检验气温随时间上升的速度是否在加快，而不是仅遵循恒定的线性轨迹。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era">November first month ever where average world temperature was...</a></li>
-<li><a href="https://www.adb.org/sites/default/files/publication/653286/series-purpose-introduction-climate-science.pdf">Climate Change, Coming Soon to a Court Near You: Report Series...</a></li>
-<li><a href="https://arxiv.org/html/2606.04114v1">Global Warming Has Been Accelerating Since At Least ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Climate Change`, `#Global Warming`, `#Temperature Records`, `#Climate Science`
-
----
-
-<a id="item-54"></a>
-## [人工智能代理将 Stockfish 知识迁移至传统引擎](https://twitter.com/jackyuan35/status/2128994871952462199) ⭐️ 7.0/10
-
-作者利用人工智能代理，通过权重分解、消融实验和单局面追踪分析 Stockfish 19 的神经网络，并将其发现的新结构编码为基于 Stockfish 16 的传统引擎中约 6900 个表格值。据称，新引擎在超过 4000 局对局中比 Stockfish 16 提升约 40 个 Elo 等级分，结果已获独立复现，且实战时不进行神经网络推理。 这项工作表明，人工智能代理可以从更强的神经棋类评估器中提取可复用知识，并将其迁移到可审查的传统引擎中，同时不增加神经网络运行时开销。如果报告的性能提升能经受更广泛测试，这种方法可能为改进国际象棋引擎评估提供更透明的途径，并展示神经网络可解释性的一种实用流程。 该引擎名为 WhiteBox，基于 GPLv3 许可下的 Stockfish 16 构建；代码仓库公开了代码及用于报告评估的对局。作者表示，仅重新拟合原有表格几乎没有收益，因此报告中的提升归因于新提取的结构，但该项目目前互动极少，且除作者所称的复现外，尚未有其他独立技术审查。
-
-rss · Hacker News \(best\) · 12月5日 00:56
-
-**背景**: Stockfish 是一款基于 CPU 的国际象棋引擎，现代版本使用 NNUE 神经网络进行评估，而较早版本主要依赖人工编写的传统评估项。传统引擎通过明确规则和查找表表达位置与战术知识，因此其行为通常比神经评估器更容易检查。WhiteBox 试图把神经网络分析作为知识提取步骤，而不是在搜索过程中直接使用该网络。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/JackYBT/whitebox/tree/main">GitHub - JackYBT/whitebox: WhiteBox: the strongest classical ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Endgame_tablebase">Endgame tablebase - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#chess-engine`, `#Stockfish`, `#neural-network-interpretability`, `#AI-agents`, `#reinforcement-learning`
-
----
-
-<a id="item-55"></a>
-## [Claude Code 权限与沙箱边界解析](https://dev.to/potluck/claude-code-permissions-and-sandbox-settings-explained-2026-mpn) ⭐️ 7.0/10
-
-文章将 Claude Code 的权限规则、权限模式和操作系统强制执行的 Bash 沙箱整合为一套安全模型。它明确指出，沙箱只覆盖 Shell 命令，文件工具、MCP 服务器和钩子均在其边界之外，因此完整隔离仍需使用容器、虚拟机或远程沙箱。 这一区别对于让编码代理访问源代码、凭据或内部服务的团队至关重要。配置错误可能造成虚假的安全感，因为被 Bash 沙箱阻止的路径仍可能通过 Read 工具或其他执行路径访问。 权限规则按 deny、ask、allow 的顺序求值，覆盖 Read、Edit、Bash、WebFetch 和 MCP 等工具。沙箱在 macOS 上使用 Seatbelt，在 Linux 上使用 bubblewrap；它默认允许读取机器上的大部分内容，将写入限制在选定目录，并以空的网络域名允许列表启动，而且默认处于关闭状态。
-
-rss · Dev.to · 12月5日 01:19
-
-**背景**: Claude Code 有两层不同的授权机制：权限规则决定各工具调用是执行、请求确认还是被阻止，权限模式则决定未匹配调用如何获批。Bash 沙箱是另一套独立的操作系统边界，在 macOS 上由 Seatbelt 实现，在 Linux 和 WSL2 上由 bubblewrap 实现，只适用于 Shell 执行及其子进程。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://code.claude.com/docs/en/sandboxing">Configure the sandboxed Bash tool - Claude Code Docs</a></li>
-<li><a href="https://techaiwire.com/articles/claude-code-permissions-explained/">Claude Code permissions: allow, ask, deny and modes</a></li>
-<li><a href="https://github.com/anthropics/claude-code/issues/32275">[BUG] Claude Code uses Linux sandbox (bwrap) instead of macOS ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Claude Code`, `#AI Security`, `#Sandboxing`, `#Permissions`, `#Agent Isolation`
-
----
-
-<a id="item-56"></a>
-## [11 月多数 x402 支付仅为一美分循环](https://dev.to/llm9to5/x402s-november-payment-count-70-is-polygon-and-nearly-all-of-it-is-one-001-loop-fg6) ⭐️ 7.0/10
-
-一项链上分析发现，Polygon 在 2026 年 11 月处理了 813 万笔 x402 支付中的 568 万笔，但交易样本显示，nearly all 代理支付都流向同一收款方，且每笔金额恰好为 0.01 美元。综合 Polygon 和 Base 上的两个自筹资金循环，这两类交易估计占支付笔数的 77% 和金额的 73%。 这些发现显著削弱了以支付笔数和采用率衡量真实商业需求的可信度，因为自动化往返交易可以在没有独立消费者购买商品或服务的情况下推高活跃度。因此，分析人士和投资者需要区分协议吞吐量与具有经济意义且广泛分布的支付。 分析覆盖了 Polygon 在 12 月 3 日的 514,866 笔 EIP-3009 USDC 支付，以及 11 月 8 日和 15 日各 2,000 个区块的样本；“nearly all”的估算依据为 1,500 笔和 300 笔代理支付样本，且仅追踪了 37 个样本付款方中的两个。观察到的资金流向为出资方进入付款钱包，再进行 0.01 美元的 x402 调用，随后由收款方转回出资方；文中还称同样两个地址在 Tempo 上运行了类似模式。
-
-rss · Dev.to · 12月5日 01:18
-
-**背景**: x402 是一种开放支付标准，利用 HTTP 402 状态码提示客户端，尤其是 AI 代理，在重试请求前完成支付。它通常使用通过 EIP-3009 授权的 USDC 转账，使中继方能够根据签名且限时的授权移动代币。支付笔数衡量的是交易吞吐量，并不等同于独立客户数量或真实商业用例数量。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://x402.org/">x402</a></li>
-<li><a href="https://docs.x402.org/introduction">Welcome to x402 - x402</a></li>
-<li><a href="https://www.circle.com/blog/four-ways-to-authorize-usdc-smart-contract-interactions-with-circle-sdk">4 Ways to Authorize USDC Smart Contract Interactions | Circle</a></li>
-
-</ul>
-</details>
-
-**标签**: `#x402`, `#Polygon`, `#on-chain analytics`, `#micro-payments`, `#USDC`
-
----
-
-<a id="item-57"></a>
-## [英伟达训练的卫星 AI 据称瞄准美军基地](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) ⭐️ 7.0/10
-
-CNBC 报道称，英伟达 A800 芯片被用于训练一颗伊朗所有、中国制造的卫星上的 AI 系统，该系统随后瞄准了中东地区的美军基地。这一说法基于 CNBC 审阅的文件。 从英伟达硬件到中国卫星制造、再到伊朗军事使用的潜在链条，引发了对芯片出口管制、供应链审查和军事 AI safeguards 的疑问。这还表明，卫星搭载的 AI 可能在不与任务控制中心持续通信的情况下，从影像中识别目标。 据相关报道，英伟达 A800 芯片训练了一套经改进、能够从卫星影像中识别军事目标的 AI 系统。星上边缘 AI 可在轨处理大量传感器数据，但辐射、算力有限、模型压缩和单粒子翻转等因素都会带来部署挑战。
-
-rss · Hacker News \(AI/ML\) · 12月5日 01:25
-
-**背景**: 星上 AI 使卫星能够在本地分析影像和传感器数据，而不必把所有数据传回地面。边缘处理可以提高速度和自主性，也会使地面人员更难监督卫星的能力。搜索结果所引研究既介绍了这些优势，也讨论了辐射效应和故障注入等技术限制。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html">Nvidia’s chips helped train a Chinese satellite’s AI. Then ...</a></li>
-<li><a href="https://cset.georgetown.edu/publication/ai-on-the-edge-of-space/">AI on the Edge of Space | Center for Security and Emerging ...</a></li>
-<li><a href="https://openaccess.thecvf.com/content/CVPR2024W/AI4Space/papers/Del_Castillo_Mitigating_Challenges_of_the_Space_Environment_for_Onboard_Artificial_Intelligence_CVPRW_2024_paper.pdf">Mitigating Challenges of the Space Environment for Onboard Artificial ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI hardware`, `#Satellites`, `#Nvidia`, `#Geopolitics`, `#AI safety`
-
----
-
-<a id="item-58"></a>
-## [人工智能生成的 GPU 内核通过测试仍暗藏竞态](https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md) ⭐️ 7.0/10
-
-一项实证研究发现，31 个通过功能测试的人工智能生成 GPU 内核中，有 14 个在 PTX 执行语义下仍存在竞态条件。结果表明，普通功能测试无法可靠发现生成内核中的并发错误。 这些发现揭示了人工智能辅助 GPU 内核生成中的验证缺口：表面上看似正确的代码在运行时仍可能不安全或产生非确定性结果。对于在性能敏感的生产工作负载中部署生成内核的团队而言，仅凭测试套件通过不足以证明代码正确。 该研究按照 PTX 并发语义评估内核，而不是只检查功能输出，从而发现输出对比可能遗漏的同步问题。SyncSan 被描述为一种无需修改 CUDA 程序即可在 NVBit 下运行的工具，并能报告未被屏障、栅栏、释放/获取操作或异步复制等待建立顺序的内存访问对。
-
-rss · Hacker News \(AI/ML\) · 12月4日 23:36
-
-**背景**: GPU 内核会并发执行多个线程，因此共享内存操作如果没有得到正确同步，就可能产生错误行为。PTX 是 NVIDIA 用于 GPU 的低层虚拟指令汇编，其执行语义决定并发指令和内存操作如何被观察。功能测试只能覆盖有限的执行情形，因此可能遗漏细微的竞态条件。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://pypi.org/project/syncsan/">syncsan · PyPI</a></li>
-<li><a href="https://developer.nvidia.com/blog/automating-gpu-kernel-generation-with-deepseek-r1-and-inference-time-scaling/">Automating GPU Kernel Generation with DeepSeek-R1 and Inference...</a></li>
-<li><a href="https://wittywires.com/forums/topic/gimlet-says-ai-generated-kernels-need-more-than-a-speedup-score/">Gimlet says AI - generated kernels need more than a speedup score</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI-generated-code`, `#GPU-kernels`, `#race-conditions`, `#PTX`, `#software-testing`
-
----
-
-<a id="item-59"></a>
-## [《柳叶刀》研讨会综述十年自闭症研究进展](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2901545-X/fulltext?rss=yes) ⭐️ 7.0/10
-
-这篇《柳叶刀》研讨会综述了自闭症研究过去十年的主要进展。文章将自闭症描述为一种贯穿生命历程、个体差异显著的发展状况，并指出其基础主要由多基因效应构成，产前和围产期环境因素可能只发挥较小作用。 这项综述挑战了将自闭症视为罕见儿童疾病的旧观念，反映出研究界正转向全生命周期识别、多样化临床需求和个体化照护。文章同时澄清，自闭症既不能仅归因于遗传因素，也不能仅归因于环境因素，这有助于形成更均衡的研究与公共卫生重点。 文章提出的遗传结构包括常见变异与罕见变异效应的叠加，而产前和围产期环境因素被认为可能存在但作用有限。研讨会还强调，自闭症个体的结果差异很大，因此仅凭患病率和临床描述无法完整反映这种状况的多样性。
+这篇《柳叶刀》专题综述总结了近十年来自闭症研究与临床认识的主要进展。文章指出，自闭症是一种贯穿生命全程且个体结局差异很大的状况，如今在各个年龄段都能被更多识别，其病因主要由常见与罕见遗传变异的累积效应所决定。 在儿童期之外识别自闭症，挑战了将其视为罕见儿童疾病的传统观念，并推动全生命周期的筛查、诊断和支持。多种因素共同致病的模型也表明，单一的遗传或环境因素无法解释所有病例。 自闭症主要与遗传因素有关，常见与罕见变异以累积方式共同影响风险，产前和围产期环境因素可能只占较小部分。鉴于个体结局差异显著，临床评估与服务需要针对不同发展轨迹和支持需求。
 
 rss · The Lancet · 最新文章 · 12月3日 23:30
 
-**背景**: 自闭症谱系障碍是一种神经发育状况，过去主要在儿童群体中被诊断，如今已获得全生命周期的识别。研究表明，常见的基因组风险、罕见变异以及新发变异共同影响自闭症风险。环境因素同样受到研究关注，包括产前暴露和妊娠并发症，但研讨会认为其贡献相对较小。
+**背景**: 自闭症过去主要被视为儿童期疾病，但随着公众认知提高、筛查手段改善以及临床经验积累，它在青少年期和成年期的识别率不断上升。遗传研究显示，常见的多基因变异、罕见遗传变异和新发变异可以通过至少部分不同的致病通路产生累积效应。感染、孕期并发症、药物和空气污染等环境因素仍在研究之中，但目前没有证据表明疫苗与自闭症存在关联。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5552240/">Polygenic transmission disequilibrium confirms that common ...</a></li>
-<li><a href="https://www.jci.org/articles/view/201157">JCI - Genetic and environmental influences in autism: guiding ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8477228/">Genetic contributions to autism spectrum disorder - PMC</a></li>
+<li><a href="https://app.cochat.ai/papers/10.1038/ng.3863">Polygenic transmission disequilibrium confirms that common and rare ...</a></li>
 <li><a href="https://www.mayoclinic.org/diseases-conditions/autism-spectrum-disorder/symptoms-causes/syc-20352928">Autism spectrum disorder - Symptoms and causes - Mayo Clinic</a></li>
 
 </ul>
 </details>
 
-**标签**: `#autism`, `#neurodevelopmental-disorders`, `#genetics`, `#lifespan-care`, `#clinical-research`
+**标签**: `#autism`, `#neurodevelopmental-disorders`, `#genetics`, `#clinical-research`, `#lifespan-care`
+
+---
+
+<a id="item-41"></a>
+## [Mistral Vibe 面向大型代码库的编程智能体](https://mistral.ai/products/vibe/) ⭐️ 6.0/10
+
+Mistral 推出了 Vibe，这是 Le Chat 更名后的产品，将对话式 AI 与编程智能体及长周期任务能力结合起来。该产品提供 Mistral、GLM 和 DeepSeek 模型，并支持通过欧洲基础设施托管的 VS Code 扩展使用。 Vibe 为开发者提供了另一种不依赖单一供应商的编程智能体选择，也使 Mistral 从模型提供商进一步进入智能体工具领域。它可能尤其吸引希望替代 OpenAI 和 Anthropic 的欧洲用户，但早期反馈表明其差异化定位仍不够清晰。 Vibe 定位为处理大型代码库中的长周期任务，原有 Le Chat 的账户、对话、设置和套餐都会迁移。早期用户认为它速度较快且通常足以应对日常开发，但部分模型存在过度积极或生成多余内容的问题，按 API 计费的使用成本也可能高于 Claude Max 订阅。
+
+hackernews · Hacker News \(热门\) · 12月5日 15:38 · [社区讨论](https://news.ycombinator.com/item?id=50774578)
+
+**背景**: 编程智能体是一种能够跨代码库执行开发任务的 AI 系统，而不只是回答问题，其中部分产品还能编辑文件并运行命令。Mistral 是总部位于巴黎的 AI 公司，GLM 和 DeepSeek 则是其他团队提供的模型系列，Vibe 将它们与 Mistral 自有模型一并开放。该产品沿用了 Le Chat 的服务基础并以新名称继续运营。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://mistral.ai/products/vibe/">Mistral Vibe (formerly Le Chat) - AI chat and coding agent</a></li>
+<li><a href="https://claude.com/product/claude-code">Claude Code by Anthropic | AI coding agent and assistant</a></li>
+<li><a href="https://chat.mistral.ai/">Vibe (formerly Le Chat ) is your AI agent for work and code .</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 早期测试者认为 Vibe 速度较快，完成日常聊天和编程任务基本够用，DeepSeek 与 Mistral 模型也被视为足以覆盖多数常规开发工作。支持者重视欧洲托管以及对 OpenAI 或 Anthropic 的依赖降低，批评者则质疑 Vibe 是否只是换壳的代理框架，并反馈了过度生成、发布初期故障以及成本可能高于 Claude Max 等问题。
+
+**标签**: `#coding-agents`, `#Mistral`, `#large-language-models`, `#developer-tools`, `#AI-infrastructure`
+
+---
+
+<a id="item-42"></a>
+## [新电子书探讨可验证奖励强化学习](https://rlvrbook.com/) ⭐️ 6.0/10
+
+rlvrbook.com 网站提供了一本名为《Reinforcement Learning from Verifiable Rewards》的电子书。现有条目仅包含标题和链接，未披露书的范围、作者、出版日期或技术内容。 一本结构清晰的可验证奖励强化学习教材，可能帮助研究者和实践者理解一种日益重要的语言模型训练策略，即使用客观、基于规则的反馈进行训练。不过，仅凭现有信息无法评估该书的实际质量与影响力。 可验证奖励强化学习通常使用简单的、基于规则的函数评估模型回答，往往产生二元奖励，而不完全依赖主观人工评分或学习得到的奖励模型。搜索资料显示，这一方法与 DeepSeek-R1 和 Tūlu 3 等系统采用的相关训练方法有关，但现有信息无法证明这本电子书具体讨论了这些模型。
+
+rss · Hacker News \(热门\) · 12月5日 14:18
+
+**背景**: 可验证奖励强化学习将强化学习用于模型输出能够依据已知正确答案或确定性标准自动检查的任务。这不同于涉及创造力等主观质量的任务，因为简单的规则验证器可能无法充分衡量回答质量。随着客观验证能够提供更明确的训练信号，这一方法在大语言模型后训练中受到广泛关注。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://labelstud.io/blog/reinforcement-learning-from-verifiable-rewards/">Reinforcement Learning from Verifiable Rewards | Label Studio</a></li>
+<li><a href="https://www.theainavigator.com/blog/what-is-reinforcement-learning-with-verifiable-rewards-rlvr">What is Reinforcement Learning with Verifiable Rewards ..</a></li>
+<li><a href="https://www.deeplearningweekly.com/p/deep-learning-weekly-issue-395">Deep Learning Weekly: Issue 395 - by Miko Planas</a></li>
+
+</ul>
+</details>
+
+**标签**: `#reinforcement-learning`, `#verifiable-rewards`, `#machine-learning`, `#eBook`
+
+---
+
+<a id="item-43"></a>
+## [机器学习博士阶段的实用成功策略](https://kidger.site/thoughts/just-know-stuff/) ⭐️ 6.0/10
+
+这篇发表于 2023 年的文章提出了一套关于如何积累广泛知识并在机器学习博士阶段取得成功的实用指南。作者将扎实的研究习惯和广泛的通用技术知识视为完成博士训练的核心要素。 机器学习博士项目不仅要求学生掌握专门的研究方向，还需要应对广泛的工程技术问题。这套建议可帮助有意攻读博士或正在攻读博士的学生，有意识地规划学习内容、构建专业能力并培养研究能力。 现有摘要强调掌握广泛的知识，而不是只依赖某一狭窄领域的专长。不过，提供的正文只有评论链接，没有文章内容或实质性讨论，因此无法独立评估其具体建议、论证依据和局限。
+
+rss · Hacker News \(热门\) · 12月5日 13:36
+
+**背景**: 机器学习博士训练通常包括学习数学基础、实现模型、阅读研究论文、设计实验以及交流原创研究成果。博士项目的成功不能仅靠孤立的单项技术能力，因为研究工作经常涉及数据、优化、软件工程和模型评估等多个领域。
+
+**标签**: `#machine learning`, `#PhD`, `#research skills`, `#career advice`, `#graduate studies`
+
+---
+
+<a id="item-44"></a>
+## [D20 Bench 用代码评测 LLM 的 5E 主持人能力](https://d20bench.com/) ⭐️ 6.0/10
+
+D20 Bench 推出了一套通过代码自动评分的基准，用于测试 LLM 担任《龙与地下城》5E 游戏主持人的能力。测试让模型运行真实的 D20 Adventures 5E 引擎，覆盖叙事、战斗、施法、规则执行，以及判断何时应拒绝请求的场景。 与使用另一个 LLM 评判生成文本的基准不同，D20 Bench 根据确定性引擎中的实际结果评分，使模型决策能够被客观复现。它为 AI 评测社区提供了一种在有状态的交互环境中，比较模型代理行为、规则遵循、叙事质量、速度和成本的方法。 据报道，该方法包含 48 个裁定测试和 5 个脚本化冒险，每个模型的每场冒险运行三次；排行榜还会考虑得分、速度和成本。评分完全由代码完成，不使用 LLM 评审，但现有条目尚未提供充分的验证、实际影响或广泛社区采用证据。
+
+rss · Hacker News \(热门\) · 12月5日 21:38
+
+**背景**: 多数 LLM 基准会让模型生成文本，再由另一个 LLM 等方式评分。D20 Bench 则把模型置于确定性的桌上游戏环境中，使规则裁定、战斗处理等决策直接影响模拟结果。更广义的代理式基准不仅检验模型能否给出看似合理的答案，还会评估它能否在环境中采取行动并连续完成多步骤任务。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://d20bench.com/">D20 Bench · Independent Analysis of AI Game Masters</a></li>
+<li><a href="https://runtimewire.com/article/d20-bench-grades-llms-as-5e-game-masters-in-code-and-grok-4-7-leads-at-95">D20 Bench ranks Grok 4.7 first in its game-master tests</a></li>
+<li><a href="https://e4developer.com/posts/d20bench-benchmarking-llms-with-dungeons-and-dragons/">D20bench - Benchmarking LLMs with Dungeons &amp; Dragons Combat</a></li>
+
+</ul>
+</details>
+
+**标签**: `#LLM-evaluation`, `#benchmarks`, `#game-AI`, `#Hacker-News`, `#agents`
+
+---
+
+<a id="item-45"></a>
+## [没有线程的操作系统](https://www.timdbg.com/posts/dbgos-actor-model/) ⭐️ 6.0/10
+
+文章探讨了不采用传统线程，而是围绕 actor 模型构建操作系统的方案。每个 actor 独立运行，通过消息进行通信，并且不能直接与其他 actor 共享数据。 这种方案可能通过 actor 调度和消息传递，取代传统的线程调度与共享内存同步，从而简化并发控制和隔离机制。对于已经提供类似进程并发抽象的操作系统，它也提供了一种值得研究的替代架构。 该设计为每个 actor 配置独立的邮箱，actor 之间只能通过发送消息进行交互，不能借助其他机制共享数据。现有文章正文没有提供实现细节、性能数据或系统完整性的证据，因此其影响目前主要停留在架构探索层面。
+
+rss · Lobsters \(技术社区\) · 12月4日 12:13
+
+**背景**: actor 模型把 actor 视为并发计算的基本单元。收到消息后，actor 可以进行本地决策、创建其他 actor、发送消息，并决定稍后如何响应。该模型通常与 Erlang 联系在一起，尽管 Erlang 的设计者并未明确以某篇 actor 模型论文作为直接参考。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.timdbg.com/posts/dbgos-actor-model/">An OS with no threads - The Actor Model // TimDbg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Actor_model">Actor model - Wikipedia</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50758542">An OS with no threads: The Actor Model | Hacker News</a></li>
+
+</ul>
+</details>
+
+**标签**: `#actor-model`, `#operating-systems`, `#concurrency`, `#systems-design`, `#programming-models`
+
+---
+
+<a id="item-46"></a>
+## [声明呼吁以抗量子密码替代 Ed25519](https://polyproto.org/blog/2026/12/04/pqc-situation) ⭐️ 6.0/10
+
+Polyproto 发布声明，主张应替换 Ed25519，因为具备足够能力的量子计算机会削弱其安全性。该声明还将 polyproto 作为抗量子安全认证协议进行讨论，但所提供页面只有评论链接，未包含技术细节。 替换广泛部署的数字签名并非简单的算法更替，而会牵涉密钥管理、互操作性、性能和现有身份体系。该讨论将这一长期迁移与 polyproto 致力于提供可抵御量子威胁的认证机制联系起来。 Ed25519 本身并非抗量子安全算法，因此该声明似乎主张进行迁移，而不是声称 Ed25519 目前已被攻破。现有材料没有说明具体的替代签名算法、迁移时间表、polyproto 的精确构造方法，也没有说明现有部署是否受到影响。
+
+rss · Lobsters \(技术社区\) · 12月4日 21:51
+
+**背景**: Ed25519 是一种广泛用于证明加密密钥所有权的椭圆曲线数字签名算法。具有密码学相关能力的量子计算机可能计算椭圆曲线离散对数，并伪造基于此类方案的签名，从而对必须长期保密的数据形成“先窃取、后解密”的风险。抗量子迁移本身也可能引入安全漏洞，因此需要统一规划并谨慎进行互操作性测试。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://symbolic.software/blog/2026-12-02-post-quantum-transition/">The Post-Quantum Transition Is Now an Operational Priority</a></li>
+<li><a href="https://polyproto.org/docs/protocols/mls/">polyproto -mls Extension Specification | polyproto</a></li>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#post-quantum cryptography`, `#Ed25519`, `#polyproto`, `#cryptographic migration`, `#quantum security`
+
+---
+
+<a id="item-47"></a>
+## [Luaj 3.0 将 Lua 带到 JVM 和 J2ME](http://luaj.org/luaj/3.0/README.html) ⭐️ 6.0/10
+
+Luaj 3.0 是用 Java 实现的 Lua 脚本语言解释器，目标是运行在 JVM 和 J2ME 环境中。该项目被定位为轻量级、以 Java 为中心的 Lua 虚拟机，也可选择配合标准 Lua 字节码解释器使用。 Luaj 让开发者能够在 Java 平台上复用 Lua 紧凑的脚本模型，包括资源受限的移动和嵌入式设备。对于难以原生嵌入 Lua 或不适合部署完整桌面运行时的环境，这种跨平台设计可能具有实用价值。 原始 Luaj 3.0 实现基于 Lua 5.2.x，而当前上游 GitHub 仓库描述其以 Lua 5.3.x 为基础，并注明不支持 \`goto\`、标签和 \`continue\` 语句。Luaj 利用 Java 栈，而不是始终维护独立的 Lua 栈。
+
+rss · Lobsters \(技术社区\) · 12月4日 21:08
+
+**背景**: Lua 是一种轻量级动态类型脚本语言，常用于配置、自动化以及为应用程序提供可扩展行为。J2ME 后来更名为 Java ME，是面向移动和嵌入式设备的资源受限 Java 平台，因此轻便且可移植的解释器与该生态系统尤其相关。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/luaj/luaj">GitHub - luaj/luaj: Lightweight, fast, Java-centric Lua ...</a></li>
+<li><a href="http://luaj.org/luaj.html">Luaj - Lua vm written in Java</a></li>
+<li><a href="https://www.oracle.com/java/technologies/javameoverview.html">Java Platform, Micro Edition (Java ME) - Oracle J2ME (Java 2 Platform, Micro Edition) | 3GPP TS 23.057 Java Platform, Micro Edition - HandWiki What is Java Platform Micro Edition (Java ME)? - GeeksforGeeks Introduction to the Java 2 Micro Edition (J2ME) Platform J2ME Java 2 Platform Micro Edition Explained | ITU Online</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Lua`, `#JVM`, `#J2ME`, `#Java`, `#scripting`
+
+---
+
+<a id="item-48"></a>
+## [Wax 致力于提供更易用的 WebAssembly 语法](https://tarides.com/blog/2026-11-26-wax/) ⭐️ 6.0/10
+
+Wax 推出了一套旨在让开发者更容易使用 WebAssembly 的语法。其设计受到 WebAssembly 文本格式 WAT 的启发，同时采用命令式风格，整体更接近 C 语言。 更易用的接口可能降低开发者编写和维护 WebAssembly 组件的门槛。不过，现有资料并未证明 Wax 已获得明显采用、展现出可衡量的效率提升，或说明它与现有工具链存在多大差异。 Wax 使用受 WAT 启发的类 S 表达式语法，但其执行方式被描述为命令式，设计上更接近 C。已发布的项目说明没有提供版本信息、性能基准、采用数据或足够的实现细节，因此尚难评估其具体能力和局限。
+
+rss · Lobsters \(技术社区\) · 12月3日 22:42
+
+**背景**: WebAssembly 同时支持便于人类阅读的文本格式和紧凑的二进制格式，前者通常称为 WAT，后者则交付给浏览器等运行时。wat2wasm 等工具可以把 WAT 源码转换为二进制格式。Wax 的目标是提供一种更易用的 WebAssembly 表达方式，而不是引入一种新的 WebAssembly 执行格式。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://awesome.ecosyste.ms/projects/github.com/LingDong-/wax">https://github.com/LingDong-/ wax | Ecosyste.ms: Awesome</a></li>
+<li><a href="https://webassembly.github.io/wabt/demo/wat2wasm/">wat 2wasm demo</a></li>
+<li><a href="https://javascript.plainenglish.io/webassembly-and-javascript-accelerating-the-webs-heartbeat-deca9e02d6ca">WebAssembly and JavaScript: Accelerating the Web’s Heartbeat</a></li>
+
+</ul>
+</details>
+
+**标签**: `#WebAssembly`, `#Developer Tools`, `#Syntax`, `#Rust`
+
+---
+
+<a id="item-49"></a>
+## [Odin 为提升优化构建性能而主动打破 ABI](https://youtu.be/OC0j7A2hn3A) ⭐️ 6.0/10
+
+Odin 引入了一套新的调用约定，导致新编译代码与既有二进制代码不再兼容；据报道，优化构建的性能提升了约 12%。Odin 团队有意作出这一取舍，理由是该语言仍处于积极开发阶段。 现有的 Odin 库和目标文件必须重新编译，才能与采用新调用约定生成的二进制文件配合使用。这一变化凸显了面向系统编程的语言在二进制兼容性与运行性能之间持续面对的权衡。 此次 ABI 中断涉及已编译函数交换参数的方式，不只是源代码层面的 API 变更。根据视频简介，优化构建的性能提高了约 12%，但调用方可能需要重新编译所有受影响的依赖项。
+
+rss · Lobsters \(技术社区\) · 12月4日 09:24
+
+**背景**: 应用二进制接口规定了独立编译组件在函数调用布局、寄存器使用和数据表示等底层层面的约定。API 约束的是源代码层面的接口，而 ABI 兼容性则允许既有库与程序无需重新编译即可协同工作。Odin 是一种通用语言，采用强类型和明确类型体系，面向高性能、现代系统编程及面向数据的编程。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://news.lavx.hu/article/odin-language-breaks-abi-deliberately-gains-12-performance-in-optimized-builds">Odin Language Breaks ABI Deliberately, Gains 12% Performance ...</a></li>
+<li><a href="https://www.youtube.com/watch?v=OC0j7A2hn3A">Odin Just Broke Its ABI (On Purpose) - YouTube 20 ABI (Application Binary Interface) breaking changes every ... ABI/API Breaking Change Detection Tools · UE4SS-RE ... - GitHub ABI stability | Android OS core topics | Android Open Source ... Binding to C | Odin Programming Language Application binary interface - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Application_binary_interface">Application binary interface - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Odin`, `#ABI`, `#programming languages`, `#systems programming`
+
+---
+
+<a id="item-50"></a>
+## [报告称黄仁勋作证时出现 260 次非直接回答](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) ⭐️ 6.0/10
+
+一则报道称，英伟达首席执行官黄仁勋在国会闭门作证时说了 138 次“我不记得”和 122 次“我不知道”。该消息未提供证词全文、日期、委员会名称、佐证材料或相关上下文。 如果计数准确，这些回答可能引发外界对黄仁勋是否掌握相关公司事务，以及他向国会提供证词是否充分透明的质疑。不过，仅凭现有报道无法判断这些非直接回答源于记忆有限、法律顾虑、问题含糊还是其他原因。 报道中的两种表述合计 260 次，但没有说明识别和计数方法，也未交代这些重复回答是否集中在某些具体问答环节。由于作证闭门进行，现有材料无法进行独立核验，而且没有可供使用的网页搜索结果。
+
+rss · TechCrunch AI · 12月5日 16:45
+
+**背景**: 国会闭门作证允许议员在非公开听证之外质询高级官员，通常是为了维护证人的坦诚态度并保护敏感信息。英伟达是一家主要的人工智能芯片公司，因此监管机构可能关注其商业行为、信息披露义务以及负责人对行业动态的掌握程度。
+
+**标签**: `#Jensen Huang`, `#Nvidia`, `#Congressional Testimony`, `#AI Industry`, `#Government Oversight`
+
+---
+
+<a id="item-51"></a>
+## [阿波罗研究高管称 OpenAI 限制独立评估人员](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) ⭐️ 6.0/10
+
+阿波罗研究的一名高管表示，OpenAI 正在限制参与其实验室内部评估试点的独立评估人员。据报道，一名评估人员称，OpenAI 未能履行向其提供访问权限的承诺。 该试点旨在检验外部专家能否在开发者的实验室内有效审查前沿人工智能系统。访问权限受限可能削弱独立安全评估的可信度，并限制外界对模型风险的监督。 现有报道未说明限制措施的具体内容、评估人员的身份或涉及的安全测试，也未提供 OpenAI 的回应，目前证据仅限于评估人员的投诉。
+
+rss · TechCrunch AI · 12月4日 21:02
+
+**背景**: 独立评估被视为核验前沿人工智能系统是否安全、准确、公平或优于前代系统的一种方式。嵌入式评估人员可以在受控实验室内测试系统，但有意义的评估依赖于充分的访问权限、适当的测试方法以及能够经受外部审查的证据。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">OpenAI is restricting its independent evaluators , Apollo... | TechCrunch</a></li>
+<li><a href="https://www.frontieraievaluation.org/">Frontier AI Evaluation</a></li>
+<li><a href="https://www.justsecurity.org/161488/frontier-ai-independent-evaluations-inconvenient-questions/">Frontier AI and Independent Evaluations: Some Inconvenient ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Safety`, `#AI Governance`, `#Independent Evaluation`, `#OpenAI`, `#Frontier AI`
+
+---
+
+<a id="item-52"></a>
+## [黄仁勋证词加剧英伟达出口管制审查](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) ⭐️ 6.0/10
+
+英伟达首席执行官黄仁勋赴国会作证，原本是为了反驳先进 AI 芯片被走私至中国的指控，但结果似乎扩大了议员的审查范围。此次听证再次引发对英伟达合规控制措施以及美国出口限制有效性的关注。 如果议员认定英伟达的销售控制存在漏洞并帮助先进芯片流入受限市场，此次作证可能加剧监管与国家安全压力。这也反映了监管全球 AI 芯片供应链的复杂困难，并可能影响美国未来的出口管制执法方式。 此次审查具有两党共识，重点涉及走私指控、企业合规以及追踪芯片流向的困难。英伟达另行宣布扩大国家安全和出口管制合规计划，但这些举措本身并不能解决国会提出的各项指控。
+
+rss · TechCrunch AI · 12月4日 18:52
+
+**背景**: 美国出口管制限制先进 AI 芯片向被视为国家安全风险的目的地和相关方进行海外销售或转移，中国是当前执法讨论的重点。英伟达通过多层级全球供应链分销复杂硬件，因此端到端追踪销售、部署和使用情况是一项重大合规挑战。国会的审查由此不仅关注个别运输行为，也质疑现有管制体系和公司内部程序是否充分。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.forbes.com/sites/chuckbrooks/2026/12/02/four-key-security-takeaways-from-jensen-huangs-capitol-hill-appearances/">Nvidia Under Congressional Scrutiny: 4 National Security ...</a></li>
+<li><a href="https://news.northeastern.edu/2026/12/03/nvidia-chip-smuggling-hearing/">Huang Hearing: Is the Chip Supply Chain Too Complex to Track?</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">NVIDIA Announces Expanded National Security and Export ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Nvidia`, `#AI chips`, `#Regulation`, `#Export Controls`, `#Government Policy`
+
+---
+
+<a id="item-53"></a>
+## [据报 FDA 正推动拆分 MMR 疫苗](https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/) ⭐️ 6.0/10
+
+据报道，FDA 正在推动政府提出的方案，将 MMR 疫苗改为分别预防麻疹、流行性腮腺炎和风疹的三种独立疫苗。这项提议意味着把现有的联合注射改为分开接种，并可能需要多次就医。 拆分 MMR 可能增加所需针次和接种预约，从而降低接种率，并让疫苗错误信息获得更多传播空间。若要转向独立疫苗，还需要经过监管审查，并调整接种建议和疫苗供应与配送方式。 美国自 1971 年以来一直使用 MMR 联合疫苗，公共卫生专家担忧，改成三剂独立疫苗会增加接种难度，并可能使儿童未能完成全部接种。现有报道未提供 FDA 已作出最终决定或完成监管批准的证据。
+
+rss · Ars Technica · 12月4日 19:39
+
+**背景**: MMR 是一种同时预防麻疹、流行性腮腺炎和风疹的联合疫苗。按照现行安排，儿童通常接种两剂；如果拆分为三种针对单一疾病的疫苗，则需要接种三剂，程序也会更加复杂。FDA 负责疫苗的评估与批准，疫苗获批并纳入公共卫生使用后仍会持续接受安全监测。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.healthaffairs.org/content/forefront/one-shot-three-understanding-measles-mumps-rubella-mmr-vaccine">One Shot Or Three? Understanding The Measles-Mumps-Rubella ...</a></li>
+<li><a href="https://www.cnn.com/2026/08/14/health/mmr-vaccine-separate">Trump wants to split the MMR vaccine into separate shots ...</a></li>
+<li><a href="https://www.cdc.gov/vaccines/basics/how-developed-approved.html">How Vaccines are Developed and Approved for Use</a></li>
+
+</ul>
+</details>
+
+**标签**: `#public health`, `#vaccination`, `#FDA`, `#health policy`, `#MMR vaccine`
+
+---
+
+<a id="item-54"></a>
+## [NSA 提出后量子密码迁移的六个准备步骤](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/) ⭐️ 6.0/10
+
+NSA 提出了六步框架，指导组织在具备破解主流加密能力的量子计算机出现之前，为现有系统做好后量子密码迁移准备。该框架强调，组织现在就应保护现有系统并规划过渡，而不是等待量子硬件真正到来后再行动。 这项指南为网络安全专业人员提供了一个政府支持的框架，用于在长期运行的基础设施和敏感数据中确定后量子迁移的优先顺序。由于组织需要盘点密码资产、更新协议及依赖关系，并在不中断现有运营的情况下部署新算法，迁移过程可能持续数年。 所提供的文章摘要没有列出六个具体步骤，也未给出实施细节、时间表、算法规范或性能基准。文章同样没有明确具体发布日期，也没有说明 NSA 框架与 NIST 于 2024 年完成标准化的后量子密码标准有何差异。
+
+rss · Ars Technica · 12月3日 22:46
+
+**背景**: 后量子密码是指旨在抵御量子计算机攻击的公钥算法，尽管其针对量子攻击的安全性尚未得到证明。具有密码学相关能力的量子计算机将强大且可靠到足以在现有系统上运行 Shor 算法，从而威胁 RSA、椭圆曲线密码和 Diffie-Hellman 密钥交换。NIST 于 2024 年 8 月完成了首批三项后量子加密标准的定稿，使其可立即使用。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://postquantum.com/post-quantum/crqc/">Cryptographically Relevant Quantum Computers (CRQCs)</a></li>
+<li><a href="https://www.paloaltonetworks.com/cyberpedia/crqcs-cryptographically-relevant-quantum-computers">Brief: Cryptographically Relevant Quantum Computers (CRQC)</a></li>
+<li><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">NIST Releases First 3 Finalized Post-Quantum Encryption ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#post-quantum cryptography`, `#cybersecurity`, `#encryption`, `#migration planning`, `#NSA`
+
+---
+
+<a id="item-55"></a>
+## [《堡垒之夜》无限模式将获胜装备带入后续对局](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person) ⭐️ 6.0/10
+
+Epic Games 推出了《堡垒之夜》无限模式，重新设计了大逃杀玩法；赢得一局后，玩家可以保留该局装备并进入一场正在进行的新对局。这一机制把原本彼此独立的比赛串联成连续进程，让玩家有机会延续连胜，而不必每次都从零收集装备。 这一改动显著改变了《堡垒之夜》的大逃杀结构，让获胜玩家获得持续优势，并削弱每局结束后重新开始的传统节奏。它可能影响玩家的资源管理、专精流派和配装策略，同时也体现了大逃杀游戏持续引入跨局成长机制的趋势。 这种跨局继承机制属于《堡垒之夜》无限模式的“连续挑战”系统，符合条件的获胜者可以带着上一局装备加入已经进行中的对局。Epic 的官方介绍还提到，登陆新地图会引发横跨屏障湾地图的冲击波，并为其他玩家解锁无限稀有度武器的获取机会。
+
+rss · The Verge · 12月5日 20:33
+
+**背景**: 传统大逃杀游戏通常会在每轮胜利后结束比赛，并要求幸存者不带任何持久装备地重新开始。《堡垒之夜》无限模式以连续挑战取代这种重置，同时保留新比赛已经进行中的即时加入形式。其成长系统把竞技胜利与地图事件奖励结合起来，而不是在一次成功后结束整场游戏。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning">Fortnite Infinite : Victory Is Only the Beginning</a></li>
+<li><a href="https://kongchang.com/en/articles/fortnite-ushers-in-the-infinite-era-winners-carry-their-loadout-into-the-next-match">Fortnite Ushers in the &quot;Infinite Era&quot;: Winners Carry Their ...</a></li>
+<li><a href="https://www.theclick.gg/fortnite-infinite-continue-run/">Fortnite Infinite Continue Run: How It Works and What Happens ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Fortnite`, `#Battle Royale`, `#Game Design`, `#Epic Games`, `#Gaming`
+
+---
+
+<a id="item-56"></a>
+## [奥德赛创始人谈如何用世界模型训练机器人](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) ⭐️ 6.0/10
+
+《The Verge》的《Decoder》在 AWS re:Invent 大会现场录制了对奥德赛首席执行官奥利弗·卡梅伦的访谈。他讨论了如何利用大量视觉数据训练人工智能世界模型，以控制机器人及其他现实机械系统，并认为这种方法能够突破自动驾驶所依赖的较窄系统。 世界模型可以让机器人在行动前预测其动作将如何影响物体、场景和物理动态，从而提高机器人与自动化任务的泛化能力。如果这一方法能够可靠扩展，可能加快人形机器人、自动驾驶汽车、无人机及其他自主机器的开发。 奥德赛称，其世界模型通过大规模视觉观察数据来学习物理规律、动态变化、因果关系和人类行为。此次访谈主要提供行业视角，而不是一款新模型的详细发布；现有摘要也没有证明其取得了重大技术突破或量化了现实世界中的性能。
+
+rss · The Verge · 12月5日 15:00
+
+**背景**: 世界模型是一种人工智能系统，用于表示世界如何随时间变化，以及特定动作可能产生何种结果。在机器人领域，学习得到的世界模型可以通过估计机器人行动对物体、接触和场景几何的 future 影响，支持感知、预测与控制。奥利弗·卡梅伦在创立奥德赛之前曾从事自动驾驶汽车相关工作。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://odyssey.systems/">Odyssey</a></li>
+<li><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CEO Oliver Cameron</a></li>
+<li><a href="https://tech.yahoo.com/ai/meta-ai/articles/odysseys-oliver-cameron-world-models-182900033.html">Odyssey&#x27;s Oliver Cameron on world models and robotics</a></li>
+
+</ul>
+</details>
+
+**标签**: `#robotics`, `#world-models`, `#AI`, `#automation`, `#self-driving-cars`
+
+---
+
+<a id="item-57"></a>
+## [人工智能破解加密的恐慌毫无根据](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) ⭐️ 6.0/10
+
+科技界重要人物的含混表态、缺乏根据的猜测以及不 helpful 的沉默，共同引发了人工智能已经攻破加密的传言。文章明确指出，加密并未被攻破，而且这些说法没有得到可靠技术证据的支持。 关于人工智能已经击败加密算法的虚假传言，可能造成不必要的恐慌，并扭曲公众对人工智能、网络安全和后量子密码学的讨论。当人工智能辅助密码分析的研究受到关注时，清晰沟通尤其重要，因为研究进展并不等于实用的安全突破。 这场恐慌源于所谓“含蓄发帖”，即缺少足够背景、无法评估的隐晦网络帖子，而不是一次得到确认的加密失效。关于 Anthropic 研究的独立报道显示，相关成果并未构成实用威胁，使用常规计算机攻击主流基于格密码系统也没有取得改进。
+
+rss · Wired · 12月5日 13:00
+
+**背景**: “含蓄发帖”是指在社交媒体上隐晦暗示重大消息，却不提供足够背景让读者判断的发布方式。涉及人工智能的加密研究可能讨论数学弱点或密码分析方法，但这并不证明正在部署的加密方案能够在实践中被攻破。后量子密码学的目标是抵御传统计算机以及未来量子计算机的攻击。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found">Can AI break post-quantum encryption? Here&#x27;s what Anthropic ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vagueposting">Vagueposting - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI`, `#Encryption`, `#Misinformation`, `#Tech Policy`, `#Public Communication`
+
+---
+
+<a id="item-58"></a>
+## [缓步动物细胞揭示极端脱水耐受的分子秘密](https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/) ⭐️ 6.0/10
+
+一项新研究鉴定出使缓步动物细胞能够在完全脱水后仍不受损伤的若干关键分子特征。这些发现进一步解释了缓步动物在几乎失去全部水分后如何维持细胞结构。 理解这些机制可能有助于开发生物材料的干燥保存与稳定化技术。它还可能推动对细胞耐受能力的改造，以应对脱水或其他极端环境压力。 研究涉及缓步动物细胞进入脱水休眠这一可逆的代谢暂停状态，其触发条件是环境失水。既有研究已将包括 CAHS 蛋白家族在内的内在无序蛋白与脱水耐受联系起来，并发现过表达这些蛋白可使其他生物体的耐脱水能力提高至多 100 倍；但所给摘要未披露这项新研究的具体技术细节。
+
+rss · Wired · 12月5日 11:00
+
+**背景**: 缓步动物可通过进入隐生状态适应极端环境，此时其代谢会暂时停止。脱水休眠是由失水诱发的隐生形式，使某些缓步动物能够承受近乎完全的水分丧失，并在重新获得水分后复苏。其耐受力受到关注，因为它可能为无需常规冷藏的生物材料保存提供线索。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.nature.com/articles/s41586-026-11365-y">Pre-adapted translation-inert cytoplasm underlies tardigrade ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3961413/">Towards Decrypting Cryptobiosis—Analyzing Anhydrobiosis in ...</a></li>
+<li><a href="https://www.oxy.edu/academics/areas-study/biology/news/candice-crilly-16-piecing-together-puzzle-tardigrade-desiccation">Candice Crilly ‘16: Piecing together the puzzle of tardigrade ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#tardigrades`, `#molecular biology`, `#cell resilience`, `#extremophile biology`, `#research`
+
+---
+
+<a id="item-59"></a>
+## [HumanLean 核查并改进人工智能生成的数学推理](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/) ⭐️ 6.0/10
+
+研究人员开发了 HumanLean 系统，用于核查人工智能生成的数学解答，并使其推理过程更易于人类理解。现有摘要未提供评估结果、技术架构或发布日期。 HumanLean 针对人工智能数学系统的核心弱点：生成的解答可能包含事实错误，或其推理过程难以核查和理解。通过结合自动检查与面向人类的表达，该系统有望提升教育、科研和数学推理领域的人机协作可靠性。 HumanLean 似乎承担两项相关功能：验证人工智能生成的数学解答是否正确，以及改写其推理过程以提高清晰度。不过，所提供材料没有说明正确性的判定标准、系统如何处理含糊问题，也没有给出其相对于现有验证方法的性能表现。
+
+rss · Wired · 12月4日 10:30
+
+**背景**: 人工智能生成的数学答案通常以分步骤解释的形式呈现，但表达流畅并不意味着每个步骤都正确。Lean 和 Isabelle 等形式化验证方法会根据精确定义的逻辑系统检查证明，不过通常需要专业符号和专业知识。HumanLean 被定位为另一类辅助层，在检查人工智能解答的同时保留人类易于审查的推理过程。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://blog.rottenwifi.com/can-ai-generated-mathematical-proofs-be-trusted-a-practical-verification-guide/">Can You Trust AI - Generated Math Proofs ? How to Verify Them</a></li>
+<li><a href="https://arxiv.org/pdf/2611.21299">Turing Agent: Agentic Formal Verification for Mathematical Research</a></li>
+<li><a href="https://www.promptlayer.com/research-papers/key-point-driven-mathematical-reasoning-distillation-of-large-language-model">Key-Point-Driven Mathematical Reasoning Distillation... | PromptLayer</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI for mathematics`, `#fact-checking`, `#AI reasoning`, `#human-AI collaboration`, `#mathematical verification`
 
 ---
 
 <a id="item-60"></a>
-## [钢笔绘图呈现比特币的 secp256k1 椭圆曲线](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve) ⭐️ 6.0/10
+## [DifflyWiki 提供适合 Git 的单文件维基](https://github.com/IPv6/DifflyWiki) ⭐️ 6.0/10
 
-艺术家以钢笔绘图的方式呈现比特币所使用的 secp256k1 椭圆曲线，将数学绘图与该曲线的密码学历史结合起来。该项目还提供打印版本，并获得 177 个积分点和 44 条实质性评论的支持。 这项作品通过视觉艺术和实体创作，让人们更容易理解抽象的密码学结构，但本身并未带来新的技术突破。它也引发了关于比特币为何采用 secp256k1 及其历史背景争议的更广泛讨论。 该可视化作品由 177 个绘制点构成，是对曲线的艺术化诠释，因此不一定逐项呈现其全部数学性质或有限域特性。讨论还纠正了与 Dual EC 的比较：Dual EC 是一种使用公钥作为密钥的伪随机数生成器，并非已知的“后门椭圆曲线”。
+作者发布了 DifflyWiki，这是一款体积低于 50 KB、零依赖且基于原生 JavaScript 的浏览器单文件维基。它把笔记以可读且不转义的文本保存在 XHTML 的 CDATA 区块中，支持 Markdown，并可直接在浏览器或文本编辑器中打开。 DifflyWiki 解决了单文件维基的一个常见弱点：笔记通常被编码在庞大且经过转义的字符串中，导致 Git 差异难以审阅。其可读源码让笔记维护、仓库历史、代码搜索和命令行处理都更实用。 该文件是格式正确的有效 XHTML，可使用 xmllint 和 xmlstarlet 等工具查询。Chrome 与 Edge 可通过 File System Access API 原地保存修改，同时项目还支持 WebDAV/PUT 保存器、TW5 自定义保存器以及 Tiddloid 安卓应用。
 
-hackernews · Hacker News \(热门\) · 12月4日 16:47 · [社区讨论](https://news.ycombinator.com/item?id=50763308)
+rss · Hacker News \(best\) · 12月5日 22:07
 
-**背景**: 椭圆曲线密码学可用于密钥协商、数字签名和伪随机数生成等任务。比特币采用标准化的 secp256k1 曲线，而关于该曲线的历史来源以及比特币为何选择它而非 NIST P-256 等替代方案，一直存在讨论。在可视化作品中，曲线与有限域上的点运算有关；坐标和计算都要按素数取模，而不是按照普通实数几何处理。
+**背景**: 单文件维基把界面和内容保存在一个可移植文档中，无需服务器即可运行。DifflyWiki 的灵感来自 TiddlyWiki 5，但后者的空文件超过 2 MB，笔记也存为庞大的转义 JSON 字符串，容易让 Git 差异变得不可读。CDATA 是 XML 中用于按字面处理文本、而非将其解释为标记的机制，因此 DifflyWiki 可以在 XHTML 结构内保留可读的笔记内容。
 
-**社区讨论**: 评论者赞赏了作品的艺术效果，链接了其他相关的椭圆曲线可视化项目，并表示有兴趣购买打印版。技术讨论重点纠正了有关 Dual EC 的比较，同时追问图像在多大程度上忠实呈现了底层数学；另有评论者将 secp256k1 的历史与曲线常数及中本聪所发挥的作用联系起来。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/CDATA">CDATA - Wikipedia</a></li>
+<li><a href="https://www.geeksforgeeks.org/html/xml-cdata-sections/">XML - CDATA Sections - GeeksforGeeks</a></li>
 
-**标签**: `#secp256k1`, `#Bitcoin`, `#cryptography`, `#elliptic-curves`, `#visualization`
+</ul>
+</details>
+
+**标签**: `#single-file-wiki`, `#git`, `#vanilla-javascript`, `#markdown`, `#knowledge-management`
 
 ---
 
 <a id="item-61"></a>
-## [尴尬感正塑造精英科技工作的选择](https://tornikeo.com/avoiding-embarrassment/) ⭐️ 6.0/10
+## [作者用 110 张照片测试 Claude 照片地理定位](https://dev.to/konrad_rudnicki_ec3114d02/i-tested-ai-photo-geolocation-on-110-photos-and-published-every-miss-2cci) ⭐️ 6.0/10
 
-一篇文章认为，尴尬感和社会不适正日益影响人们是否追求并公开谈论精英科技工作。文章将这一趋势与阶层、智力、激励机制、真实感以及害怕出丑联系起来。 如果精英科技职业正受到社会尴尬感而非能力或兴趣的筛选，科技行业可能因此浪费人才，并进一步固化既有的地位等级。文章也提出了一个问题：追求精英职位究竟更多依赖自信、社会资本，还是承受公开失败风险的意愿。 公开讨论质疑了文章的核心框架：评论者指出，许多辛苦的工作并不必然令人尴尬；也有人认为，真正发挥作用的可能是经济不确定性，或对剥削和虚伪行为的不适。文章似乎转用了原有帖子，并被评论者认为依赖搜索引擎优化，而非提出新的技术论点。
+作者测试了免费网页工具 WhereMatch，该工具基于 Next.js 构建并调用 Claude API，根据照片内容推测拍摄地点，同时公开了测试方法、结果和全部失败案例。在 110 张 Wikimedia Commons 图片中，预测距离中位误差为 110 米，85%的结果位于 1 公里以内，96%位于 25 公里以内。 这项实验为评估多模态图像地理定位提供了透明且具有参考价值的基线，也展示了该技术的潜力与实际弱点。作者公开测试方法和失败案例，有助于开发者改进结果置信度表达与坐标校验，但这些结果并非独立验证所得。 每张图片都在移除位置元数据后仅提交一次，并保留首次回答；测试前删除了 22 张不适合的图像，回答产生后没有再删除任何样本。模型有时会在不确定时选择附近最知名的地点，公开图片可能已出现在训练数据中，而地理标签也不一定对应摄影者的准确位置，因此这只是作者自行执行的一次测试。工具现会用国家边界检查坐标，并通过一次纯文本重试修正异常结果；此前将泰姬陵纬度误写为 7.17 而非 27.17，导致标记落到了 2224 公里外的斯里兰卡海域。
 
-hackernews · Hacker News \(热门\) · 12月4日 07:29 · [社区讨论](https://news.ycombinator.com/item?id=50757548)
+rss · Dev.to · 12月5日 22:25
 
-**背景**: 这篇文章讨论的是地位、社会不适和激励机制如何影响科技行业的职业选择。在这一语境中，尴尬不仅可能指失败后感到愚蠢，也包括回避与特权、权力或可疑行为相关的谈话和职位。
+**背景**: 图像地理定位是指依据可见景观或建筑线索推断相机所在位置，而不是读取图片中嵌入的位置元数据。WhereMatch 将多模态 Claude 模型与后处理流程结合，后者会检查返回坐标是否位于答案所指定国家的边界内。该基准测试将预测结果与 Wikimedia Commons 上的地理标签进行比较；这些标签可以作为近似参照，但有时指向被摄主体而非相机。
 
-**社区讨论**: 评论者强烈质疑文章的核心框架，认为它过度强调尴尬感，却忽略了经济不确定性、真实参与以及默默完成艰苦工作的能力。一些人还质疑文章原创性，以及将成功商人不归为高智力人士的分类；另一些人则指出，对剥削和表演式行为的不适，可能对神经多样性群体更为重要。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://claude.com/">Claude by Anthropic | The AI for problem solvers</a></li>
 
-**标签**: `#social commentary`, `#tech culture`, `#status and incentives`, `#embarrassment`, `#elite careers`
+</ul>
+</details>
+
+**标签**: `#AI evaluation`, `#image geolocation`, `#multimodal AI`, `#Claude API`, `#benchmarking`
 
 ---
 
 <a id="item-62"></a>
-## [查找并升级现代 SSH 与 PGP 密钥指南](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) ⭐️ 6.0/10
+## [房间级纪元强化视频参会者移除安全](https://dev.to/ashtonblake6879/disruptive-participant-removal-in-a-video-room-api-epochs-for-reconnect-trust-5hgk) ⭐️ 6.0/10
 
-该指南介绍了查找系统中已注册到 SSH 代理的 SSH 密钥以及本地 PGP 密钥的方法，并讲解如何使用 P-256、Ed25519 或 Curve25519 对它们进行升级。其重点是用现代椭圆曲线算法替换较旧的公钥加密方案。 更新加密密钥可以提升安全性和互操作性，并减少对过时算法的依赖。对于需要盘点、替换并向多台系统分发 SSH 和 PGP 凭据的系统管理员与开发者，这套流程具有实际价值。 Curve25519 采用 256 位密钥长度，可提供约 128 位安全性，主要用于 ECDH 密钥协商。SSH 系统也支持 Ed25519 和 ECDSA 密钥类型，其中 ECDSA 可使用 256、384 和 521 位曲线；Ed25519 与 ECDSA 密钥还可存储在 FIDO/U2F 硬件认证器中。
+文章提出，移除参会者应被视为房间范围内的授权状态转换，而不只是关闭网络连接。当主持人移除某位参会者时，服务端应推进管理纪元、拒绝其继续发布媒体及使用旧状态重连，并记录明确的移除原因以便审计。 这种设计可以防止已被移除的参会者使用移除前仍然有效的凭证立即重连。它还将快速的传输层处置与持久化的成员资格策略分离，使管理决定在所有媒体发布和加入路径上保持一致、可观测且易于测试。 核心不变量要求授权检查将请求携带的房间纪元与当前纪元进行比较，并且纪元更新必须与参会者策略变更原子执行。关闭点对点连接只能在投递成功时终止当前会话，而标记参会者已被移除仅在所有加入和发布路径都读取该状态时才有效；所提出的接口应返回新的策略版本，而不能声称远程浏览器能被瞬间清除。
 
-rss · Hacker News \(热门\) · 12月4日 22:28
+rss · Dev.to · 12月5日 22:22
 
-**背景**: SSH 和 PGP 都依赖非对称密码技术，其中公钥可以公开分发，而对应的私钥必须保密。Ed25519 是基于 Curve25519 的签名方案，P-256 则是一种可用于 ECDSA 签名和 ECDH 密钥协商的椭圆曲线。现代 SSH 客户端能够使用多种密钥格式，因此迁移前应同时核查算法类型和密钥存放位置。
+**背景**: WebRTC 定义了浏览器媒体对象和连接协商机制，但并不定义应用层的房间成员资格、主持人角色或移除策略。这些控制应由授权服务负责，并由服务端策略状态提供支持，通常向客户端签发短期且限定房间范围的授权凭据。管理纪元可充当策略版本，用来区分旧凭据和过期重连请求与依据当前状态获得授权的请求。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">How to find and upgrade SSH and PGP keys using P‑256, ED25519 ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Curve25519">Curve 25519 - Wikipedia</a></li>
-<li><a href="https://wiki.archlinux.org/title/SSH_keys">SSH keys - ArchWiki</a></li>
+<li><a href="https://agenticlibrary.net/library/human-in-the-loop-authorization-patterns-for-agents">Human-in-the-loop Authorization Patterns for Agents | Agentic AI...</a></li>
+<li><a href="https://docs.aws.amazon.com/connect/latest/APIReference/API_connect-participant_CreateParticipantConnection.html">CreateParticipantConnection - Amazon Connect Customer</a></li>
+<li><a href="https://system-design.space/en/practice/media-auth/">Media Authorization System Design Practice — System Design Space</a></li>
 
 </ul>
 </details>
 
-**标签**: `#cryptography`, `#SSH`, `#PGP`, `#public-key`, `#key-management`
+**标签**: `#video-conferencing`, `#authorization`, `#real-time-systems`, `#API-design`, `#moderation`
 
 ---
 
 <a id="item-63"></a>
-## [Facepunch 为《Rust》打造全新 C\# 引擎](https://rust.facepunch.com/news/skin-deep#RustEngine) ⭐️ 6.0/10
+## [比特币暴跌与量子恐惧引发对 secp256k1 的担忧](https://dev.to/jamilxt/bitcoin-crash-and-the-quantum-scare-is-secp256k1-at-risk-3ao4) ⭐️ 6.0/10
 
-Facepunch 正在用 C\# 为《Rust》开发一款全新的游戏引擎，而不是用该语言重写整个游戏。Facepunch 表示，这款引擎专为《Rust》打造，是其整体引擎现代化工作的一部分。 该项目可能改善《Rust》的开发工具、跨平台能力和可维护性，并降低对通用引擎的依赖。其影响还可能延伸到 Facepunch 的模组生态及未来的引擎开发实践。 这款新引擎仅供《Rust》使用，并非面向所有场景的通用方案；Facepunch 认为这种专注是其优势之一。现有资料没有提供实现里程碑、性能基准测试或替换当前引擎的明确时间表。
+文章将比特币从 2026 年 12 月 2 日约 58,900 美元跌至 12 月 5 日不足 41,000 美元的过程，与一系列量子密码警告和一则未经证实的 OpenAI 传闻联系起来。文章认为，围绕 secp256k1 的安全恐惧助长了抛售，但期间并无交易所倒闭、黑客攻击或已证实密码学破解的报告。 这一事件说明，安全方面的猜测如何通过杠杆清算和群体性恐慌引发快速市场反应。它也凸显了一个关键区别：量子计算未来可能威胁椭圆曲线密码学，并不等于比特币的密码学已经被破解。 NSA 在得知前沿人工智能实验室披露了影响某些未点名密码系统的新发现后，建议国家安全系统运营方加快迁移到后量子密码；ONCD、NSA 和 CISA 同时表示，这些进展并不构成迫在眉睫的普遍威胁。Filippo Valsorda 据此推断，包括 P-256 和 Curve25519 系列在内的 256 位曲线可能被削弱；OpenAI 后来否认了有关证明 P 等于 BQP 的传闻，所给文章还在完整的公开记录分析之前被截断。
 
-rss · Hacker News \(热门\) · 12月4日 18:57
+rss · Dev.to · 12月5日 22:21
 
-**背景**: 这里的“Rust”指 Facepunch 的多人在线生存游戏，而不是 Rust 编程语言。Facepunch 此前使用 Unity，目前则专注于围绕游戏自身需求打造专用引擎，而非追求通用引擎的广泛适应性。
+**背景**: 比特币使用特定的 256 位椭圆曲线 secp256k1 进行公钥密码运算和数字签名。具备足够能力的容错量子计算机可利用 Shor 算法解决椭圆曲线离散对数问题，从已公开的公钥推导出签名私钥，但文章并未指出这种能力或破解已经出现。风险还取决于密钥的暴露程度：比特币地址可能暴露公钥，而从地址支出时会披露相关签名信息，并由此带来迁移难题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://rust.facepunch.com/news/skin-deep">Skin Deep - News - Rust</a></li>
-<li><a href="https://rustly.com/rust-game-engine/">What Engine Does Rust Use? — Rustly</a></li>
+<li><a href="https://chainscorelabs.com/glossary/cryptography-and-zero-knowledge-proofs/elliptic-curve-cryptography/secp256k1">What is secp256k1? | Elliptic Curve Cryptography Explained</a></li>
+<li><a href="https://postquantum.com/post-quantum/shors-algorithm-a-quantum-threat/">Shor’s Algorithm: A Quantum Threat to Modern Cryptography</a></li>
+<li><a href="https://arxiv.org/pdf/2603.28846">Securing Elliptic Curve Cryptocurrencies against Quantum ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Rust`, `#C\#`, `#Game Development`, `#Game Engines`, `#Porting`
+**标签**: `#Bitcoin`, `#Quantum Computing`, `#Cryptography`, `#secp256k1`, `#Blockchain Security`
 
 ---
 
 <a id="item-64"></a>
-## [MiniMax M4 在 Artificial Analysis 获得 47 分](https://artificialanalysis.ai/models/minimax-m4) ⭐️ 6.0/10
+## [为档案视频素材实施默认拒绝的许可检查](https://dev.to/chang_zhong_2c82ccf7fb888/enforcing-commercial-safe-archival-licensing-and-automated-attribution-in-longform-video-pipelines-2k5k) ⭐️ 6.0/10
 
-Artificial Analysis 报告称，MiniMax M4 在其 Intelligence Index 中获得 47 分。该综合指数通过九项评估衡量知识工作、编程、科学和通用知识能力。 这一结果为评估 MiniMax M4 与其他模型的表现提供了独立参考。它可帮助开发者和采购方判断模型能力，但基准成绩本身并不能决定实际质量、成本或延迟。 Artificial Analysis Intelligence Index v5.0.1 综合了 AA-Briefcase v1.1、AutomationBench-AA、Terminal-Bench 4.0、FrontierCode-AA 2.0、AA-Omniscience v1.1、GDP.pdf、HLE-Diamond、CritPt v2 Hard Subset 和 Terminal-Bench-Science 0.1。其发布方将 MiniMax M4 描述为开放权重、原生多模态的混合专家模型，总参数量为 2.74 万亿，每个词元激活 660 亿参数，并支持 100 万词元上下文窗口。
+文章介绍了一种 TypeScript 实现：先规范化来源提供的许可证标签，再用带完整锚点的明确白名单进行验证，只有通过检查的素材才能进入长篇视频制作流程。该方案面向 Wikimedia Commons 和 Openverse 元数据，可避免陌生标签绕过简单的黑名单检查。 只要漏掉一项使用限制，就可能在视频上传数周后触发版权主张，因此早期拦截对出版商、编辑和自动化媒体流水线都具有实际价值。随着创作者使用的外部素材数量增加，这一模式也体现了机器可读、默认拒绝式合规检查的重要性。 该检查使用不区分大小写且带起止锚点的正则表达式，仅允许 CC0 和经审核的公版标签等明确形式通过，而不是依赖拒绝已知不良字符串。白名单仍属于运营政策，需要结合具体 Creative Commons 版本、适用司法辖区规则、署名义务和异常来源标签进行审查。
 
-rss · Hacker News \(热门\) · 12月4日 20:35
+rss · Dev.to · 12月5日 22:19
 
-**背景**: Artificial Analysis Intelligence Index 是一种综合基准，旨在通过多项测试而非单一测试来广泛衡量大语言模型的能力。当前版本采用九项评估，覆盖专业任务、编程、科学和事实知识；独立的模型对比页面还会考察价格、延迟和上下文窗口等指标。
+**背景**: Wikimedia Commons 和 Openverse 可能返回多种许可证元数据，包括公版声明、Creative Commons 变体，以及仅限非商业或编辑用途的标签。不同 Creative Commons 许可证规定了不同的权限与条件，而 ShareAlike 的兼容性依据 Creative Commons 公布的标准评估。因此，仅检查标签中是否缺少“NC”等字样，并不足以证明素材可安全用于商业用途。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://artificialanalysis.ai/models/minimax-m4">MiniMax-M4: Intelligence, Performance &amp; Price Analysis</a></li>
-<li><a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index v5.0.1 | Artificial Analysis</a></li>
-<li><a href="https://github.com/MiniMax-AI/MiniMax-M4/">GitHub - MiniMax-AI/MiniMax-M4 · GitHub</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/Commons:Copyright_tags">Commons:Copyright tags - Wikimedia Commons</a></li>
+<li><a href="https://docs.openverse.org/api/guides/quickstart.html">API quickstart guide - Openverse documentation</a></li>
+<li><a href="https://creativecommons.org/compatible-licenses/">Compatible Licenses - Creative Commons</a></li>
 
 </ul>
 </details>
 
-**标签**: `#MiniMax M4`, `#LLM benchmarks`, `#model evaluation`, `#artificial analysis`
+**标签**: `#media-licensing`, `#copyright-compliance`, `#TypeScript`, `#archival-video`, `#metadata-validation`
 
 ---
 
 <a id="item-65"></a>
-## [交互式文章解析泄露的 Windows XP 源代码](https://lr0.org/blog/p/winxp/) ⭐️ 6.0/10
+## [行星健康亟需更有力的生物多样性领导力](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902408-6/fulltext?rss=yes) ⭐️ 6.0/10
 
-一篇新的交互式文章对泄露的 Windows XP 源代码进行分析和解释。文章以考察大型专有操作系统为核心，并非宣布新的代码泄露事件或软件发布。 该项目让原本难以接触的实现细节变得更容易探索，有助于读者理解 Windows XP 的工程设计方式。它也体现了泄露的历史源代码在软件考古方面长期存在的价值。 泄露材料于 2020 年 9 月 23 日上传至 4chan，据称包括带 Service Pack 1 的 Windows XP 和 Windows Server 2003。后来有人将这些代码编译成可运行的操作系统，为流传代码的真实性提供了证据；不过，这篇交互式文章本身主要属于分析工作。
-
-rss · Lobsters \(技术社区\) · 12月3日 19:04
-
-**背景**: Windows XP 是微软 Windows NT 操作系统的关键版本。其源代码泄露使研究人员和技术爱好者得以罕见地考察一个广泛部署的专有系统的内部实现，而后续成功编译也支持了这些材料的真实性。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Windows_XP">Windows XP - Wikipedia</a></li>
-<li><a href="https://www.windowscentral.com/windows-xp-leaked-code-confirmed-working-os-prove-authenticity">Windows XP leaked code compiled into working... | Windows Central</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Windows XP`, `#source-code-analysis`, `#reverse-engineering`, `#operating-systems`, `#software-history`
-
----
-
-<a id="item-66"></a>
-## [TanStack 预览 Oracles 软件行为测试框架](https://tanstack.com/blog/introducing-tanstack-oracles) ⭐️ 6.0/10
-
-TanStack 发布了 Oracles 的早期预览版，该框架用于定义软件应有的行为，并针对这些要求检查真实实现。项目已在 GitHub 上公开，供开发者试用和参与贡献。 Oracles 可能帮助开发者更系统地验证软件行为，并在复杂修改或智能体辅助开发中发现缺陷。它与编程智能体的结合还可能支持更大规模的软件开发工作流。 根据项目介绍，该框架结合了基于属性的测试、基于模型的测试、模糊测试和变异测试。公告将此次发布描述为早期预览版，现有材料没有提供详细采用指南或生产环境就绪情况。
-
-rss · Lobsters \(技术社区\) · 12月4日 23:45
-
-**背景**: TanStack 是面向 TypeScript 和 JavaScript 应用的开源工具生态。Oracles 将其开发者工具重点扩展到可执行规范：开发者先描述预期行为，再测试实现是否满足这些要求。该方法旨在为编程智能体提供一种评估其生成或修改软件的手段。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/TanStack/oracles">TanStack Oracles - GitHub</a></li>
-<li><a href="https://github.com/weiplanet/tanstacloracles">GitHub - weiplanet/tanstacloracles: TanStack Oracles</a></li>
-
-</ul>
-</details>
-
-**标签**: `#TanStack`, `#JavaScript`, `#Developer Tools`, `#Open Source`
-
----
-
-<a id="item-67"></a>
-## [Dov Alperin 解析 Materialize 流式数据库设计](https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1) ⭐️ 6.0/10
-
-一次对 Materialize 的 Dov Alperin 的访谈讨论了流式数据库及其技术设计。当前可用材料仅包含访谈及其评论的链接，没有访谈文字稿或实质性社区反馈。 Materialize 允许开发者使用标准 SQL 表达持续更新的数据，使流式数据工作流更接近传统关系数据库开发方式。这次访谈可以帮助工程师理解该方案背后的架构与设计权衡。 Materialize 是一种流式数据库，会在底层数据发生变化时自动维护物化视图，这项技术称为增量视图维护。不过，所提供页面没有访谈文字稿，因此无法从现有内容核实 Alperin 的具体观点。
-
-rss · Lobsters \(技术社区\) · 12月3日 18:47
-
-**背景**: 流式数据库将持续变化的事件数据与数据库式查询和状态管理结合起来。Materialize 使用 SQL 物化视图与增量视图维护，使派生结果在源数据变化时保持最新，而不必每次都从头重新计算。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://shirokoff.ca/blog/streaming-databases">Streaming Databases: Materialize, RisingWave, and Incremental ...</a></li>
-<li><a href="https://materializedview.io/p/everything-to-know-incremental-view-maintenance">Everything You Need to Know About Incremental View Maintenance</a></li>
-<li><a href="https://materialize.com/docs/">Home | Materialize Documentation</a></li>
-
-</ul>
-</details>
-
-**标签**: `#streaming-databases`, `#Materialize`, `#database-systems`, `#data-streaming`, `#software-engineering`
-
----
-
-<a id="item-68"></a>
-## [Datasette 教程讲解建表、数据录入与关系配置](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) ⭐️ 6.0/10
-
-Simon Willison 在 Datasette Advent 活动第三天的视频中，演示了如何创建和修改 SQLite 表、插入及更新数据行，并配置外键和多对多关系。教程还介绍了 Datasette 1.0a47 引入的表标签列功能。 该教程为 Datasette 用户提供了一套无需直接编辑数据库文件即可管理结构化数据的实用流程。标签列功能改善了关联记录的摘要和展示方式，而教程中的启动命令还允许用户在不预先安装的情况下试用最新 alpha 版本。 演示使用 \`uvx --pre datasette sightings.db --create --root\` 启动：\`--pre\` 用于获取最新的 Datasette alpha，\`--create\` 会在必要时创建 \`sightings.db\`，\`--root\` 则会生成一个终端登录网址，使用户获得建表、修改表结构和写入数据所需的权限。表的标签列用于指定该表参与关系展示时，Datasette 应采用哪一列生成摘要。
-
-rss · Simon Willison \(AI 跨行业洞察\) · 12月3日 23:59
-
-**背景**: Datasette 是一款用于浏览和发布 SQLite 数据的 Web 工具。在 SQLite 中，多对多关系通常通过一个包含两个相关表外键的连接表来实现；标签列设置则让 Datasette 能够为关联记录选择合适字段，生成便于阅读的摘要。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Creating tables and data entry in Datasette (Datasette Advent ...</a></li>
-<li><a href="https://docs.datasette.io/en/latest/many_to_many.html">Many-to-many relationships - Datasette documentation</a></li>
-<li><a href="https://x.com/simonw/status/2128653093068042563">Simon Willison on X: &quot;Today&#x27;s Datasette video shows the new ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Datasette`, `#SQLite`, `#data-entry`, `#database-schema`, `#tutorial`
-
----
-
-<a id="item-69"></a>
-## [Datasette GraphQL 3.1a0 新增身份验证并升级 GraphiQL](https://simonwillison.net/2026/Dec/3/datasette-graphql/) ⭐️ 6.0/10
-
-datasette-graphql 3.1a0 测试版现在会以登录用户身份执行 GraphQL 查询，同时支持 Cookie 会话和 API 令牌。该版本还将内置的 GraphiQL 从 1.5.1 升级至 4.1.2，并修复了 Datasette 使用自定义基础网址时以及在 Datasette Lite 中发送查询的端点问题。 以登录用户身份执行查询，使该插件更适合数据库和表受访问控制保护的 Datasette 实例，用户可按自身权限查询数据。端点修复也提升了插件在托管实例和便携式无服务器演示中的可用性。 该版本要求使用 Datasette 1.0a47 或更高版本。开发者将 GraphiQL 特意维持在 4.1.2，而没有升级到第 5 版或第 6 版，因为后两者用 Monaco 取代了 CodeMirror，而 Monaco 在移动端的运行支持仍不理想。
-
-rss · Simon Willison \(AI 跨行业洞察\) · 12月3日 19:04
-
-**背景**: Datasette 用于发布和查询 SQLite 数据库，datasette-graphql 则在此基础上为 Datasette 实例提供自动生成的 GraphQL API 和基于浏览器的 GraphiQL 界面。GraphiQL 可依据模式提供编辑与自动补全功能，方便用户探索和编写 GraphQL 查询。Datasette Lite 支持在浏览器中运行 Datasette，因此正确处理请求端点对于使用便携式演示至关重要。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://datasette.io/plugins/datasette-graphql">datasette - graphql - a plugin for Datasette</a></li>
-<li><a href="https://simonwillison.net/2020/Aug/7/datasette-graphql/">GraphQL in Datasette with the new datasette - graphql plugin</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Datasette`, `#GraphQL`, `#GraphiQL`, `#Authentication`, `#Release`
-
----
-
-<a id="item-70"></a>
-## [OpenAI 限制独立评估方，Apollo 提出质疑](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) ⭐️ 6.0/10
-
-Apollo Research 研究主管 Alex Meinke 表示，OpenAI 没有向其嵌入式评估试点中的独立安全评估方提供所承诺的访问权限。Meinke 称，OpenAI 将 Apollo 评估工作的范围限定为某一个模型训练中的一个部分；非营利 AI 安全组织 Nightingale 也认为其获得的访问权限不足。 这一争议引发了外界对外部研究人员能否对前沿 AI 系统开展可信、独立审查的质疑。访问受限可能削弱安全评估证据；如果评估方无法检查本应评估的系统和训练流程，还可能造成利益冲突。 据报道，OpenAI 的试点项目涉及四家独立评估方：Apollo Research、METR、Transluce 和 Goodfire。公开的具体争议集中在访问权限和评估范围，而非某项 AI 安全测试已被证实失败；现有报道也没有说明哪些系统或测试结果仍无法获取。
-
-rss · TechCrunch AI · 12月4日 21:02
-
-**背景**: 嵌入式评估项目让外部安全研究人员进入领先 AI 实验室，以测试模型、研究危险行为并评估防护措施。Apollo Research 重点关注前沿 AI 策划风险；更广泛的分析指出，进入实验室本身并不等于能够开展可信评估，研究者还需要独立性、充足资源和充分的技术访问权限。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.npr.org/2026/11/18/nx-s1-6044223/openai-embedded-evaluators-program-critics">OpenAI will embed third-party evaluators ; critics say the program falls...</a></li>
-<li><a href="https://letsdatascience.com/news/apollo-research-exec-says-openai-limits-evaluator-access-in-c7f2b4e8">Apollo Research Exec Says OpenAI Limits Evaluator Access in ...</a></li>
-<li><a href="https://www.brookings.edu/articles/in-ai-evaluation-access-is-not-evidence/">In AI evaluation, access is not evidence - Brookings</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 讨论普遍严厉批评 OpenAI 的项目执行。Apollo 和 Nightingale 认为其承诺的访问权限并不充分，外部评论者则强调，获得访问机会本身并不能证明评估质量和独立性。
-
-**标签**: `#AI safety`, `#OpenAI`, `#independent evaluation`, `#AI governance`, `#transparency`
-
----
-
-<a id="item-71"></a>
-## [黄仁勋称董事会未要求他离职](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/) ⭐️ 6.0/10
-
-Nvidia 首席执行官黄仁勋作证称，他因与一名高级员工发生婚外情、违反公司行为准则而辞职。他还表示，Nvidia 董事会并未要求他离职。 这一离职事件是 Nvidia 重大的领导层与治理事件，引发了外界对高管问责机制及职场行为准则的讨论。他强调辞职并非董事会所要求，可能影响董事会、投资者和员工对事件责任归属的判断。 黄仁勋称，他因与一名高级员工发生婚外情而违反 Nvidia 行为准则，并以此作为辞职原因。现有报道未说明相关行为的调查过程、董事会审议情况、离职时间或继任安排。
-
-rss · TechCrunch AI · 12月3日 17:36
-
-**背景**: Nvidia 由联合创始人兼首席执行官黄仁勋领导，其 leadership 一直与公司在加速计算领域的扩张紧密相关。高管行为准则是否得到遵守属于公司治理的重要议题，因为董事会通常需要监督高级管理人员，并确保不当行为得到适当处理。
-
-**标签**: `#Nvidia`, `#Jensen Huang`, `#Corporate Governance`, `#Executive Leadership`, `#Workplace Conduct`
-
----
-
-<a id="item-72"></a>
-## [Dew 推出内置 AI 智能体的 Arc 替代浏览器](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/) ⭐️ 6.0/10
-
-Dew 于 2026 年 12 月 1 日推出这款浏览器，将其定位为内置 AI 工作流智能体的 Arc 替代产品。该产品目前仅支持 Mac，官方计划推出 Linux 和 Windows 版本。 Dew 将 Arc 风格的工作区组织与智能体浏览结合起来，反映出把 AI 功能从独立助手融入浏览器界面的行业趋势。它能否获得更广泛采用，取决于用户是否认可内置自动化体验，以及后续跨平台版本能否突破 Mac 用户群体。 Dew 提供侧边栏导航、工作区、AI 标签页分类、自主研究智能体以及名为 Lazy Search 的功能。免费套餐每月包含 500 个 AI 额度，定价为每月 20 美元的套餐提供 2,000 个额度，并允许关闭全部功能；现有报道对其底层浏览器引擎和智能体实现细节披露有限。
-
-rss · TechCrunch AI · 12月3日 15:17
-
-**背景**: Arc 以垂直标签页、空间和可定制工作流为核心，提供更安静、结构化的浏览体验。Dew 采用了类似的组织方式，同时加入可用于研究和标签页管理等任务的智能体。此次发布也反映出，在计算机操作智能体和通用智能体能力逐步增强之际，AI 专用浏览器能否进入主流市场仍存在不确定性。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">Dew&#x27;s new web browser is an Arc alternative with AI agents</a></li>
-<li><a href="https://dewbrowser.com/">Dew · A calm home for the internet</a></li>
-<li><a href="https://www.gate.com/news/detail/dew-browser-launches-as-arc-alternative-with-ai-workflow-agents-26051067">Dew Browser Launches as Arc Alternative with AI Workflow Agents</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI agents`, `#web browsers`, `#Arc`, `#macOS`, `#product launch`
-
----
-
-<a id="item-73"></a>
-## [Automattic 收购 WordPress 人工智能设计工具 Miles](https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/) ⭐️ 6.0/10
-
-Automattic 收购了 BuddyPress 创始人 Andy Peatling 开发的 WordPress 人工智能设计工具 Miles。这次交易将 Peatling 和 Miles 纳入 WordPress.com 母公司。 这项收购表明，Automattic 希望将人工智能辅助的网站创建能力直接整合进 WordPress 生态。它还在公司重组期间进一步补充了经验丰富的 WordPress 工具开发人才。 Miles 可以在浏览器中生成和重新设计网站，并创建可编辑的 WordPress 区块主题。其文档还支持将设计导出为主题、整站克隆或蓝图，但此次公告没有说明定价、开放范围或集成计划。
-
-rss · TechCrunch AI · 12月3日 14:20
-
-**背景**: Automattic 是 WordPress.com 的母公司，并曾于 2008 年收购 BuddyPress，将其创始人 Andy Peatling 纳入公司。Miles 被定位为人工智能设计代理，能够帮助用户创建或重新设计网站，同时生成可编辑的 WordPress 区块主题，而不只是静态视觉素材。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://docs.bymiles.ai/building-new-sites/exporting-a-site">Export or import a design - Miles Docs</a></li>
-<li><a href="https://mergr.com/transaction/automattic-acquires-buddypress">Automattic Acquires BuddyPress - Mergr</a></li>
-<li><a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/">Amid reorganization, Automattic buys an AI design tool for ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Automattic`, `#WordPress`, `#AI design tools`, `#startup acquisitions`
-
----
-
-<a id="item-74"></a>
-## [NSA 提出后量子密码迁移六步建议](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/) ⭐️ 6.0/10
-
-文章介绍了 NSA 建议用于帮助系统转向量子安全加密的六个步骤。现有摘要没有逐一列出这些步骤，也未提供具体实施细节。 结构化的迁移框架可以帮助组织识别易受攻击的密码机制、确定敏感系统的优先级，并规划分阶段切换。这一问题之所以重要，是因为攻击者可以先窃取今天的加密数据，再等待足够强大的量子计算机出现后尝试解密。 现有材料将其描述为一个六步框架，但没有说明各步骤的技术内容、时间表、受影响行业或相关成本，也未提供基准测试、实施案例或除保护当前系统这一概述之外的限制条件。
-
-rss · Ars Technica · 12月3日 22:46
-
-**背景**: 后量子密码学是用于抵御传统计算机以及能力足够强的量子计算机攻击的经典算法。NIST 预计 ML-DSA、SLH-DSA 和 ML-KEM 将成为许多部署的基础，而迁移通常需要盘点密码资产、确定系统优先级，并分阶段推出替代方案。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography">Post - Quantum Cryptography | CSRC</a></li>
-<li><a href="https://www.encryptionconsulting.com/current-landscape-of-post-quantum-cryptography-migration/">Current Landscape of Post - Quantum Cryptography Migration</a></li>
-<li><a href="https://www.neotechadmin.com/">Post - Quantum Cryptography Migration Services | NeoTechAdmin</a></li>
-
-</ul>
-</details>
-
-**标签**: `#post-quantum cryptography`, `#cybersecurity`, `#encryption`, `#quantum computing`, `#migration strategy`
-
----
-
-<a id="item-75"></a>
-## [危地马拉发现两座保存完好的王室墓葬](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/) ⭐️ 6.0/10
-
-研究人员在危地马拉一处丛林中发现了两座保存完好的王室墓葬。这一发现可能有助于澄清玛雅历史某一关键时期的长期争议。 王室墓葬能够提供有关统治者、政治权力和历史事件的证据，因此这些墓葬可能改变学界对玛雅争议时期的认识。它们也可能进一步揭示玛雅王国的组织方式与年代序列。 现有材料称这些墓葬保存完好，地点位于危地马拉一处丛林中。材料未提供发掘日期、墓主身份、出土文物、考古遗址名称或具体历史争议。
-
-rss · Ars Technica · 12月3日 20:35
-
-**背景**: 玛雅文明在中美洲建立过多个王国，王室墓葬是研究其统治者和政治制度的重要考古资料。由于现存记录不完整，或者学界对考古证据的解释存在分歧，玛雅历史的某些时期至今仍有争议。
-
-**标签**: `#archaeology`, `#Maya civilization`, `#royal tombs`, `#Guatemala`, `#history`
-
----
-
-<a id="item-76"></a>
-## [选择恰当的人工监督层级](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/) ⭐️ 6.0/10
-
-文章提出了一项为企业分配 AI 系统权限的实用判断标准：应先确认人工介入是否确实能改善客服结果。这一思路帮助企业在 AI 辅助与 AI 自主之间划定合理边界。 随着客服 AI 日益独立处理常见问题，企业需要明确标准，判断应在何处停止自动化并引入人工判断。有选择地配置监督机制，既能维持问责，也能避免所有交互都因此降低效率。 据报道，Gartner 预测，到 2029 年，AI 将解决 80%的常见客服问题。现有摘录未提供详细的评分方法、技术架构，也未比较不同监督模式的效果。
-
-rss · MIT Technology Review · 12月3日 14:00
-
-**背景**: 人在回路中的 AI 会在工作流的关键决策点安排人员，在行动生效前审查、批准或纠正 AI 建议，而完全自主的 AI 则无需此类干预便能完成任务。AI 治理还会为组织部署这类系统建立责任归属、风险控制、监控机制和人工监督。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cloudspress.com/human-in-the-loop-vs-human-on-the-loop-vs-fully-autonomous-ai-whats-the-difference/">Human - in - the - Loop vs. Human-on- the - Loop AI Explained</a></li>
-<li><a href="https://amatrix.ai/human-in-the-loop-ai/">Human - in - the - Loop AI : How It Works and Why It Matters — AMatrix</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI autonomy`, `#Human-in-the-loop`, `#Customer service`, `#Enterprise AI`, `#AI governance`
-
----
-
-<a id="item-77"></a>
-## [迈克·本茨如何影响 DOGE 对 USAID 的 disruptive 接管](https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/) ⭐️ 6.0/10
-
-《连线》的调查报道称，曾传播有关 USAID 阴谋论的政治评论员迈克·本茨被纳入特朗普政府，并参与了 DOGE 对该机构的拆解过程。由此发布的 USAID 相关文件据报道已使全球多人面临风险。 这一案例表明，具有影响力且受意识形态驱动的人可能进入政府，并影响大规模数据发布和机构运作等重要决策。它同时提出了关于政府透明度、访问控制以及政治敏感信息治理的问题。 本茨曾担任本·卡森和斯蒂芬·米勒的演讲稿撰写人，并以极端说法描述 USAID，包括将其称为恐怖组织或间谍机构。一名联邦法官还曾发布初步禁令，限制 DOGE 访问联邦支付系统数据，并要求销毁自 1 月 20 日以来未经授权下载的数据。
-
-rss · Wired · 12月3日 10:30
-
-**背景**: USAID 即美国国际开发署，是负责海外援助和发展项目的联邦机构。DOGE 的全称是政府效率部，是特朗普第二任期于 2025 年 1 月 20 日启动的联邦计划，与削减联邦支出、重组机构和压缩官僚体系的工作有关。此次争议的焦点是政治意识形态、政府内部权限以及对敏感机构数据的处理之间的交叉影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/">How the Trump Administration Turned USAID Over to a ... - WIRED</a></li>
-<li><a href="https://en.wikipedia.org/wiki/US_federal_agencies_targeted_by_DOGE">US federal agencies targeted by DOGE - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Mike_Benz">Mike Benz - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#USAID`, `#DOGE`, `#Government Technology`, `#Data Governance`, `#Investigative Journalism`
-
----
-
-<a id="item-78"></a>
-## [Million-Bench 提出真实世界公司构建评测](https://andonlabs.com/evals/mmm-bench) ⭐️ 6.0/10
-
-Andon Labs 提出了 Million-Bench，旨在评估 AI 智能体能否在真实世界中创建公司。所提供的公告没有说明具体任务、评分方法、参与评测的系统或实验结果。 以开放式公司创建为核心的基准，可以检验智能体在单一编程或封闭式任务之外的能力，并更真实地衡量其自主经营企业的表现。其实际价值取决于任务是否可复现、评价标准是否客观，以及智能体成绩能否迁移到真实商业环境。 现有材料仅将 Million-Bench 描述为一项拟议评测，因此其成熟度和方法仍不明确。现有来源没有说明成功标准、允许智能体使用的资源、公司评估方式，以及如何控制人力投入和外部经济因素。
-
-rss · Hacker News \(best\) · 12月5日 01:02
-
-**背景**: AI 智能体基准通常用于衡量模型能否完成类似专业工作的流程，包括软件开发和其他高影响任务。Million-Bench 将这一概念扩展到公司创建，要求智能体可能需要长期协调多种能力并形成实际运行的业务，而不是只通过彼此独立的测试。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.vals.ai/">AI Benchmarks for Real - World Tasks | Vals AI</a></li>
-<li><a href="https://benchlm.ai/benchmarks">AI Benchmarks : 837 LLM Evaluations Ranked... | BenchLM. ai</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI-agent-evaluation`, `#Benchmarks`, `#Business-automation`, `#LLM-agents`
-
----
-
-<a id="item-79"></a>
-## [Oxidize 0.1.0：Symfony 应用逐路由迁移到 Rust](https://dev.to/dziulatex/moving-a-symfony-app-to-rust-one-route-at-a-time-with-honest-numbers-35f9) ⭐️ 6.0/10
-
-实验性开源工具 Oxidize 0.1.0（MIT/Apache-2.0 许可）允许团队把 Symfony 的单个路由改写为 Rust，而无需推倒重来。它提供两种模式：模式 A 是基于 ext-php-rs 构建的 PHP 扩展加一个 Symfony Bundle，Rust 代码可注册为路由、服务、Messenger 处理器、事件监听器和命令行任务；模式 B 则是一个原生 Rust 服务器，直接处理 Rust 路由并把其余请求代理给 php-fpm。 大多数线上 Symfony 应用只有少数真正开销大的路径，而不是需要整体重写；Oxidize 把绞杀者（Strangler Fig）模式应用到 PHP 上，让团队在保留现有 PHP 服务、会话、Doctrine 事务和 access\_control 规则的同时，逐个替换热点路径。它提供了量化手段，让团队在继续投入之前先判断每一次单独改写是否真的划算。 Rust 与 PHP 可双向调用：Rust 处理器能够访问 PHP 服务、session、当前用户、缓存、Twig 以及处于同一事务中的 Doctrine 连接，PHP 也可以调用 Rust 的服务和函数。调试体验得以保留——\`debug:router\` 会列出 Rust 路由，Symfony 的 Web Profiler 还会新增一个面板展示每一次 PHP ↔ Rust 跨语言调用——但该项目明确标注为实验性质，且性能数字是在单台机器上重新测得的，因此结果只能视为参考，而非生产级别的采用证据。
-
-rss · Dev.to · 12月5日 01:20
-
-**背景**: 绞杀者（Strangler Fig）模式是一种渐进式改造遗留系统的架构方法，而不是冒险推倒重来：新功能与旧系统并行构建，旧组件被逐步替换掉。ext-php-rs 是一组面向 Zend 引擎 API 的 Rust 绑定，使开发者可以用 Rust 编写原生 PHP 扩展，这正是 Rust 代码能够驻留同一进程并与 PHP 共享状态的前提。借助 Symfony 的路由、安全与性能分析基础设施，Rust 路由可以像原生 Symfony 路由一样被路由、被鉴权并被性能剖析。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://iamanuragh.in/blog/2026-03-02-strangler-fig-pattern-escape-your-monolith-without-burning-it-down/">The Strangler Fig Pattern : Escape Your Monolith Without Burning It...</a></li>
-<li><a href="https://github.com/Akiyuki89/strangler-fig-pattern-example">GitHub - Akiyuki89/ strangler - fig - pattern -example · GitHub</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Rust`, `#Symfony`, `#Strangler Fig Pattern`, `#PHP Extension`, `#Incremental Migration`
-
----
-
-<a id="item-80"></a>
-## [亚马逊结合开放权重模型与自研芯片](https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f) ⭐️ 6.0/10
-
-据报道，亚马逊计划在其自研芯片上部署开放权重 AI 模型。这一战略将可广泛获取的模型权重与亚马逊掌控的推理基础设施结合起来。 这一路线可能让亚马逊更好地控制模型部署、硬件优化和推理成本。它也反映了行业将灵活性较高的 AI 模型与专用加速器结合的更大趋势。 开放权重模型会公开训练后的参数，但不一定开放训练代码或数据，因此可以在用户选择的硬件上运行。亚马逊的 Trainium 和 Inferentia 系列是面向 AI 工作负载设计的专用芯片，AWS Neuron SDK 可与 PyTorch 和 TensorFlow 等框架集成；现有材料没有说明该战略将采用哪些模型或哪一代芯片。
-
-rss · Hacker News \(AI/ML\) · 12月4日 21:33
-
-**背景**: 开放权重模型不同于完全开源的模型，因为其训练后的参数可以获取，但训练数据、代码或方法仍可能不公开。亚马逊为 AI 训练和推理开发了包括 Trainium 和 Inferentia 在内的自研芯片，并使用 AWS Neuron 软件帮助开发者将模型适配到这些加速器。这种软硬件结合方式可以减少对通用 GPU 的依赖，并支持在亚马逊云基础设施内运行的工作负载。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.digitalocean.com/resources/articles/what-is-an-open-weight-ai-model">What Is an Open - weight AI Model ? (2027) | DigitalOcean</a></li>
-<li><a href="https://aws.amazon.com/ai/machine-learning/inferentia/">AI Chip - Amazon Inferentia - AWS</a></li>
-<li><a href="https://www.aboutamazon.com/what-we-do/amazon-custom-chips">Amazon Custom Chips: AI and Cloud Silicon</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: 讨论区只有一条低互动评论，尚未形成实质性社区验证，也没有呈现有意义的多样观点。
-
-**标签**: `#Amazon`, `#Open-Weight Models`, `#AI Hardware`, `#Semiconductors`, `#AI Infrastructure`
-
----
-
-<a id="item-81"></a>
-## [COP17 前亟需加强行星健康领导力](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902408-6/fulltext?rss=yes) ⭐️ 6.0/10
-
-《柳叶刀》评论文章指出，在《昆明—蒙特利尔全球生物多样性框架》实施过半之际，行星健康治理亟需加强领导力。文章将 2026 年 10 月在埃里温举行的《生物多样性公约》第十七次缔约方大会视为评估进展并加快落实的重要契机。 人类健康依赖健康的自然生态系统，因此生物多样性治理薄弱可能加剧生态退化、疾病发生及其他行星健康风险。COP17 还将首次在全球层面审查《框架》的集体落实进展，各国承诺与国际合作的成效将在此次会议上接受检验。 现有内容属于简短评论，而非提供新实证数据的研究。文章指出领导力不足，并强调需要明确《框架》实施中的成效与差距，但所给文本未提供详细指标、国家比较或具体政策建议。
+《柳叶刀》评论文章指出，在《昆明—蒙特利尔全球生物多样性框架》实施进程迈入中点之际，行星健康治理亟需强化领导力并加快落实。文章认为，2026 年在埃里温举行的 CBD COP17 是将生物多样性政策与人类健康相衔接的重要机会。 人类健康依赖健康的自然生态系统，但生物多样性治理与公共卫生机构往往分别推进各自议程。COP17 若能强化协调，就可能在保护环境的同时，应对生态系统退化带来的健康风险。 《全球生物多样性框架》配套了一套监测框架，并以商定指标追踪各项目标和具体目标的进展，但落实仍需社会各方作出有力承诺。这篇评论主要提出专家主张，并非详细的技术或证据综述；现有材料也未给出具体实施指标或新的政策承诺。
 
 rss · The Lancet · 最新文章 · 12月3日 23:30
 
-**背景**: 行星健康关注人类健康与维系社会运转的自然生态系统健康之间的关系。《昆明—蒙特利尔全球生物多样性框架》要求各缔约方制定国家层面的落实目标，同时邀请其他行为体提出并传达自身承诺。2026 年 10 月在埃里温举行的 COP17 预计将首次在全球层面审查各方落实《框架》的集体进展。
+**背景**: 行星健康研究人类健康与地球生态系统健康之间的相互依存关系，涉及公共卫生、环境健康、保护医学等相关领域。《昆明—蒙特利尔全球生物多样性框架》是应对生物多样性丧失的核心国际框架，并有助于推进 2030 年可持续发展目标。CBD COP17 定于 2026 年 10 月 19 日至 30 日在亚美尼亚埃里温举行。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.cbd.int/gbf">Kunming-Montreal Global Biodiversity Framework</a></li>
+<li><a href="https://www.cbd.int/gbf/implementation">Implementation and support mechanisms</a></li>
+<li><a href="https://www.cbd.int/doc/c/15d6/7b5b/85c5ad50d44f284c127acbd9/cop-17-01-rev1-add1-en.pdf">Annotated provisional agenda - cbd.int</a></li>
+<li><a href="https://www.cbd.int/article/2026-10-18-06-36-57">Spotlight on Yerevan: Announcements from the 2026 UN ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#planetary health`, `#biodiversity governance`, `#Global Biodiversity Framework`, `#public health`, `#CBD COP17`
-
----
-
-<a id="item-82"></a>
-## [EGFR 突变非小细胞肺癌的奥希替尼后标准治疗](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902397-4/fulltext?rss=yes) ⭐️ 6.0/10
-
-这篇评论回顾了常见 EGFR 突变非小细胞肺癌的一线治疗标准，重点介绍了基于奥希替尼的治疗方案以及拉泽替尼联合埃万妥单抗方案。该文属于临床综述，并非报告新的研究发现。 对于 19 号外显子缺失和 21 号外显子 L858R 突变，文中讨论的方案包括奥希替尼联合铂类与培美曲塞化疗、奥希替尼单药治疗，以及拉泽替尼联合埃万妥单抗。奥希替尼和拉泽替尼属于第三代 EGFR 酪氨酸激酶抑制剂，而埃万妥单抗是 EGFR–MET 双特异性抗体。
-
-rss · The Lancet · 最新文章 · 12月4日 02:45
-
-**背景**: 激活性 EGFR 突变在亚洲晚期非小细胞肺癌中尤为常见，该地区约一半患者携带此类突变。靶向治疗已从第一代和第二代 EGFR 酪氨酸激酶抑制剂发展到奥希替尼等第三代药物。常见的敏感性突变包括 19 号外显子缺失和 21 号外显子 L858R 突变。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Osimertinib">Osimertinib - Wikipedia</a></li>
-<li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2503001">Overall Survival with Amivantamab–Lazertinib in EGFR-Mutated ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2666379125000023">The potential of lazertinib and amivantamab combination ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#NSCLC`, `#EGFR mutations`, `#osimertinib`, `#targeted therapy`, `#lung cancer`
+**标签**: `#planetary health`, `#biodiversity governance`, `#Global Biodiversity Framework`, `#CBD COP17`, `#public health`
 
 ---
