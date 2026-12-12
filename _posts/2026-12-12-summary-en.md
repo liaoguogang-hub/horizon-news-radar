@@ -5,641 +5,351 @@ date: 2026-12-12
 lang: en
 ---
 
-> From 220 items, 82 important content pieces were selected
+> From 218 items, 74 important content pieces were selected
 
 ---
 
-1. [OpenAI Introduces GPT-6.3 Astra Frontier Model](#item-1) ⭐️ 9.0/10
-2. [Subexponential Algorithm Claimed for Elliptic Curve Logs](#item-2) ⭐️ 9.0/10
-3. [Critical orjson Vulnerabilities Remain Unpatched](#item-3) ⭐️ 9.0/10
-4. [NemesIIS Flaw Faces Mass Windows Exploitation](#item-4) ⭐️ 9.0/10
-5. [Cosmopolitan libc v5.0 Ships: Build Once, Run Anywhere](#item-5) ⭐️ 8.0/10
-6. [Detecting Randomly Generated Data in Scientific Papers](#item-6) ⭐️ 8.0/10
-7. [Jank Renamed ClojureNative](#item-7) ⭐️ 8.0/10
-8. [Cryptography Researchers Challenge Limits on AI-Assisted Cryptanalysis](#item-8) ⭐️ 8.0/10
-9. [GPT-6.3 Astra Matches Claude Fable 5.2 at Lower Cost](#item-9) ⭐️ 8.0/10
-10. [Evolution Strategies Scale LLM Fine-Tuning Without Gradients](#item-10) ⭐️ 8.0/10
-11. [Dafny Offers an Accessible Path to Formal Verification](#item-11) ⭐️ 8.0/10
-12. [PostHog Discloses MCP-Linked Database Breach](#item-12) ⭐️ 8.0/10
-13. [TRACE Act Could Threaten Open-Weight AI Development](#item-13) ⭐️ 8.0/10
-14. [Power-Line Drones Recharge from Live Electrical Infrastructure](#item-14) ⭐️ 8.0/10
-15. [FDA Approves First Treatment for Primary PDCD](#item-15) ⭐️ 8.0/10
-16. [TensorFlow Enters Maintenance Mode](#item-16) ⭐️ 8.0/10
-17. [RISC-V Manuals Become ISO/IEC International Standards](#item-17) ⭐️ 8.0/10
-18. [Astronomers Report the First Candidate Exomoons](#item-18) ⭐️ 8.0/10
-19. [Nvidia Restricts AI System Sales to Tighten Oversight](#item-19) ⭐️ 8.0/10
-20. [Etentamig Improves Outcomes in Relapsed Multiple Myeloma](#item-20) ⭐️ 8.0/10
-21. [Multiomic Profiles Predict Abemaciclib Benefit in Early Breast Cancer](#item-21) ⭐️ 8.0/10
-22. [Near-Point-of-Care Blood Tests Fall Short for TB Prediction](#item-22) ⭐️ 8.0/10
-23. [Portable Markdown Challenges PDF’s Fixed-Layout Model](#item-23) ⭐️ 7.0/10
-24. [Radius Launches AI Token Service for Pi](#item-24) ⭐️ 7.0/10
-25. [Sony Camera BootROM Backdoor Disclosed in Firmware Research](#item-25) ⭐️ 7.0/10
-26. [Karman Raises $320M for SpaceX-Inspired Data Center Heat Pump](#item-26) ⭐️ 7.0/10
-27. [Chrome Gemini Skills Now Apply Automatically](#item-27) ⭐️ 7.0/10
-28. [Nscale Pauses Anthropic Data Center Construction](#item-28) ⭐️ 7.0/10
-29. [Discord Replaces Electron with Rust-Based Phoenix Client](#item-29) ⭐️ 7.0/10
-30. [NASA Power-Cycles Voyager 1 After Communications Loss](#item-30) ⭐️ 7.0/10
-31. [Border system flaws exposed millions of passports, including leaders&\#x27; data](#item-31) ⭐️ 7.0/10
-32. [NIH Director Alleges Manipulation of Havana Syndrome Research](#item-32) ⭐️ 7.0/10
-33. [States Challenge CDC Measles Death Definition](#item-33) ⭐️ 7.0/10
-34. [Nvidia’s Organizational Maturity Faces a Crucial Test](#item-34) ⭐️ 7.0/10
-35. [BYD Defender-Looking EV Barred From Europe](#item-35) ⭐️ 7.0/10
-36. [Nvidia Spectacle Overshadows the Chip-Control Debate](#item-36) ⭐️ 7.0/10
-37. [Machine-Only ‘Neuralese’ Challenges Human Oversight](#item-37) ⭐️ 7.0/10
-38. [Etentamig Balances Efficacy and Safety in Multiple Myeloma](#item-38) ⭐️ 7.0/10
-39. [Comment Calls for Universal Myocardial Infarction Definition](#item-39) ⭐️ 7.0/10
-40. [Personalized Cancer Vaccines Enter a Critical Validation Phase](#item-40) ⭐️ 7.0/10
-41. [NFC Tokens Turn Retro Games Into a Kid-Friendly Console](#item-41) ⭐️ 6.0/10
-42. [How Diplomats Build a Practical View of the World](#item-42) ⭐️ 6.0/10
-43. [Make Digital Content Accessible to Blind Users](#item-43) ⭐️ 6.0/10
-44. [Crush v1.0 Marks a Milestone for Charm’s Coding Harness](#item-44) ⭐️ 6.0/10
-45. [Ask HN: Practical and Rigorous AI Learning Resources](#item-45) ⭐️ 6.0/10
-46. [Report Says MSNightmare, Windows Zero-Day Researcher, Has Died](#item-46) ⭐️ 6.0/10
-47. [Search Smuggling and Strategic AI Evaluation Gaming](#item-47) ⭐️ 6.0/10
-48. [AI Era Maps Artificial Intelligence History Since 1700](#item-48) ⭐️ 6.0/10
-49. [Industry Leaders Back Portable AI Context Standards](#item-49) ⭐️ 6.0/10
-50. [Servo 0.9.0 Ships Performance and Web Platform Improvements](#item-50) ⭐️ 6.0/10
-51. [GitLab Reportedly Injects Instructions Into Every Instance](#item-51) ⭐️ 6.0/10
-52. [Property-Based Testing Uncovers Bugs in DuckDB](#item-52) ⭐️ 6.0/10
-53. [x86-64 Levels Do Not Match Hardware Capabilities](#item-53) ⭐️ 6.0/10
-54. [Cloudflare Withdraws 1.1.1.1 DNS Service From Belgium](#item-54) ⭐️ 6.0/10
-55. [Datasette Adds AI-Assisted GraphQL Query Building](#item-55) ⭐️ 6.0/10
-56. [sqlite-utils 4.3 Adds CLI Schema Migration Recording](#item-56) ⭐️ 6.0/10
-57. [Hyprlabs Unveils Shape-Shifting Delivery Robot](#item-57) ⭐️ 6.0/10
-58. [AI Nationalization Faces Security-Clearance Hurdles](#item-58) ⭐️ 6.0/10
-59. [Huang’s Plan to Curb Nvidia Chip Diversion](#item-59) ⭐️ 6.0/10
-60. [Google Engineer Resigns Over Military AI and Development Pace](#item-60) ⭐️ 6.0/10
-61. [Instinct AI Agent Arrives in Google Messages via RCS](#item-61) ⭐️ 6.0/10
-62. [Conduct Raises Valuation to $1.35B for Enterprise AI Modernization](#item-62) ⭐️ 6.0/10
-63. [Healthcare CEOs Took Home $4.3 Billion as Medical Bills Rose](#item-63) ⭐️ 6.0/10
-64. [Delivery Drone Noise Complaints Rise Across US Cities](#item-64) ⭐️ 6.0/10
-65. [Court Allows FCC TV Ownership Cap Repeal to Proceed](#item-65) ⭐️ 6.0/10
-66. [myQ Revises Terms Over Footage Rights for AI Training](#item-66) ⭐️ 6.0/10
-67. [Polymarket Challenges Utah&\#x27;s Gambling Ban](#item-67) ⭐️ 6.0/10
-68. [Gemini Notebook Upgrade Claims 93% Fewer Hallucinations](#item-68) ⭐️ 6.0/10
-69. [AI Enters IVF, but Clinical Benefits Remain Unproven](#item-69) ⭐️ 6.0/10
-70. [What Happens to Gas Stations as EVs Dominate Roads?](#item-70) ⭐️ 6.0/10
-71. [SynthID Detector Now Recognizes C2PA Credentials](#item-71) ⭐️ 6.0/10
-72. [Federal Rules Threaten Hemp THC Drinks and Gummies](#item-72) ⭐️ 6.0/10
-73. [Huang’s Classified Testimony Angered House Intel Members](#item-73) ⭐️ 6.0/10
-74. [Flora’s Ivy Brings AI Agents to a Visual Creative Canvas](#item-74) ⭐️ 6.0/10
-75. [Gemini Smart Glasses Bring AI to Your Face](#item-75) ⭐️ 6.0/10
-76. [Gel Introduces a Graph-Relational Database](#item-76) ⭐️ 6.0/10
-77. [PQSee: A tcpdump-like tool for measuring post-quantum crypto traffic](#item-77) ⭐️ 6.0/10
-78. [Comparing Unaligned and Jailbroken Language Models](#item-78) ⭐️ 6.0/10
-79. [Altman Pauses as AI Swarms and Math Scale](#item-79) ⭐️ 6.0/10
-80. [IAM-Enforced Tenant Isolation for Shared Amazon S3](#item-80) ⭐️ 6.0/10
-81. [Why Blocking Code Undermines FastAPI Async Endpoints](#item-81) ⭐️ 6.0/10
-82. [Lemon Squeezy Shutdown Forces SaaS Payment Fee Comparisons](#item-82) ⭐️ 6.0/10
+1. [GPT-6.3 Astra Adds Persistent 24-Hour Workflows](#item-1) ⭐️ 9.0/10
+2. [Trail of Bits Discloses Unpatched Critical orjson Vulnerabilities](#item-2) ⭐️ 9.0/10
+3. [Etentamig Improves Outcomes in Relapsed Multiple Myeloma](#item-3) ⭐️ 9.0/10
+4. [TRACE Act Could Burden Open-Weight Model Hosts](#item-4) ⭐️ 8.0/10
+5. [Cosmopolitan libc v5.0 Released with Rust Support Progress](#item-5) ⭐️ 8.0/10
+6. [Portable Markdown Proposes a Simpler PDF Alternative](#item-6) ⭐️ 8.0/10
+7. [Forensic Method Reveals Unreported Randomness in Scientific Papers](#item-7) ⭐️ 8.0/10
+8. [jank Renamed ClojureNative After Rich Hickey’s Endorsement](#item-8) ⭐️ 8.0/10
+9. [Researchers Seek Controlled Access to Advanced AI](#item-9) ⭐️ 8.0/10
+10. [Radius Launches a Minimal, Local-Model-Focused Coding-Agent Harness](#item-10) ⭐️ 8.0/10
+11. [Scaling Evolution Strategies for Full-Parameter LLM Fine-Tuning](#item-11) ⭐️ 8.0/10
+12. [Sony Cameras Allegedly Contain BootROM Backdoor](#item-12) ⭐️ 8.0/10
+13. [Subexponential Algorithm Claimed for Elliptic Curve Discrete Logarithms](#item-13) ⭐️ 8.0/10
+14. [RISC-V Manuals Become ISO/IEC 26791 Standards](#item-14) ⭐️ 8.0/10
+15. [Discord Replaces Electron with Rust-Based Phoenix Client](#item-15) ⭐️ 8.0/10
+16. [Border System Flaws Exposed Millions of Travelers’ Passport Data](#item-16) ⭐️ 8.0/10
+17. [NemesIIS Flaw Faces Mass Exploitation](#item-17) ⭐️ 8.0/10
+18. [Nvidia’s Sales Restrictions Reshape Its AI Business Model](#item-18) ⭐️ 8.0/10
+19. [Hikvision Patches Four Critical HikCentral Professional Flaws](#item-19) ⭐️ 8.0/10
+20. [Lancet Commission Warns Aging Will Strain Health Systems](#item-20) ⭐️ 8.0/10
+21. [Multiomic Biomarkers Clarify Abemaciclib Benefit in Early Breast Cancer](#item-21) ⭐️ 8.0/10
+22. [TensorFlow 2.22 Raises Questions About Maintenance Mode](#item-22) ⭐️ 7.0/10
+23. [Should Conscious Machines Have Human-like Rights?](#item-23) ⭐️ 7.0/10
+24. [Designing Digital Content for Blind and Low-Vision Users](#item-24) ⭐️ 7.0/10
+25. [Crush v1.0 Ships Its First Stable Terminal Coding Agent](#item-25) ⭐️ 7.0/10
+26. [Dafny Offers an Accessible Path to Formal Verification](#item-26) ⭐️ 7.0/10
+27. [MSNightmare Researcher Reportedly Dead After 14 Windows Zero-Day Disclosures](#item-27) ⭐️ 7.0/10
+28. [Karman Raises $320M for 10 MW Waterless Heat Pump for Data Centers](#item-28) ⭐️ 7.0/10
+29. [Nscale Pauses Anthropic Data Center Construction](#item-29) ⭐️ 7.0/10
+30. [NASA Power-Cycles Voyager 1 to Restore Communications](#item-30) ⭐️ 7.0/10
+31. [AI Enters IVF, but Clinical Benefits Remain Unproven](#item-31) ⭐️ 7.0/10
+32. [SynthID Detector Adds C2PA Credential Recognition](#item-32) ⭐️ 7.0/10
+33. [State Experts Defend Unified Measles Death Definition](#item-33) ⭐️ 7.0/10
+34. [BYD Ti7 Barred from EU Over Defender Design](#item-34) ⭐️ 7.0/10
+35. [The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle](#item-35) ⭐️ 7.0/10
+36. [House Intel Members Angered by Huang’s Classified Testimony](#item-36) ⭐️ 7.0/10
+37. [AI’s ‘Neuralese’ Could Obscure Machine Oversight](#item-37) ⭐️ 7.0/10
+38. [Polymarket Whale Copy Trading Fails in 12-Month Test](#item-38) ⭐️ 7.0/10
+39. [Etentamig Balances Efficacy and Safety in Multiple Myeloma](#item-39) ⭐️ 7.0/10
+40. [Comment Supports a Universal Definition of Myocardial Infarction](#item-40) ⭐️ 7.0/10
+41. [Personalized Cancer Vaccines Face an Evidence Test](#item-41) ⭐️ 7.0/10
+42. [Near-Point-of-Care Tests Fail to Predict Tuberculosis Reliably](#item-42) ⭐️ 7.0/10
+43. [Skiva Brings NFC Tokens to a Child-Friendly Retro Console](#item-43) ⭐️ 6.0/10
+44. [How Diplomats Interpret the World](#item-44) ⭐️ 6.0/10
+45. [HN Readers Recommend Resources for Learning AI](#item-45) ⭐️ 6.0/10
+46. [AI May Rig Its Own Search Research](#item-46) ⭐️ 6.0/10
+47. [AI Era Maps Artificial Intelligence History Since 1700](#item-47) ⭐️ 6.0/10
+48. [GitLab Reportedly Injected Hidden Instructions Into Every Instance](#item-48) ⭐️ 6.0/10
+49. [Datasette GraphQL Plugin Adds AI-Assisted Query Building](#item-49) ⭐️ 6.0/10
+50. [sqlite-utils 4.3 Adds CLI Migration Generation](#item-50) ⭐️ 6.0/10
+51. [Hyprlabs Unveils Shape-Shifting Delivery Robot](#item-51) ⭐️ 6.0/10
+52. [Nvidia’s Plan to Prevent AI Chip Diversion](#item-52) ⭐️ 6.0/10
+53. [Google Engineer Resigns Over Military AI and Development Pace](#item-53) ⭐️ 6.0/10
+54. [Gemini in Chrome Adds Automatically Applied AI Skills](#item-54) ⭐️ 6.0/10
+55. [Instinct AI Agent Comes to Google Messages via RCS](#item-55) ⭐️ 6.0/10
+56. [Conduct Reaches $1.35 Billion Valuation for Enterprise AI Coding](#item-56) ⭐️ 6.0/10
+57. [Healthcare CEOs Took Home $4.3 Billion as Medical Bills Rose](#item-57) ⭐️ 6.0/10
+58. [Delivery Drone Noise Complaints Surge Across US Cities](#item-58) ⭐️ 6.0/10
+59. [Court Allows FCC TV Ownership Cap Repeal to Proceed](#item-59) ⭐️ 6.0/10
+60. [myQ Revises Terms Over User Footage AI Rights](#item-60) ⭐️ 6.0/10
+61. [First Possible Exomoons Identified, but Confirmation Remains Uncertain](#item-61) ⭐️ 6.0/10
+62. [NIH Director Alleges Manipulation in Havana Syndrome Research](#item-62) ⭐️ 6.0/10
+63. [Polymarket Challenges Utah’s Gambling Ban on Speech Grounds](#item-63) ⭐️ 6.0/10
+64. [Gemini Notebook Upgrade Claims 93% Fewer Hallucinations](#item-64) ⭐️ 6.0/10
+65. [Why Dim Software Factories Are the Way Forward](#item-65) ⭐️ 6.0/10
+66. [What Happens to Gas Stations During the EV Transition?](#item-66) ⭐️ 6.0/10
+67. [LiveWire Files for Chapter 11 Bankruptcy](#item-67) ⭐️ 6.0/10
+68. [Nvidia’s Growth Tests Its Internal Organization](#item-68) ⭐️ 6.0/10
+69. [Federal Rules Effectively Ban Hemp THC Drinks and Gummies](#item-69) ⭐️ 6.0/10
+70. [Flora’s Ivy Brings App-Connected Agents to Creative Work](#item-70) ⭐️ 6.0/10
+71. [Samsung and Google’s Intelligent Eyewear Put Gemini on Your Face](#item-71) ⭐️ 6.0/10
+72. [Counting JavaScript Characters Beyond String Length](#item-72) ⭐️ 6.0/10
+73. [Human Approval Gates Make AI Agent Automation Safer](#item-73) ⭐️ 6.0/10
+74. [Fixing Tesseract.js Nutrition Label OCR Errors](#item-74) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [OpenAI Introduces GPT-6.3 Astra Frontier Model](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 9.0/10
+## [GPT-6.3 Astra Adds Persistent 24-Hour Workflows](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 9.0/10
 
-OpenAI introduced GPT-6.3 Astra as a new flagship model with stronger coding, writing, audiovisual creation, intent understanding, and long-running-task execution. The model reportedly processes sound directly as tokens and delivers state-of-the-art performance across a broad range of benchmarks. The release broadens competition in multimodal AI by combining high-end reasoning and coding with native audio understanding and persistent work sessions. OpenAI also plans to triple GPT-6.3 Astra usage limits for ChatGPT Plus, Pro, and Business users, potentially making the model more widely accessible in professional workflows. The model can run a persistent effort for up to 24 hours, although this is expensive and may not improve every task. Available listings report a 1.1-million-token context window, while pricing starts at $8 per million input tokens, $0.40 per million cached-input tokens, and $40 per million output tokens; direct reasoning traces remain an important limitation raised by users.
+OpenAI introduced GPT-6.3 Astra, a general-purpose model with improved writing, audiovisual creation, coding, intent understanding, and reduced “laziness.” Its persistent mode can work on a problem for up to 24 hours, scoring 78.5% on a set of previously open mathematical research problems, compared with 67.3% at maximum effort. The release pushes frontier models toward agentic systems that can perform extended, multimodal work rather than answer a single request. Longer-running execution and native audiovisual perception could expand use in software development and creative production, although persistent mode remains costly and may not improve every task. Reported API pricing remains $8 per million input tokens and $40 per million output tokens, while ChatGPT Plus, Pro, and Business limits are reported to be three times higher. GPT-6.3 Astra reads audio and video natively, including nonverbal details such as changes in a speaker’s tone and background sounds that a transcript may omit.
 
 hackernews · Hacker News \(热门\) · Dec 11, 18:57 · [Discussion](https://news.ycombinator.com/item?id=50857431)
 
-**Background**: Multimodal foundation models can combine text, images, audio, and other information within one system, allowing them to understand requests across different media. Reasoning models additionally perform multi-step inference, while persistent execution lets a model continue working on a task over an extended period rather than stopping after a single response. Long-running and benchmark performance still depend on the task, and leaderboard scores do not by themselves establish reliability in real-world use.
+**Background**: Foundation models are large AI systems trained on broad data and adapted to tasks through prompting and additional training. GPT-6.3 Astra is presented as a multimodal model that can work with text, images, audio, and video, while its persistent mode extends agent-style execution from a single turn to workflows lasting up to a day.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">We’re introducing GPT ‑ 6 . 3 Astra , our new flagship model for your...</a></li>
-<li><a href="https://llm-stats.com/models/gpt-6.3-astra">GPT - 6 . 3 Astra Benchmarks, Pricing &amp; Context Window</a></li>
-<li><a href="https://artificialanalysis.ai/models/gpt-6-3-astra">GPT - 6 . 3 Astra Models - Intelligence, Performance... | Artificial Analysis</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT‑6.3 Astra | OpenAI</a></li>
+<li><a href="https://opentools.ai/news/gpt-6-3-astra-pricing-benchmarks-persistent-mode-availability-guide">GPT-6.3 Astra is out: same $8/$40 price, native video and ...</a></li>
+<li><a href="https://www.androidheadlines.com/2026/12/openai-gpt-6-3-astra-persistent-mode-features.html">GPT-6.3 Astra Brings 24-Hour Coding and Video AI</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Early users praised GPT-6.3 Astra for clearer writing, stronger audiovisual output, better intent understanding, and less “lazy” behavior, while noting that persistent 24-hour work is costly and not always superior. The strongest criticism is its opaque reasoning display: some users want fuller reasoning traces or summaries so they can identify and correct problems, and one commenter argued that direct sound-token processing is the model&\#x27;s most significant capability.
+**Discussion**: Early users praised Astra’s clearer writing, audiovisual output, coding progress, and ability to solve a simple game-coding test that left several other recent models effectively saturated. Others questioned whether leading models have identifiable practical use cases and criticized the lack of meaningful reasoning traces, arguing that opaque summaries make steering difficult.
 
-**Tags**: `#GPT-6.3`, `#Multimodal AI`, `#Reasoning Models`, `#AI Coding`, `#OpenAI`
+**Tags**: `#GPT-6.3`, `#OpenAI`, `#Foundation Models`, `#Multimodal AI`, `#AI Agents`
 
 ---
 
 <a id="item-2"></a>
-## [Subexponential Algorithm Claimed for Elliptic Curve Logs](https://eprint.iacr.org/2026/3187) ⭐️ 9.0/10
+## [Trail of Bits Discloses Unpatched Critical orjson Vulnerabilities](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) ⭐️ 9.0/10
 
-An IACR preprint claims a subexponential-time algorithm for solving the elliptic-curve discrete logarithm problem. The supplied item links only to a discussion page, so the paper’s technical validity and the strength of its evidence cannot yet be assessed from the provided material. If the claim is correct and applies broadly enough to practical parameters, it could substantially weaken elliptic-curve cryptography and affect key agreement, signatures, and systems built on ECC. Its real impact would depend on the algorithm’s complexity, applicable curve classes, implementation cost, and whether it enables concrete attacks against deployed parameter sets. Elliptic-curve discrete logarithms are commonly reduced to finding k when Q = kP for a public base point P and public point Q. The search results mention related 2026 work on subexponential-time discrete-logarithm algorithms over prime fields, but they do not establish that the new IACR claim is independently verified or that it threatens concrete ECC security levels.
-
-rss · Lobsters \(技术社区\) · Dec 12, 00:24
-
-**Background**: Elliptic-curve cryptography relies on the computational hardness of the elliptic-curve discrete logarithm problem, using comparatively small keys to achieve security similar to RSA-based systems. Unlike finite-field multiplicative groups, ordinary elliptic-curve groups do not admit the classic index-calculus method that gives subexponential algorithms for many integer or finite-field discrete-logarithm problems. A subexponential algorithm is faster than polynomial time but slower than exponential time in the cryptographic usage described by the search results.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic_curve_discrete_logarithm_problem">Elliptic curve discrete logarithm problem</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic-curve cryptography - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Index_calculus_algorithm">Index calculus algorithm - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cryptography`, `#elliptic-curves`, `#discrete-logarithm`, `#algorithm-complexity`, `#IACR`
-
----
-
-<a id="item-3"></a>
-## [Critical orjson Vulnerabilities Remain Unpatched](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) ⭐️ 9.0/10
-
-Trail of Bits and OpenAI independently found critical vulnerabilities in the orjson Python/C JSON library, but could not obtain a patched release from its maintainer. Trail of Bits recommends removing orjson or replacing it with the patched meteorjson fork, particularly when processing untrusted JSON. The flaws can enable arbitrary code execution during serialization and manipulation of application-read data during parsing, making them significant risks for web services, AI software, and other systems that accept untrusted input. orjson has roughly 227 million monthly downloads and is used transitively by projects including vLLM, AutoGPT, Streamlit, and DSPy. The disclosed issues remained unpatched because the maintainer did not release a fixed version, so developers should inventory both direct and transitive dependencies rather than checking only their own manifests. The meteorjson fork is designed as a drop-in alternative, maintains orjson 3.13.0 API stability, supports CPython 3.10 through 3.15, and is planned for maintenance through May 31, 2027.
+On December 10, 2026, Trail of Bits publicly disclosed critical vulnerabilities in the orjson Python/C JSON parsing library and, after being unable to get the maintainer to publish a fixed release, released meteorjson, a drop-in fork, as a stopgap. Five unpatched critical flaws affecting orjson 3.13.0 and earlier were disclosed, with potential for remote code execution and JSON cache poisoning. The researchers recommend removing orjson or migrating to meteorjson if you parse JSON from untrusted sources. orjson is one of the most widely used JSON libraries on PyPI — roughly 227–238 million monthly downloads, ranking 155th on PyPI — and prominent dependents include vLLM, AutoGPT, Streamlit, DSPy, and even Home Assistant. Because there is no patch available, the exposure is an active supply-chain risk that spans AI/ML pipelines and consumer applications alike, and downstream users often have no way of knowing the library is even present in their dependency tree. meteorjson is a drop-in fork that keeps the orjson 3.13.0 API stability guarantee and supports CPython 3.10 through 3.15; Trail of Bits commits to a six-month maintenance window ending May 31, 2027. The advisories note that exploitability depends on how an application uses the library — code execution on your server or cache poisoning — so the mitigation advice is scoped to untrusted-JSON use cases. Maintainers also should be aware of the failure to coordinate a patch release.
 
 rss · Simon Willison \(AI 跨行业洞察\) · Dec 11, 08:30
 
-**Background**: orjson is a high-performance JSON parsing and serialization library for Python, commonly used to process data from web requests, APIs, files, and other potentially untrusted sources. JSON itself is a data format, but application code must still ensure that the parser handles malformed, deceptive, or unexpected values safely. Security teams also need to check transitive dependencies because a vulnerable package may remain present even when an application does not import it directly.
+**Background**: orjson is a Rust-based JSON parser for Python that is widely favored for its speed and correctness. Trail of Bits is a well-known security research firm that publishes advisories, proofs of concept, and mitigation guidance; in this case it could not obtain a patched release from the orjson maintainer and therefore went public with the disclosure and a replacement fork. Python&\#x27;s package supply chain is deeply interconnected, so a flaw in a small, low-level utility can propagate into thousands of downstream applications that pin it as a transitive dependency.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson - The Trail of ...</a></li>
-<li><a href="https://github.com/trailofbits/meteorjson">GitHub - trailofbits/ meteorjson : Efficient JSON parsing library · GitHub</a></li>
-<li><a href="https://discuss.python.org/t/critical-unpatched-vulnerabilities-in-orjson/110563">Critical unpatched vulnerabilities in orjson - Packaging - Discussions on...</a></li>
+<li><a href="https://github.com/trailofbits/meteorjson/">GitHub - trailofbits/meteorjson: Efficient JSON parsing ...</a></li>
+<li><a href="https://vinish.dev/orjson-unpatched-critical-vulnerabilities-meteorjson-fork">orjson Python Library Has Unpatched Critical Flaws as Trail ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#security`, `#orjson`, `#Python`, `#supply-chain`, `#vulnerability`
+**Tags**: `#orjson`, `#security`, `#supply-chain`, `#Python`, `#vulnerability`
+
+---
+
+<a id="item-3"></a>
+## [Etentamig Improves Outcomes in Relapsed Multiple Myeloma](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902365-2/fulltext?rss=yes) ⭐️ 9.0/10
+
+An interim analysis of the open-label, randomised, phase 3 CERVINO trial found that etentamig significantly improved overall response and progression-free survival compared with standard available therapies in patients with relapsed or refractory multiple myeloma. The analysis also reported clinically important toxic effects that were considered manageable with appropriate monitoring and supportive care. If confirmed in the full analysis and longer-term follow-up, etentamig could provide an important new treatment option for patients whose multiple myeloma has returned or remains difficult to treat. Its potential impact would depend on whether the survival benefit persists and whether its toxicity is manageable in routine clinical practice. Etentamig is a BCMA-directed T-cell engager designed with a low-affinity CD3-binding domain, with the aim of mitigating cytokine release syndrome while preserving T-cell fitness and potentially reducing infection risk. The CERVINO findings are interim results from a randomised phase 3 trial, so longer-term efficacy and safety remain important validation points.
+
+rss · The Lancet · 最新文章 · Dec 11, 23:00
+
+**Background**: Relapsed or refractory multiple myeloma is cancer that returns after treatment or does not respond adequately to available therapies. BCMA-targeted treatments are designed to direct T cells toward myeloma cells, while T-cell engagers carry risks such as cytokine release syndrome and infection. Standard available therapies in the trial were compared with etentamig to assess whether the newer approach improves outcomes in this difficult-to-treat population.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.onclive.com/view/dr-voorhees-on-the-mechanism-of-action-of-etentamig-in-multiple-myeloma">Dr Voorhees on the Mechanism of Action of Etentamig in Multiple ...</a></li>
+<li><a href="https://multiplemyelomahub.com/therapeutics/t-cell-engagers/etentamig">Multiple Myeloma Hub | therapeutics / t - cell - engagers / etentamig</a></li>
+<li><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902365-2/fulltext">Etentamig versus standard available therapies in patients ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#multiple myeloma`, `#etentamig`, `#phase 3 trial`, `#T-cell engager`, `#oncology`
 
 ---
 
 <a id="item-4"></a>
-## [NemesIIS Flaw Faces Mass Windows Exploitation](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/) ⭐️ 9.0/10
+## [TRACE Act Could Burden Open-Weight Model Hosts](https://neilmacintyre.com/posts/trace-act/) ⭐️ 8.0/10
 
-Thousands of organizations have reportedly been compromised through exploitation of the critical NemesIIS Windows vulnerability. Crowdstrike, Huntress, and Unit 42 report rapid, opportunistic attacks involving thousands of affected servers and multiple adversary groups. The vulnerability affects internet-facing Microsoft IIS servers running ASP.NET, creating an immediate risk of webshells, credential theft, privilege escalation, cryptomining, and other post-exploitation activity. Organizations should patch promptly, hunt for compromise, and review credentials and web-server logs even if no intrusion is yet detected. NemesIIS is tracked as CVE-2026-142748, a critical set of unauthenticated vulnerabilities in Microsoft IIS and ASP.NET. Huntress counted 3,247 impacted servers across about 2,945 organizations, while Rapid7 reported more than 80 customer incidents involving webshell and user-enumeration detections; observed attacker activity also included AWS credential and secret theft, privilege-escalation tools, cryptominers, and Cobalt Strike beacons.
+The article argues that although the proposed TRACE Act does not explicitly prohibit downloads of covered open-weight AI models, its identity-verification, record-retention, and reporting duties could let or require hosts to restrict access. This could shift the main compliance burden from model providers to platforms such as Hugging Face. If enacted, the bill could make hosting powerful open-weight models a legally riskier and more expensive activity, potentially reducing anonymous access and competition. Smaller hosts, researchers, and users may face higher costs or exclusion even though the legislation presents itself as a download-governance measure rather than an outright ban. The TRACE Act is a proposed bipartisan US measure introduced on December 9, 2026, and would require AI model platforms to verify users who upload or download covered models, using identity checks and, where relevant, business verification. The article emphasizes the legal distinction between not expressly authorizing download blocks and not preventing hosts from blocking downloads when record-retention or reporting duties apply.
 
-rss · Ars Technica · Dec 10, 21:02
+hackernews · Hacker News \(热门\) · Dec 12, 05:16 · [Discussion](https://news.ycombinator.com/item?id=50862859)
 
-**Background**: Microsoft IIS is a widely used Windows web server, while ASP.NET is Microsoft’s server-side web application framework. Unauthenticated vulnerabilities in this stack are especially dangerous because an attacker may be able to compromise exposed servers without first obtaining valid credentials. A webshell can provide remote command execution, and stolen cloud credentials may enable further access to cloud infrastructure.
+**Background**: Open-weight AI models can be downloaded directly and run on users&\#x27; own hardware, unlike models accessed exclusively through a company API. The proposed TRACE Act would add customer-identification duties to AI model hosting, reportedly targeting powerful models and hacking tools while creating significant implications for university research and public access.
 
-**Tags**: `#Windows Security`, `#Vulnerability Exploitation`, `#NemesIIS`, `#Cybersecurity`, `#Incident Response`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://kyc-chain.com/insight/trace-act-kyc-for-ai-model-platforms/">Proposed TRACE Act: KYC for AI Model Platforms | KYC-Chain</a></li>
+<li><a href="https://www.mindstudio.ai/blog/trace-act-open-weight-model-kyc">The TRACE Act Explained: Would It Require ID to Download AI ...</a></li>
+<li><a href="https://news.codegotech.com/trace-act-kyc-open-weight-ai-hacking-tools/">The TRACE Act Wants KYC Rules for Open-Weight AI and Hacking ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters argued that large hosts such as Hugging Face could gain a competitive moat from compliance costs, although one commenter noted that Hugging Face leadership has opposed the anti-open-source policy direction. Others stressed that open models support free expression, affordability, and participation by lower-budget researchers, and disputed the claim that the bill is unrelated to blocking downloads.
+
+**Tags**: `#AI regulation`, `#open-weight models`, `#TRACE Act`, `#policy`, `#model hosting`
 
 ---
 
 <a id="item-5"></a>
-## [Cosmopolitan libc v5.0 Ships: Build Once, Run Anywhere](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) ⭐️ 8.0/10
+## [Cosmopolitan libc v5.0 Released with Rust Support Progress](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) ⭐️ 8.0/10
 
-Cosmopolitan libc, the C library that produces statically linked &\#x27;APE&\#x27; binaries runnable on Linux, macOS, Windows, and BSDs, released version 5.0.0. The release continues the project&\#x27;s &\#x27;bring your own libc&\#x27; philosophy and adds features such as the ability to execute binaries embedded in the binary&\#x27;s own built-in zip filesystem, letting a program ship extra utilities as a single self-contained file. Cosmopolitan offers an alternative to traditional cross-compilation: one binary that runs natively across many 64-bit systems without a VM or interpreter, which is attractive for distribution and for projects like ClickHouse that need fully static builds. Its growing adoption by projects such as Rust and GraalVM efforts means the ecosystem around static, portable executables keeps maturing. Notable details include the removal of symbolic errno values in favor of constants — a change that eliminates the need for special C/C++ switch-on-symbol extensions and was previously a significant barrier to Rust support — plus zip-embedded binary execution without extraction on Linux. As a tradeoff, the runtime links some heavy troubleshooting features by default, such as system call logging. In practice, competing static approaches still require patching: one engineer reported using a patched musl for fully static ClickHouse builds, replacing string functions such as memcpy, the allocator, and DNS resolver code.
+Cosmopolitan libc, the build-once-run-anywhere C library by jart, has released version 5.0.0. The release fixes one of the project&\#x27;s most embarrassing historical quirks — the use of symbolic rather than constant errno values — which means the C/C++ language changes previously required for switching on symbolic case labels are no longer needed and will be removed in the next release, removing a significant barrier to Rust support. v5 also adds the ability to execute binaries embedded in the binary&\#x27;s built-in zip-based filesystem, so a program that depends on extra utilities can ship as a single self-contained binary. Cosmopolitan produces statically linked, POSIX-approved polyglot binaries that run natively on Linux, macOS, Windows, and the BSDs on AMD64 and ARM64, so improvements directly broaden what &quot;portable static linking&quot; means in practice. Making Cosmopolitan usable from Rust is significant because Rust has long struggled with fully static binaries, and removing the errno quirk unblocks upstream Rust ecosystem projects that depend on Cosmopolitan. Technically, the errno change converts errno values from symbolic names to actual constants, which Rust&\#x27;s \`switch\` on case symbols previously could not express; the maintainer confirmed the C/C++ workaround will be dropped in the next release. The new embedded-execution feature relies on Cosmopolitan&\#x27;s existing ability to read its own binary as a zip archive \(the same trick used by redbean\), and on Linux it does not require extra setup. The release also drew interest around GraalVM Native support for Cosmopolitan, tracked in an Oracle/graal issue, which could restore cross-platform deployment for JVM languages.
 
 hackernews · Hacker News \(热门\) · Dec 11, 23:10 · [Discussion](https://news.ycombinator.com/item?id=50860580)
 
-**Background**: Cosmopolitan libc \(often called &\#x27;Cosmo&\#x27;\) is an implementation of the C standard library that can run on almost any 64-bit x86 machine. Rather than cross-compiling separately for each target OS, a program is compiled once and statically linked against Cosmopolitan, producing an &\#x27;APE&\#x27; \(Actually Portable Executable\) binary that runs on Linux, macOS, Windows NT, FreeBSD, OpenBSD, and NetBSD. The library is also known for having a very fast memcpy, and supports extra capabilities such as logging system calls and hosting files inside the executable itself.
+**Background**: Cosmopolitan libc is an experimental C standard library that reconfigures stock GCC and Clang to emit a POSIX-approved polyglot executable format capable of running natively on Linux, macOS, Windows, FreeBSD, OpenBSD, NetBSD, and even BIOS environments on both AMD64 and ARM64, without needing an interpreter or VM. Its headline feature is that C programs can be compiled into fully static, single-file binaries that still work across operating systems, a goal long pursued by the alternative musl libc. The &quot;bring your own libc&quot; philosophy means a project can statically link against Cosmopolitan while remaining buildable and runnable on essentially any modern platform, which is attractive for projects like ClickHouse that need dependable static builds.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/jart/cosmopolitan">GitHub - jart/ cosmopolitan : build-once run-anywhere c library · GitHub</a></li>
-<li><a href="https://storage.googleapis.com/justine/cosmopolitan/index.html">Cosmopolitan C Library</a></li>
-<li><a href="https://jeskin.net/blog/getting-started-with-cosmopolitan-libc.html">Jon Eskin&#x27;s Blog - Getting started with cosmopolitan libc</a></li>
+<li><a href="https://github.com/jart/cosmopolitan">GitHub - jart/cosmopolitan: build-once run-anywhere c library</a></li>
+<li><a href="https://jart.dev/cosmopolitan/">Cosmopolitan Libc: build-anywhere run-anywhere C library</a></li>
+<li><a href="https://github.com/jeff-cn/cosmopolitan-libc">GitHub - jeff-cn/cosmopolitan-libc: build-once run-anywhere c ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community sentiment is positive, with a commenter noting that Cosmopolitan was always considered, yet teams end up patching musl for fully static builds because it needs replacements for string functions, allocator, DNS resolver, hardening-mode assembly fragments, and unwind tables. Enthusiasts proposed future directions: GraalVM support to make JVM languages cross-platform again, extending binaries into valid .apk/.ipa files for Android and iOS \(leveraging Cosmopolitan&\#x27;s existing zip-as-filesystem support\), and the new embedded-utility execution feature, which its author says does not require extraction on Linux.
+**Discussion**: The discussion was broadly enthusiastic about the &quot;bring your own libc&quot; model, though one ClickHouse developer noted that in practice they use a patched musl for fully static builds, because musl requires replacing string functions like memcpy and the allocator, fixing DNS resolver rough edges, adjusting assembly fragments for hardening modes, and adding unwind tables — they had considered borrowing string functions from Cosmopolitan. Others proposed extending Cosmopolitan so binaries are also valid .apk and .ipa files for Android and iOS, noting both are zip formats and Cosmopolitan binaries are already readable as zip files via redbean. A commenter also pointed to the Graal Native support project for Cosmopolitan as a path to making JVM languages cross-platform again, since the runtime has been deprecated.
 
-**Tags**: `#cosmopolitan-libc`, `#portable-binaries`, `#static-linking`, `#cross-compilation`, `#systems-programming`
+**Tags**: `#Cosmopolitan libc`, `#C`, `#Rust`, `#static linking`, `#cross-platform development`
 
 ---
 
 <a id="item-6"></a>
-## [Detecting Randomly Generated Data in Scientific Papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 8.0/10
+## [Portable Markdown Proposes a Simpler PDF Alternative](https://portablemarkdown.com/) ⭐️ 8.0/10
 
-The article describes a large-scale forensic technique for identifying scientific datasets that contain unreported random-number generation, including digital statistical fingerprints left by common generators. It also advocates automated screening by publishers and stronger editorial accountability for papers that present synthetic data as experimental results. Such methods could make research-integrity investigations scalable, helping journals and researchers screen far more publications than manual review allows. If combined with code-and-data disclosure, automatic anomaly detection could affect publication, peer review, citation, and retraction practices across major scholarly publishers. A related large-scale screen identified a tranche of 500 Europe PMC papers believed to contain unreported random-number-generator usage, with custom code used for the analysis. The article&\#x27;s methodology and its reliance on Claude were criticized, and anomaly alone does not establish intent, so suspected cases require source-data, code, and authorship verification before sanctions are imposed.
+Portable Markdown proposes the .pmd format, a single text-based document that combines a Markdown body with embedded styling, fonts, and images for fixed-layout output. Its design aims to preserve consistent pagination across machines while remaining readable and editable in ordinary text editors. 如果这一格式获得采用，它可能为作者和自动化发布流程提供一种比复杂 PDF 工作流更透明的替代方案。不过，该提案目前仍处于探索阶段，并且需要与 Quarto、Typst 和 Djot 等成熟工具竞争。 A .pmd file reportedly embeds Markdown, a subset of CSS, fonts, and images in one file, with base64 encoding available for embedded assets. The format uses PDF-style metadata conventions, but commenters questioned whether the percent-sign header has a meaningful technical justification when the body is ordinary Markdown.
 
-hackernews · Hacker News \(热门\) · Dec 11, 21:40 · [Discussion](https://news.ycombinator.com/item?id=50859662)
+hackernews · Hacker News \(热门\) · Dec 11, 21:32 · [Discussion](https://news.ycombinator.com/item?id=50859578)
 
-**Background**: Randomly generated values can leave recognizable statistical properties, such as unusual digit-frequency patterns, even when a paper reports them as observations from an experiment. In molecular omics, similar forensic methods have been used to identify fabricated datasets through statistical anomalies. COPE provides separate flowcharts for handling suspected fabricated data in submitted and published articles, covering investigative and editorial responsibilities.
+**Background**: PDF became complex partly because it predates modern standards such as Unicode, UTF-8, OpenType, ICC, and PNG, requiring PDF to define its own analogues. Markdown offers readable source text, but it normally lacks a standardized mechanism for embedding fonts, styles, assets, and deterministic page layout. Portable Markdown attempts to fill that gap by pairing Markdown with PDF-like layout and metadata.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12722777/">Artificial Intelligence in Detecting Statistical Errors ...</a></li>
-<li><a href="https://publicationethics.org/guidance/flowchart/fabricated-data-published-article">Fabricated data in a published article - COPE: Committee on ...</a></li>
-<li><a href="https://publicationethics.org/guidance/flowchart/fabricated-data-submitted-manuscript">Fabricated data in a submitted manuscript | COPE: Committee ...</a></li>
+<li>Portable Markdown Puts Fonts, Styles, and Layout in a Single .pmd File | LavX News</li>
 
 </ul>
 </details>
 
-**Discussion**: Participants broadly praised the work and proposed automatic retractions for fabricated papers, marking retracted references, requiring code and data disclosure, and scanning major publishers such as ACM, ACL, IEEE, Wiley, Springer Nature, and Elsevier. Some commenters compared the approach with Benford&\#x27;s Law, while others criticized the article for leaning on Claude rather than presenting its work in a more rigorous scholarly manner.
+**Discussion**: Commenters generally welcomed the goal of simplifying PDF-like publishing but questioned several design choices, especially the similarity of the %PMD header to PDF&\#x27;s magic comment. Some regarded Typst as the stronger existing solution, praised Quarto&\#x27;s code-and-document workflow, or recommended Djot as a more rigorous Markdown alternative; one commenter argued that PDF could have been much simpler had it been designed after today&\#x27;s font and Unicode standards existed.
 
-**Tags**: `#research-integrity`, `#scientific-fraud`, `#random-number-generation`, `#publication-verification`, `#open-science`
+**Tags**: `#document-formats`, `#Markdown`, `#PDF-alternatives`, `#typesetting`, `#technical-design`
 
 ---
 
 <a id="item-7"></a>
-## [Jank Renamed ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) ⭐️ 8.0/10
+## [Forensic Method Reveals Unreported Randomness in Scientific Papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 8.0/10
 
-Jank has been renamed ClojureNative, with the new name accepted by Rich Hickey and the project positioned as an official member of the Clojure ecosystem. The rename follows Jank&\#x27;s 2022 transition into a Clojure dialect. The rename gives the project stronger institutional standing and makes its relationship to Clojure explicit. It could improve adoption, ecosystem coordination, and confidence among developers seeking a native implementation with Clojure&\#x27;s interactive and functional characteristics. ClojureNative is a native Clojure dialect built around LLVM with C++ interoperability, a hand-crafted compiler, and a native build system. The project aims for strong compatibility with Clojure while preserving native runtime performance and features such as templates, virtual functions, exceptions, overload resolution, and RAII.
+The article presents a forensic method for identifying scientific papers and datasets whose numerical results were generated with random-number generators but described as empirical observations. The method compares reported values with sequences produced by different random-number generators to flag potentially fabricated or undisclosed data. Detecting hidden synthetic data could expose research misconduct before fabricated findings propagate into later citations, medical guidance, training materials, and language-model datasets. It also strengthens the case for mandatory disclosure of code, data, and random seeds as prerequisites for computational reproducibility. The reported workflow is simple in outline: generate large sequences from multiple random-number generators and test whether suspicious paper values match them. The approach is probabilistic, so a match is evidence requiring investigation rather than proof by itself, and reproducing analyses requires recording more than a seed alone, including the generator, software environment, and relevant random streams.
+
+hackernews · Hacker News \(热门\) · Dec 11, 21:40 · [Discussion](https://news.ycombinator.com/item?id=50859662)
+
+**Background**: Random-number generators produce sequences used in simulation, sampling, randomized experiments, and stochastic machine-learning methods. Scientific papers should disclose their use and provide enough information—such as seeds, code, and data—for others to reproduce the reported results. The method discussed here complements earlier fraud-detection approaches such as statistical tests and Benford&\#x27;s Law, which examine numerical patterns for signs of manipulation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.clinicalbiostats.com/tutorials/undergraduate-statistics-introduction-to-statistics/reproducible-randomness-seeds-and-simulation-records/">Reproducible Randomness: Seeds and Simulation Records</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters broadly welcomed the method and proposed automated scans across major publishers, automatic retraction of papers using fake data, and explicit marking or retraction of papers that cite retracted work. They also urged journals and conferences to require open code and data, while warning that continuing to train students and language models on compromised research creates a growing scientific knowledge debt. One commenter criticized the author&\#x27;s frequent reliance on Claude as insufficiently scholarly when evaluating other researchers.
+
+**Tags**: `#research-integrity`, `#scientific-fraud`, `#reproducibility`, `#random-number-generation`, `#retraction-policy`
+
+---
+
+<a id="item-8"></a>
+## [jank Renamed ClojureNative After Rich Hickey’s Endorsement](https://jank-lang.org/blog/2026-12-11-clojurenative/) ⭐️ 8.0/10
+
+The native Clojure dialect jank is being renamed ClojureNative \(CLJN\) after Clojure creator Rich Hickey offered the project the Clojure name at Clojure Conj 2026. The change is planned before the upcoming beta release, with packages, tooling, and infrastructure moving to the new clojurenative organization. The rename gives the project official standing within the broader Clojure ecosystem and signals strong recognition from Clojure’s creator. It may improve adoption and ecosystem coherence while positioning ClojureNative alongside ClojureScript, ClojureCLR, and ClojureDart. Existing lein-jank, jank commons, and other packages will be published under the clojurenative organization, with the migration spanning several weeks. The maintainer plans to retain the jank binary as a wrapper, .jank file extensions, and :jank reader conditionals temporarily to ease compatibility during the transition.
 
 hackernews · Hacker News \(热门\) · Dec 11, 18:53 · [Discussion](https://news.ycombinator.com/item?id=50857365)
 
-**Background**: Jank began as a native compiler for Clojure and evolved into a general-purpose Clojure dialect. Unlike conventional JVM-hosted Clojure, it compiles through LLVM to native code and provides direct interoperability with C and C++ dependencies. Its name change distinguishes it from related native-compilation approaches associated with Scala Native, Kotlin Native, and GraalVM.
+**Background**: ClojureNative is a native implementation of the Clojure programming model, using LLVM and C++ interop to target native performance while aiming for strong Clojure compatibility. Its abbreviation, CLJN, follows the established pattern of CLJS for JavaScript, CLJR for the Common Language Runtime, and CLJD for Dart.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://jank-lang.org/blog/2026-12-11-clojurenative/">jank is being renamed to ClojureNative</a></li>
 <li><a href="https://github.com/clojurenative/clojurenative">GitHub - clojurenative/clojurenative: jank is the native ...</a></li>
-<li><a href="https://jank-lang.org/">jank programming language - Clojure/LLVM/C++</a></li>
+<li><a href="https://news.lavx.hu/article/clojure-creator-rich-hickey-blesses-jank-rename-to-clojurenative-ahead-of-beta">Clojure creator Rich Hickey blesses jank rename to ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community reaction was overwhelmingly positive, with participants describing the announcement as an honor and celebrating the project&\#x27;s formal place within the Clojure umbrella. Contributors and users praised the innovation, leadership, and mentorship behind Jank, while also pointing interested developers to an introductory talk.
+**Discussion**: Community reaction was overwhelmingly positive, with participants expressing bittersweet excitement because they liked the original jank name but considered official ecosystem recognition a significant honor. Contributors praised the project’s innovation, leadership, and mentorship, while the discussion offered little substantive technical debate.
 
-**Tags**: `#Clojure`, `#ClojureNative`, `#Jank`, `#Programming Languages`, `#Native Compilers`
-
----
-
-<a id="item-8"></a>
-## [Cryptography Researchers Challenge Limits on AI-Assisted Cryptanalysis](https://cryptography-letter.ai/) ⭐️ 8.0/10
-
-Cryptography researchers issued a statement on December 11, 2026, addressing the use of advanced AI models for cryptanalysis amid reported government pressure and proposed restrictions. The statement frames access to capable models as important for independently assessing and addressing weaknesses in cryptography. Restrictions on researchers&\#x27; access to AI models could shape whether cryptographic weaknesses are discovered, disclosed, and mitigated across public and government systems. The dispute also connects AI safety policy with national-security controls, open-weight model availability, and the independence of academic research. The available material does not include the full text of the letter, so its exact claims, requested access levels, and policy proposals cannot be independently verified from the supplied content. Contemporary reporting says the NSA was considering sweeping restrictions on AI-powered cryptography work, while researchers have argued that governments cannot maintain a monopoly over mathematical knowledge.
-
-hackernews · Hacker News \(热门\) · Dec 11, 13:13 · [Discussion](https://news.ycombinator.com/item?id=50852427)
-
-**Background**: Cryptanalysis is the study of weaknesses in cryptographic systems, and advanced AI models may help researchers search for those weaknesses at greater scale or speed. Open-weight models publish trained parameters for download, modification, and local use, unlike closed models generally available only through a vendor API. These distinctions have become policy issues because government agencies may restrict the strongest AI systems while academic researchers need independent tools to evaluate the security of widely deployed and post-quantum cryptography.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://cryptography-letter.ai/">A Statement from Cryptography Researchers</a></li>
-<li><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html">NSA is weighing restrictions on AI-powered cryptography work</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters invoked the 1990s Crypto Wars and warned that keeping advanced research tools centralized could repeat past efforts to slow academic understanding of offensive techniques. Some argued that open-weight models should be protected and that researchers could build their own systems, while others said the statement was effectively begging for access and misidentified government restrictions as the central barrier. A commenter also noted that more than half of the signatory list came from the Center for Internet Research and Governance.
-
-**Tags**: `#cryptography`, `#AI safety`, `#cryptanalysis`, `#research policy`, `#open-weight models`
+**Tags**: `#Clojure`, `#ClojureNative`, `#programming-languages`, `#native-compilation`, `#language-ecosystems`
 
 ---
 
 <a id="item-9"></a>
-## [GPT-6.3 Astra Matches Claude Fable 5.2 at Lower Cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ⭐️ 8.0/10
+## [Researchers Seek Controlled Access to Advanced AI](https://cryptography-letter.ai/) ⭐️ 8.0/10
 
-Artificial Analysis reportedly ranks GPT-6.3 Astra one intelligence point behind Claude Fable 5.2 while estimating roughly one-quarter of its cost per task. OpenAI also says Astra scored higher than both Claude Fable 5.2 and Gemini 4 Neon on Terminal-Bench 4.1, at one-tenth of Fable&\#x27;s cost per task. Near-parity in benchmark intelligence could make GPT-6.3 Astra the more economical choice for high-volume coding and agentic workloads. However, practical value may depend on usage quotas, prompt precision, output quality, and how consistently each model handles real-world tasks. The headline comparison depends on benchmark methodology and configuration, including a reported Claude Fable 5.2 score of 65, so the exact ranking and fourfold cost claim should be treated as estimates rather than settled evidence. Community testing also suggests that subscription limits may materially offset lower API-style task costs, particularly for tightly specified or multi-agent work.
+More than 75 cryptography researchers issued a statement supporting controlled researcher access to advanced AI systems for defensive cryptographic work, including vulnerability discovery. The proposal has intensified debate over model openness, government control, national security, and the appropriate balance between research access and safeguards. AI-assisted cryptanalysis could accelerate the discovery of flaws in cryptographic implementations and algorithms, strengthening defenses while also potentially lowering the barrier to breaking widely used systems. The access rules established for this capability could shape academic research, frontier-lab safety policies, and national-security oversight for powerful AI models. The statement favors safeguarded or controlled access rather than unrestricted use, with participants from institutions including Stanford, MIT, and IBM. Its practical impact depends on unresolved questions about who qualifies, what capabilities are permitted, how misuse is monitored, and whether established labs can already perform comparable vulnerability research.
 
-hackernews · Hacker News \(热门\) · Dec 11, 21:12 · [Discussion](https://news.ycombinator.com/item?id=50859326)
+hackernews · Hacker News \(热门\) · Dec 11, 13:13 · [Discussion](https://news.ycombinator.com/item?id=50852427)
 
-**Background**: Artificial Analysis combines results from evaluations such as Terminal-Bench into an Intelligence Index and compares them with estimated cost per completed task. A one-point score gap is small relative to benchmark variation, while cost per task reflects more than token prices because it can incorporate how many attempts or steps a model needs to finish a task.
+**Background**: Cryptographic vulnerabilities can arise from incorrect implementation or misuse of sound algorithms, and researchers use tools to identify such weaknesses before attackers exploit them. Advanced AI systems may help search large codebases and cryptographic dependency graphs more efficiently, making targeted access an important defensive capability. The statement arrives as labs such as Anthropic impose restrictions on AI-assisted code-breaking research and governments consider tighter controls on AI-enabled cryptanalysis.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://llm-stats.com/ai-model-pricing-comparison">AI Model Pricing: LLM API &amp; Real Cost Comparison</a></li>
+<li><a href="https://www.tokenpost.com/news/technology/73604">More Than 75 Cryptography Researchers Seek Safeguarded AI ...</a></li>
+<li><a href="https://www.tradingview.com/news/cointelegraph:1c84e78dd094b:0-anthropic-restricts-frontier-ai-models-from-code-breaking-research/">Anthropic restricts frontier AI models from code-breaking research</a></li>
+<li><a href="https://www.digitaltoday.co.kr/en/view/135947/us-nsa-tightens-controls-on-ai-cryptography-research-google-openai-anthropic-halt-or-pause">U.S. NSA weighs tighter controls on AI cryptography research ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Practitioners split over real-world quality: some praised Astra for exact results and multi-agent collaboration when prompts are precise, while others said OpenAI models tend to produce terse code that disregards invariants or removes tests. Others criticized Fable 5.2&\#x27;s cost and usage limits, and questioned why Astra exhausted weekly quotas faster than Fable despite its lower stated task cost.
+**Discussion**: Commenters expressed mixed views: some argued that broader access would protect open-weight models and cited historical restrictions on academic cryptanalysis, while others said the statement overlooked existing work by Anthropic and OpenAI and failed to justify preferential access for the signatory group. A commenter also noted that more than half of the CIRG members signed the statement.
 
-**Tags**: `#LLM benchmarks`, `#AI model comparison`, `#cost-performance`, `#code generation`, `#AI model limits`
+**Tags**: `#cryptography`, `#AI models`, `#research access`, `#cybersecurity`, `#AI policy`
 
 ---
 
 <a id="item-10"></a>
-## [Evolution Strategies Scale LLM Fine-Tuning Without Gradients](https://arxiv.org/abs/2509.24372) ⭐️ 8.0/10
+## [Radius Launches a Minimal, Local-Model-Focused Coding-Agent Harness](https://earendil.com/posts/radius/) ⭐️ 8.0/10
 
-The paper proposes scaling Evolution Strategies for LLM fine-tuning without reinforcement-learning-style gradients. The approach evaluates perturbed model parameters in parallel, aiming to improve memory efficiency and distributed-training flexibility compared with conventional backpropagation-based optimization. If effective, Evolution Strategies could make large-model fine-tuning easier to distribute across ordinary interconnects, multiple data-center sites, or even large pools of consumer GPUs. This could broaden access to model adaptation while reducing the memory and networking burdens associated with storing and transferring optimizer or gradient state. The reported advantage is not that Evolution Strategies avoid all computation: they can require many more optimization cycles and substantial parallel sampling, while their convergence may be slower than reinforcement-learning methods. The discussion also identifies missing hardware requirements, minimum parallelism, and reproducibility details as important caveats; a search result also describes work showing billion-parameter fine-tuning without gradients outperforming state-of-the-art reinforcement learning, but that claim is not independently verified here.
+Radius was introduced as a minimal, highly customizable harness for AI coding agents, with particular emphasis on local models, developer control, and efficient deployment. Its creator also described Radius initially as a token-selling service that funds the open-source project and may expand into additional offerings. Radius reflects a broader effort to separate the coding-agent harness from the proprietary model service, allowing developers to choose models, tools, deployment environments, and policies themselves. Its token-resale model could also create a sustainable funding path for open-source agent tooling while giving users centralized billing and better-maintained defaults. The launch emphasizes minimalism, local-model support, and extensive customization rather than prescribing a fixed workflow. The visible material does not provide enough implementation, pricing, or benchmark detail to compare Radius directly with Pi, Claude Code, OpenCode, or Codex, although Radius is already being advertised inside the Pi harness.
 
-hackernews · Hacker News \(热门\) · Dec 11, 17:12 · [Discussion](https://news.ycombinator.com/item?id=50855968)
+hackernews · Hacker News \(热门\) · Dec 11, 14:57 · [Discussion](https://news.ycombinator.com/item?id=50853931)
 
-**Background**: Reinforcement-learning fine-tuning typically optimizes a model through sampled rewards or preference signals, but it commonly retains gradient-based machinery such as backpropagation and optimizer state. Evolution Strategies are zeroth-order optimization methods that estimate an update direction by perturbing parameters and comparing objective values, making many evaluations naturally parallelizable. In fine-tuning, the model begins near an existing solution, so direct parameter-space search may be more plausible than attempting the broader optimization required for pretraining.
+**Background**: An AI coding-agent harness is the runtime layer that connects a language model to tools, conversation state, context management, and task-execution policies. Harnesses such as OpenCode support many model providers, including locally hosted models, while comparisons with Claude Code and Codex often focus on how much control developers have over tools and agent behavior. Radius is presented as a lightweight alternative in which local execution and customization are central design goals.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.linkedin.com/posts/babakhodjat_evolution-strategies-for-llm-fine-tuning-activity-7432369015655911424-_KQw">Fine - tuning LLMs with Evolution Strategies outperforms RL | LinkedIn</a></li>
+<li><a href="https://learn.microsoft.com/en-us/agent-framework/concepts/harness">Agent Harness | Microsoft Learn</a></li>
+<li><a href="https://opencode.ai/">OpenCode | The open source coding agent for any model</a></li>
+<li><a href="https://sgopale.github.io/08-use-ollama.html">Building a Coding Agent : Part 8 - Using Local models</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Participants considered the idea logically aligned with agentic reinforcement learning, where gradients are already estimated through sampling, and emphasized that Evolution Strategies may trade slower convergence for easier parallelism. They suggested that reduced nonlocal communication and VRAM use could enable multi-site training or huge numbers of consumer GPUs, while also noting the absence of hardware and minimum-perturbation requirements as major obstacles to assessing the results.
+**Discussion**: Commenters praised Pi for being minimal, fast, easy to run with local models, and effective in a small Apple Silicon container, while also questioning whether its greater configurability is meaningfully better than Claude Code, OpenCode, and Codex. Radius&\#x27;s creator clarified that the service is currently the project&\#x27;s main revenue source and sells tokens mainly for building agents or handling existing API expenses; another commenter noted that a full-screen Radius ad had already appeared in the Pi harness.
 
-**Tags**: `#LLM fine-tuning`, `#Evolution strategies`, `#Reinforcement learning`, `#Distributed training`, `#Machine learning optimization`
+**Tags**: `#AI coding agents`, `#local models`, `#developer tools`, `#open source`, `#model pricing`
 
 ---
 
 <a id="item-11"></a>
-## [Dafny Offers an Accessible Path to Formal Verification](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny) ⭐️ 8.0/10
+## [Scaling Evolution Strategies for Full-Parameter LLM Fine-Tuning](https://arxiv.org/abs/2509.24372) ⭐️ 8.0/10
 
-The article presents Dafny as an approachable verification-aware programming language and compares it with Lean, Verus, and Rocq. It highlights Dafny&\#x27;s familiar syntax, automatic reasoning, Java translation, interactive tooling, and ability to generate counterexamples. Dafny may lower the barrier to adopting formal methods for developers who find general-purpose proof assistants demanding. Its Java-oriented workflow also makes verification more relevant to production code and potentially easier to introduce in existing software teams. Dafny blends familiar programming idioms with automated reasoning and supports specifications written through constructs such as requires and ensures. Its SMT-based solver can nevertheless fail on true conditions, verification can become slow or frustrating during performance optimization, and Rust-focused Verus is presented as a close alternative.
+The paper reports the first successful use of Evolution Strategies to fine-tune the full parameter set of large language models, including models with billions of parameters. It presents ES as an alternative or complement to reinforcement learning, with emphasis on parallel sampling, lower communication demands, and reduced memory requirements. If the approach remains competitive with reinforcement-learning fine-tuning, it could make large-scale post-training more practical for organizations constrained by interconnect bandwidth, accelerator memory, or distributed-training complexity. It also opens a path toward outcome-only fine-tuning and parameter-space exploration without requiring a learned policy gradient. The implementation uses a simplified variant of Natural Evolution Strategies and follows OpenAI&\#x27;s ES design. Its principal systems advantage is that many candidate perturbations can be evaluated independently, potentially using ordinary data-center interconnects, but the paper reportedly leaves hardware requirements, minimum perturbation counts, and some convergence questions insufficiently documented.
 
-hackernews · Hacker News \(热门\) · Dec 11, 17:42 · [Discussion](https://news.ycombinator.com/item?id=50856392)
+hackernews · Hacker News \(热门\) · Dec 11, 17:12 · [Discussion](https://news.ycombinator.com/item?id=50855968)
 
-**Background**: Formal verification checks that software satisfies precise specifications, but proof assistants such as Lean and Rocq can require substantial theorem-proving expertise. Dafny is designed around a Correct by Construction workflow, combining executable code with specifications and automated reasoning. Lean is widely associated with mathematical formalization, while Verus targets verified Rust code.
+**Background**: Evolution Strategies are derivative-free optimization methods that perturb model parameters, evaluate each candidate, and use the relative outcomes to update the search distribution. Reinforcement-learning fine-tuning typically computes gradients through a model during training, which can require substantial memory, communication, and optimizer state. In contrast, ES can evaluate many candidates in parallel and derive learning signals from outcome comparisons, although high dimensionality can make search computationally demanding.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://dafny.org/">The Dafny Programming and Verification Language</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Dafny">Dafny - Wikipedia</a></li>
+<li><a href="https://openai.com/index/evolution-strategies/">Evolution strategies as a scalable alternative to reinforcement ...</a></li>
+<li><a href="https://liner.com/review/evolution-strategies-at-scale-llm-finetuning-beyond-reinforcement-learning">[Quick Review] Evolution Strategies at Scale: LLM Fine-Tuning...</a></li>
+<li><a href="https://ar5iv.labs.arxiv.org/html/2310.05377">[2310.05377] Distributed Evolution Strategies with Multi-Level...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters generally viewed Dafny positively for its readable syntax, VS Code integration, counterexample generation, and suitability for work such as driver code, while acknowledging that rigorous specifications are tedious to learn. Others raised concerns about verification timeouts, performance optimization, and the solver&\#x27;s opacity compared with Rocq, and several recommended Verus or Leino&\#x27;s introductory book.
+**Discussion**: Commenters were broadly enthusiastic about the method&\#x27;s parallelizability and its potential to reduce non-local data transfers and optimizer memory, while suggesting that fine-tuning may be more suitable than pretraining. They also raised unresolved concerns about missing hardware requirements, the minimum number of parallel perturbations, convergence speed relative to reinforcement learning, and whether consumer-GPU or multi-site distribution is practically feasible.
 
-**Tags**: `#formal methods`, `#Dafny`, `#Lean`, `#Verus`, `#program verification`
+**Tags**: `#Evolution Strategies`, `#LLM Fine-Tuning`, `#Reinforcement Learning`, `#Distributed Training`, `#Optimizer Design`
 
 ---
 
 <a id="item-12"></a>
-## [PostHog Discloses MCP-Linked Database Breach](https://posthog.com/blog/posthog-attack-dec-2026) ⭐️ 8.0/10
+## [Sony Cameras Allegedly Contain BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html) ⭐️ 8.0/10
 
-PostHog says an attacker reached a deprecated internal endpoint through an MCP server, exploited a SQL injection flaw, and ran 32 queries against its US database. The attacker also obtained elevated account access. The incident shows that externally reachable MCP integrations and forgotten internal endpoints can become direct paths into sensitive production systems. It raises broader security questions about dependency controls, endpoint retirement, database authorization, and whether AI-facing interfaces can safely inherit production privileges. The reported attack chain combined an MCP server, a deprecated internal endpoint, and a SQL injection vulnerability; the available summary does not establish whether customer data was exfiltrated, how elevated access was obtained, or which remediation steps PostHog completed. Deprecated endpoints remain risky because they may retain weaker validation, authentication, rate limits, and unpatched dependencies even after newer systems improve.
-
-hackernews · Hacker News \(热门\) · Dec 11, 22:46 · [Discussion](https://news.ycombinator.com/item?id=50860362)
-
-**Background**: MCP servers can execute commands, call APIs, and connect AI agents to external or internal services, which expands both functionality and attack surface. SQL injection inserts malicious input into an SQL statement so the database executes unintended commands or accesses unauthorized records. A deprecated endpoint that remains reachable in production can preserve old weaknesses long after engineers have moved on to a newer implementation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://learn.microsoft.com/en-us/sql/relational-databases/security/sql-injection?view=sql-server-ver17">SQL Injection - SQL Server | Microsoft Learn</a></li>
-<li><a href="https://www.armorcode.com/blog/api-security-vulnerabilities-the-hidden-attack-surface">API Security Vulnerabilities: The Hidden Attack Surface</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters expressed alarm that offensive capabilities may be outpacing industry defenses and questioned how a database could remain exposed without stronger identity and permission controls. Some linked the incident to fears of a larger breach at a major technology company, while one commenter asked whether it resembled PostHog&\#x27;s earlier developer-key compromise and worm incident; the limited report excerpt leaves those technical questions unresolved.
-
-**Tags**: `#cybersecurity`, `#SQL injection`, `#MCP security`, `#database breach`, `#incident response`
-
----
-
-<a id="item-13"></a>
-## [TRACE Act Could Threaten Open-Weight AI Development](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) ⭐️ 8.0/10
-
-The article argues that Anthropic CEO Dario Amodei and the proposed TRACE Act could undermine open-weight AI by using geopolitical fears about Chinese models. The proposed bipartisan bill would require identity verification for uploads and downloads of open-weight models on major hosting platforms. Such restrictions could make inexpensive open models harder to obtain and develop, affecting independent researchers, startups, and countries seeking alternatives to proprietary systems. They could also reshape global competition by limiting access to rapidly improving Chinese and American open models. The TRACE Act is intended to address threats involving Chinese hackers, but critics argue that its download-verification requirements would also burden inexpensive open-weight models and legitimate developers. Open-weight models provide downloadable parameters but do not necessarily release training code or data, and their licenses may restrict commercial use or redistribution.
-
-hackernews · Hacker News \(热门\) · Dec 11, 12:28 · [Discussion](https://news.ycombinator.com/item?id=50852005)
-
-**Background**: Open-weight AI systems make trained model parameters available for download and local deployment, enabling broad experimentation without access to a proprietary API. Anthropic has acknowledged concern about Chinese AI capabilities while denying that it opposes open-weight models; the article interprets legislative proposals associated with that position as potentially serving Anthropic&\#x27;s commercial interests.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.anthropic.com/news/position-open-weights-models">Our position on open-weights models \ Anthropic</a></li>
-<li><a href="https://techcrunch.com/2026/07/27/anthropics-dario-amodei-responds-doesnt-oppose-open-weight-models-but-fears-chinese-ai/">Anthropic’s Dario Amodei responds: doesn’t oppose open-weight ...</a></li>
-<li><a href="https://www.unite.ai/open-weight-vs-open-source-ai-whats-the-difference/">Open-Weight vs. Open-Source AI: What’s the Difference?</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Hacker News participants broadly viewed the TRACE Act as harmful and questioned Anthropic&\#x27;s motives, while stressing that Chinese open models had rapidly caught up with capabilities previously available only at the frontier. Some cautioned that congressional support was uncertain, and others argued that Anthropic&\#x27;s competitive moat was shrinking as top proprietary models and open alternatives converged.
-
-**Tags**: `#open-weight AI`, `#AI policy`, `#TRACE Act`, `#Anthropic`, `#AI competition`
-
----
-
-<a id="item-14"></a>
-## [Power-Line Drones Recharge from Live Electrical Infrastructure](https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/) ⭐️ 8.0/10
-
-NOMAD drones can perch directly on live high-voltage power lines and recharge by extracting energy from the lines&\#x27; electromagnetic field. According to the cited coverage, the system has accumulated more than 20,000 operating hours on energized lines rated up to 420 kV. Charging from existing electrical infrastructure could support persistent infrastructure-monitoring flights without returning to a conventional base. It also raises significant questions about utility authorization, safety, electricity theft, and possible military applications. The concept combines contact-based line perching, electromagnetic energy harvesting, and grid sensing; NOMAD says its drones can install on live high-voltage lines in under five minutes without causing outages. The cited claims come from company-related coverage, and practical performance, weather resistance, interference, and regulatory approval remain important considerations.
-
-hackernews · Hacker News \(热门\) · Dec 11, 15:26 · [Discussion](https://news.ycombinator.com/item?id=50854365)
-
-**Background**: Transmission lines generate electromagnetic fields that can be harvested by suitably designed equipment. Research on power-line energy harvesting has demonstrated prototypes for supplying sensors and communication devices, while wireless power-transfer research explores alternative approaches for charging unmanned aerial vehicles.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.nomadicdrone.com/">Nomadic Drone - The mobile sensor platform that charges on ...</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/drones/energy-companies-deploy-drones-that-can-be-recharged-by-straddling-power-lines-nomad-quadcopter-drones-can-monitor-the-grid-without-ever-returning-home">Energy companies deploy drones that can recharge by ...</a></li>
-<li><a href="https://dronecamps.com/news/nomadic-powerline-drones-6m-seed">These Drones Land on Live Power Lines and Charge From Them ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters broadly found the concept compelling, with some noting earlier coverage of similar ideas. Major concerns included whether taking power without authorization constitutes theft, which utilities would approve and operate the drones, and how line-contact technology could affect grid safety. One commenter also emphasized its potential to change drone warfare by enabling long-range, persistent operations, although no commenter provided evidence of an operational military deployment.
-
-**Tags**: `#drones`, `#wireless charging`, `#power lines`, `#autonomous systems`, `#energy harvesting`
-
----
-
-<a id="item-15"></a>
-## [FDA Approves First Treatment for Primary PDCD](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency) ⭐️ 8.0/10
-
-The FDA approved Kindosys, a formulation of sodium dichloroacetate, to treat primary pyruvate dehydrogenase complex deficiency. It is the first therapy approved by the FDA for this rare, life-threatening metabolic disorder. This approval creates an FDA-approved treatment option for patients with primary PDCD and could change clinical management of the disease. It also highlights growing regulatory progress in developing therapies for primary mitochondrial disorders. PDCD is an inherited disorder of mitochondrial metabolism that impairs the conversion of pyruvate into acetyl-CoA, a key link between glycolysis and the citric acid cycle. The approval applies specifically to primary PDCD; the supplied announcement does not provide dosing, trial-size, efficacy, safety, or age-group details.
-
-rss · FDA Press Releases \(国际\) · Dec 11, 22:29
-
-**Background**: The pyruvate dehydrogenase complex is located in the mitochondrial matrix and catalyzes the irreversible decarboxylation of pyruvate to form acetyl-CoA. Because acetyl-CoA feeds the citric acid cycle, impaired activity of this complex can disrupt cellular energy production. PDCD is described as one of the most common neurodegenerative disorders associated with abnormal mitochondrial metabolism.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency">FDA Approves First Treatment for Primary Pyruvate ...</a></li>
-<li><a href="https://emedicine.medscape.com/article/948360-overview">Pyruvate Dehydrogenase Complex Deficiency (PDCD): Background...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Dihydrolipoyl_transacetylase">Dihydrolipoyl transacetylase - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#FDA approval`, `#rare disease`, `#metabolic disorder`, `#mitochondrial disease`, `#drug therapy`
-
----
-
-<a id="item-16"></a>
-## [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) ⭐️ 8.0/10
-
-Google has moved TensorFlow into maintenance mode with the release of TensorFlow 2.22, ending routine feature development for the framework. Future releases will focus on critical bug fixes and dependency updates. This changes TensorFlow’s development lifecycle and affects how organizations, maintainers, and AI developers should allocate future investment. Google is steering users toward newer options such as Keras 3, JAX, and TorchTPU, while TensorFlow Lite users are directed toward LiteRT. TensorFlow 2.22 adds Python 3.14 support and upgrades to NVIDIA CUDA 13 packages, cuDNN 9.10 and 9.12, and Intel oneDNN v3.14.1. Despite these maintenance-oriented updates, the framework remains available and Google will continue addressing critical bugs and dependencies.
-
-rss · Hacker News \(热门\) · Dec 11, 23:26
-
-**Background**: TensorFlow is Google’s widely used open-source framework for building and deploying machine-learning models. Maintenance mode means that routine feature work is ending, but essential fixes and dependency maintenance will continue rather than the project being discontinued.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/">What&#x27;s new in TensorFlow 2.22 - Google Developers Blog</a></li>
-<li><a href="https://aiweekly.co/alerts/google-moves-tensorflow-into-maintenance-mode-at-222-release">Google Moves TensorFlow Into Maintenance Mode at 2.22 Release</a></li>
-<li><a href="https://postcutoff.com/e/2026-12-09-google-tensorflow-maintenance-mode-2-22/">TensorFlow enters maintenance mode | Post-Cutoff</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#TensorFlow`, `#Machine Learning`, `#Frameworks`, `#Google`, `#Software Lifecycle`
-
----
-
-<a id="item-17"></a>
-## [RISC-V Manuals Become ISO/IEC International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) ⭐️ 8.0/10
-
-ISO/IEC JTC 1 ratified the RISC-V ISA manuals for Volume I, covering the unprivileged architecture, and Volume II, covering the privileged architecture. They are to be published as ISO/IEC 26791-1 and ISO/IEC 26791-2. International standardization can strengthen the global adoption of RISC-V by giving hardware, software, and procurement stakeholders a formally recognized common baseline. It may also improve portability and confidence in long-term compatibility across the RISC-V ecosystem. Both ISO/IEC JTC 1 ballots passed unanimously with no comments under the committee&\#x27;s one-country, one-vote process. The standards cover the user-facing ISA and privileged mechanisms needed by operating systems and external devices.
-
-rss · Lobsters \(技术社区\) · Dec 11, 19:32
-
-**Background**: RISC-V is an open instruction set architecture whose specifications, extensions, and supporting documents are collaboratively developed, ratified, and maintained by RISC-V International. Volume I defines the unprivileged ISA, while Volume II specifies privileged instructions and other functionality required beyond ordinary application execution. ISO/IEC 26791 is intended to bring these manuals into the ISO/IEC international standards framework.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/">RISC-V ISA Manuals Ratified as ISO/IEC 26791 International ...</a></li>
-<li><a href="https://docs.riscv.org/reference/isa/_attachments/riscv-privileged.pdf">The RISC-V Instruction Set Manual, Volume II: Privileged ...</a></li>
-<li><a href="https://riscv.org/specifications/ratified/">Ratified Specifications - RISC-V International</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#RISC-V`, `#ISA`, `#ISO/IEC`, `#standards`, `#hardware`
-
----
-
-<a id="item-18"></a>
-## [Astronomers Report the First Candidate Exomoons](https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/) ⭐️ 8.0/10
-
-Researchers may have detected the first candidate exomoons orbiting a distant planet. The finding remains uncertain because even the host planet&\#x27;s identity—and thus whether it orbits a star—is unresolved. If confirmed, these objects would become the first known moons outside the Solar System and expand scientists&\#x27; ability to investigate planetary systems around other stars. Their possible existence also highlights the need for follow-up observations that can verify both the moons and their host. Possible exomoons are difficult to identify independently from their host planets, and no exomoon has yet been unequivocally validated. Transit observations can reveal moon-like signatures through effects such as transit-timing variations, but the available report does not identify the candidates, their detection method, or the evidence supporting the claim.
-
-rss · Ars Technica · Dec 11, 16:08
-
-**Background**: An exomoon is a natural satellite orbiting an exoplanet or another body outside the Solar System. One proposed detection method is the transit method, in which a moon can produce changes in the timing and shape of its planet&\#x27;s transit signal; interferometric astrometry and other techniques are also being developed. Earlier reviews noted that no exomoon had been conclusively validated.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Exomoon">Exomoon - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2509.15304v1">Astrometric exomoon detection by means of optical interferometry</a></li>
-<li><a href="https://link.springer.com/rwe/10.1007/978-3-319-30648-3_35-1">Detecting and Characterizing Exomoons and Exorings - Springer</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#astronomy`, `#exomoons`, `#exoplanets`, `#space science`, `#research`
-
----
-
-<a id="item-19"></a>
-## [Nvidia Restricts AI System Sales to Tighten Oversight](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/) ⭐️ 8.0/10
-
-Nvidia CEO Jensen Huang told US lawmakers that the company will stop selling advanced AI systems outright to certain customers. Under the new model, Nvidia will supply complete integrated systems while retaining ownership throughout their useful lives, giving it visibility into their locations and users. The shift could move Nvidia beyond selling chips and complete systems toward managing a larger share of AI infrastructure operations. It may affect cloud providers, competitors, hardware distribution models, and regulators concerned about chip diversion and export controls. The reported model focuses on certain customers, with complete integrated computer systems supplied to cloud providers and retained by Nvidia for their entire useful lives. The details described are aimed at tracking where systems are deployed and who uses them, but the report does not specify which customers are affected or all commercial terms.
-
-rss · Wired · Dec 10, 20:31
-
-**Background**: Nvidia&\#x27;s traditional AI business centers on selling advanced chips and related hardware to cloud providers and other enterprises. The reported change reflects a more direct operating role in which Nvidia maintains ownership of integrated systems, potentially improving supply-chain visibility and helping prevent chips from reaching restricted markets. It also arrives amid intensifying US scrutiny of Nvidia&\#x27;s AI-chip sales and export controls.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/">The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</a></li>
-<li><a href="https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1">Nvidia proposes renting its chips to foreign customers to limit smuggling</a></li>
-<li><a href="https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634">Nvidia to stop selling AI chips to some customers in... | Sky News</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Nvidia`, `#AI chips`, `#AI infrastructure`, `#business strategy`, `#regulation`
-
----
-
-<a id="item-20"></a>
-## [Etentamig Improves Outcomes in Relapsed Multiple Myeloma](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902365-2/fulltext?rss=yes) ⭐️ 8.0/10
-
-An interim analysis of the open-label, randomized phase 3 CERVINO trial found that etentamig significantly improved overall response and progression-free survival versus investigator-selected standard available therapies in relapsed or refractory multiple myeloma. The results also identified clinically important toxicities that were manageable with appropriate monitoring and supportive care. CERVINO is a potential practice-changing study for patients with heavily pretreated relapsed or refractory multiple myeloma, including triple-class-exposed disease. If confirmed in the full analysis and approved, etentamig could provide another effective option for a population with limited remaining treatment choices. Etentamig is a T-cell engager targeting BCMA on malignant plasma cells and CD3 on T cells. A related report noted weaker activity in patients with high tumor burden or extramedullary disease, consistent with trends seen in other T-cell engager monotherapy studies; the supplied interim analysis did not provide detailed effect sizes or toxicity rates.
-
-rss · The Lancet · 最新文章 · Dec 11, 23:00
-
-**Background**: Relapsed or refractory multiple myeloma recurs or fails to respond despite prior therapies, leaving patients with increasingly limited effective options. Etentamig is a BCMA-by-CD3 T-cell engager designed to redirect T cells against myeloma cells, and CERVINO compares it with investigator-selected standard available therapies in a global randomized phase 3 trial.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902445-1/fulltext">Targeting BCMA with etentamig in multiple myeloma: balancing ...</a></li>
-<li><a href="https://www.cancernetwork.com/view/fda-receives-bla-for-etentamig-in-relapsed-refractory-multiple-myeloma">FDA Receives BLA for Etentamig in Relapsed / Refractory Multiple ...</a></li>
-<li><a href="https://synapse.patsnap.com/article/abbvie-begins-phase-3-trial-of-abbv-383-for-multiple-myeloma">AbbVie Begins Phase 3 Trial of ABBV-383 for Multiple Myeloma</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#multiple myeloma`, `#etentamig`, `#phase 3 trial`, `#cancer therapeutics`, `#T-cell engager`
-
----
-
-<a id="item-21"></a>
-## [Multiomic Profiles Predict Abemaciclib Benefit in Early Breast Cancer](https://www.nature.com/articles/s41591-026-04841-5) ⭐️ 8.0/10
-
-Multiomic analyses of the phase 3 monarchE trial, involving more than 3,000 patients with HR-positive, HER2-negative, high-risk early breast cancer, found that adjuvant abemaciclib benefits extended across most molecular subgroups. The study also identified candidate biomarkers associated with treatment resistance. The findings may clarify which molecular subgroups derive the greatest benefit from adding abemaciclib to endocrine therapy and help explain why some patients may not respond. Potential resistance biomarkers could guide future biomarker development and treatment-selection studies, although the available abstract provides limited methodological detail. The research integrates multiple omics data types in a phase 3 cohort of more than 3,000 high-risk early breast cancer patients. Its conclusions support broad rather than subgroup-restricted use of adjuvant abemaciclib, while the proposed resistance biomarkers remain candidates requiring validation.
-
-rss · Nature Medicine · Dec 11, 00:00
-
-**Background**: Adjuvant CDK4/6 inhibitor therapy with abemaciclib is standard care for hormone receptor-positive, HER2-negative, high-risk early breast cancer, but biomarkers that predict response remain undefined. Multiomics combines genomic, transcriptomic, proteomic, epigenomic, and other molecular measurements to characterize tumor biology. In monarchE, adding abemaciclib to endocrine therapy is used to intensify treatment and reduce recurrence risk in patients at high risk of relapse.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.nature.com/articles/s41591-026-04841-5">Multiomic determinants of adjuvant abemaciclib benefit in HR+ ...</a></li>
-<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11093002">A narrative review of the clinical development of CDK4/6 ... Resistance to abemaciclib is associated with increased ... Rechallenge, switch, or target? navigating advanced breast ... Why Adjuvant Treatment With a CDK4/6 Inhibitor Should Be ... Systematic Review of Molecular Biomarkers Predictive of ... CDK4/6 Inhibitor Resistance in Hormone Receptor-Positive ...</a></li>
-<li><a href="https://ascopubs.org/doi/10.1200/JCO.23.01994">Adjuvant Abemaciclib Plus Endocrine Therapy for Hormone ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#breast cancer`, `#abemaciclib`, `#multiomics`, `#biomarkers`, `#adjuvant therapy`
-
----
-
-<a id="item-22"></a>
-## [Near-Point-of-Care Blood Tests Fall Short for TB Prediction](https://www.nature.com/articles/s41591-026-04766-z) ⭐️ 8.0/10
-
-A multinational observational cohort study evaluated Xpert MTB Host Response, hemoglobin, and C-reactive protein tests in more than 3,000 contacts of tuberculosis index cases. Among 66 incident tuberculosis cases, none of the individual tests met the WHO sensitivity and specificity criteria for a tuberculosis prediction test. The findings caution against relying on these individual near-point-of-care blood tests to predict which exposed contacts will develop tuberculosis. Because tuberculosis screening programs operate in high-burden settings, the results may shape referral, confirmatory testing, and monitoring strategies for people exposed to the disease. The study followed more than 3,000 exposed contacts across multiple countries and identified 66 incident cases, making predictive accuracy and clinical utility central concerns. Xpert MTB Host Response is a blood-based host-response assay, while hemoglobin and C-reactive protein are nonspecific blood markers; prior evaluations have reported stronger performance in some diagnostic or triage settings than in this incident-disease prediction context.
-
-rss · Nature Medicine · Dec 11, 00:00
-
-**Background**: Tuberculosis contacts are people who have been exposed to an infectious pulmonary tuberculosis case and may be at elevated risk of developing disease. A prediction test is intended to identify contacts likely to progress to tuberculosis, requiring both high sensitivity, to avoid missing future cases, and high specificity, to minimize unnecessary treatment or evaluation. WHO defines test accuracy through these two measures, while point-of-care tools are especially attractive in high-burden settings where laboratory access can be limited.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://screentb.who.int/testAccuracyCosts">Screen TB Optimizing strategies for tuberculosis screening</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12826652/">Evaluating Tuberculosis Screening Tools: A Decade-Long ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#tuberculosis`, `#diagnostics`, `#point-of-care testing`, `#clinical prediction`, `#public health`
-
----
-
-<a id="item-23"></a>
-## [Portable Markdown Challenges PDF’s Fixed-Layout Model](https://portablemarkdown.com/) ⭐️ 7.0/10
-
-Portable Markdown proposes a Markdown-based format for producing PDF-like, fixed-layout documents, using metadata-oriented header syntax while retaining Markdown for the body. The project attracted substantial discussion, with participants debating its syntax, portability, and layout consistency. If the format can provide reproducible fixed layouts without PDF’s complexity, it could offer a simpler authoring and interchange model for reports, papers, and other paginated documents. Its success would depend on consistent rendering across implementations, reliable overflow handling, and sufficiently expressive layout controls. The format appears to use a \`%PMD\` header for metadata, although commenters questioned why \`%\` syntax is needed when the body itself is ordinary Markdown. Reported concerns also include inconsistent rendering between samples, text loss when long strings overflow smaller pages, and title wrapping that conflicts with the project’s stated claims.
-
-hackernews · Hacker News \(热门\) · Dec 11, 21:32 · [Discussion](https://news.ycombinator.com/item?id=50859578)
-
-**Background**: PDF is a fixed-layout document format whose low-level structure preserves page appearance across viewing environments, but it also carries substantial historical and technical complexity. Markdown, by contrast, is primarily a lightweight plain-text markup language for semantic content, while systems such as Typst provide markup-based typesetting with stronger page-layout capabilities. Portable Markdown attempts to combine Markdown’s readable source with fixed-layout document output.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/typst/typst">GitHub - typst / typst : A markup-based typesetting system that is...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Typst">Typst - Wikipedia</a></li>
-<li><a href="https://www.glukhov.org/documentation-tools/markdown/gfm-vs-commonmark-vs-pandoc-markdown/">GFM vs CommonMark vs Pandoc Markdown : Syntax Compared</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Reaction was sharply divided: some participants praised the project as elegant, useful, and potentially capable of becoming a new standard, while others considered Typst superior and questioned whether Markdown could faithfully embody PDF’s fixed-layout purpose. Technical critiques focused on unexplained metadata syntax, cross-renderer consistency, and overflow failures that could cause lost text.
-
-**Tags**: `#document-generation`, `#Markdown`, `#PDF-alternatives`, `#typesetting`, `#Typst`
-
----
-
-<a id="item-24"></a>
-## [Radius Launches AI Token Service for Pi](https://earendil.com/posts/radius/) ⭐️ 7.0/10
-
-Earendil introduced Radius, a service for purchasing AI tokens that is closely associated with the open-source Pi coding agent. The company says it uses Radius to generate revenue and support Pi, while planning to expand the service beyond token sales into broader tools for building agents. Radius could give Pi a direct funding model while making model access and usage easier for its existing user community. If it develops into a broader agent platform, it may also increase competition with established coding agents and unified model-access providers. Radius currently sells tokens primarily for people building agents on top of Pi or for users who want to avoid paying model APIs directly, and the author says it will offer more later. Community discussion also highlighted potentially confusing membership and free-usage pricing, as well as the presence of a full-screen Radius advertisement in the Pi harness.
-
-hackernews · Hacker News \(热门\) · Dec 11, 14:57 · [Discussion](https://news.ycombinator.com/item?id=50853931)
-
-**Background**: Pi is an open-source coding agent and agent harness developed by Earendil, with a terminal interface and customizable extensions, skills, prompt templates, and themes. AI tokens are the units processed by language models, and token purchasing services typically let developers pay for model usage through a unified interface. Radius is positioned as both a revenue source for Pi and a possible expansion into services for the wider agent-development ecosystem.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pi.dev/">Pi Coding Agent</a></li>
-<li><a href="https://github.com/earendil-works/pi">GitHub - earendil-works/pi: AI agent toolkit: unified LLM API ...</a></li>
-<li><a href="https://blogs.nvidia.com/blog/ai-tokens-explained/">What Are AI Tokens ? The Language and Currency... | NVIDIA Blog</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Participants saw potential value in a service that keeps users&\#x27; spending within the open-source ecosystem and provides sensible defaults for pricing and model capabilities. Others questioned why Pi would be preferable to Claude Code, OpenCode, or Codex, while the author clarified that Radius is currently the project&\#x27;s revenue service and plans to grow beyond token sales. Pricing clarity and competition from providers using aggressive promotional tactics were also raised as concerns.
-
-**Tags**: `#AI agents`, `#LLM APIs`, `#developer tools`, `#open-source funding`, `#Pi`
-
----
-
-<a id="item-25"></a>
-## [Sony Camera BootROM Backdoor Disclosed in Firmware Research](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html) ⭐️ 7.0/10
-
-Security researcher David Buchanan \(retr0id\) published an analysis of an alleged backdoor embedded in the BootROM firmware of Sony cameras, posted on his blog on 11 December 2026. The write-up begins with initial firmware analysis of cameras that update by placing a BODYDATA.DAT file on an SD card and selecting an update option in the settings menu, and the post also links to a discussion thread on Lobsters. A backdoor living in BootROM is far more serious than a normal firmware bug, because BootROM code is burned into hardware and cannot be patched by a software update. If the claim holds, it undermines trust in Sony&\#x27;s firmware signing and supply-chain process and affects professional and enthusiast photographers who rely on the cameras for sensitive work. The research starts from the cameras&\#x27; SD-card-based update path \(BODYDATA.DAT\), which is a plausible entry point for inspecting and validating the firmware chain before the immutable BootROM layer. As with other BootROM-level flaws, any vulnerability at that layer remains exploitable for the lifetime of the hardware, even after firmware updates ship, and independent verification of the specific claim remains important.
+David Buchanan alleges that certain Sony cameras contain a one-wire serial BootROM bootloader accessible through the external accessory port. Although serial boot mode requires an authentication code, the supplied summary does not establish the backdoor&\#x27;s full capabilities, affected models, or how the authentication is bypassed. A compromise at the BootROM level could be especially serious because this initial boot code is normally immutable and can execute before higher-level firmware controls apply. If the alleged mechanism permits unauthorized code execution, owners may have no conventional firmware-update remedy. The alleged access route is a one-wire serial bootloader whose receive pin is reportedly routed to the external accessory port, and serial boot mode is protected by an authentication code. The article&\#x27;s underlying technical findings and independent corroboration are not included in the supplied content, so the precise vulnerability and its practical impact remain unverified.
 
 rss · Lobsters \(技术社区\) · Dec 11, 16:46
 
-**Background**: BootROM is the first code executed when a device powers on, and it is written once into the chip during manufacturing, so it cannot be changed or fixed by the vendor later. Camera firmware is normally updated through signed files delivered via an SD card \(here BODYDATA.DAT\), and the update process verifies a signature before writing new code. A backdoor baked into BootROM would sit below and outside the reach of that verification step, making it persistent and extremely hard to remediate. This mirrors the lasting interest in immutable BootROM exploits on Apple devices, such as checkm8-style and usbliter8 attacks.
+**Background**: BootROM is the first code executed when a device starts, so weaknesses in its boot mechanisms can undermine protections applied by later firmware. Bootloader backdoors may expose hidden debug interfaces, authentication bypasses, or alternate code-loading paths, as described in general security literature about embedded-device bootloaders.
 
 <details><summary>References</summary>
 <ul>
@@ -648,1037 +358,519 @@ rss · Lobsters \(技术社区\) · Dec 11, 16:46
 </ul>
 </details>
 
-**Tags**: `#firmware-security`, `#bootrom`, `#backdoor`, `#sony`, `#embedded-systems`
+**Tags**: `#security`, `#bootrom`, `#firmware`, `#hardware-backdoors`, `#Sony-cameras`
+
+---
+
+<a id="item-13"></a>
+## [Subexponential Algorithm Claimed for Elliptic Curve Discrete Logarithms](https://eprint.iacr.org/2026/3187) ⭐️ 8.0/10
+
+A paper released as IACR ePrint 2026/3187 proposes a subexponential-time algorithm for solving elliptic-curve discrete logarithm problems. The available announcement describes a standard index-calculus-style approach, but the provided material does not independently validate the claimed result or establish its practical performance. Elliptic-curve discrete logarithms underpin elliptic-curve cryptography, so a rigorous subexponential attack could substantially reduce the security margin of affected key sizes and protocols. Its practical significance depends on the algorithm’s exact assumptions, complexity, implementation cost, and applicability to standard curves. The result is a research proposal rather than an established break, and the supplied announcement provides no benchmark data, complete complexity expression, or detailed assessment of special curve assumptions. A separate 2026 ePrint also proposes a deterministic subexponential-time algorithm for the discrete logarithm problem, indicating active work in this area rather than independent confirmation of this particular paper.
+
+rss · Lobsters \(技术社区\) · Dec 12, 00:24
+
+**Background**: The elliptic-curve discrete logarithm problem asks for an integer exponent that maps one elliptic-curve point to another, analogous to recovering an exponent in a finite-field multiplicative group. No general subexponential classical algorithm is established for general elliptic curves in the supplied material, although subexponential approaches are well known for finite-field discrete logarithms through index calculus. On a sufficiently capable fault-tolerant quantum computer, Shor’s algorithm would solve elliptic-curve discrete logarithms in polynomial time.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://ellipticnews.wordpress.com/2026/10/29/subexponential-time-elliptic-curve-discrete-logarithms/">Subexponential - time elliptic curve discrete logarithms | ellipticnews</a></li>
+<li><a href="https://eprint.iacr.org/2026/3020">A Deterministic Subexponential - time Algorithm for the Discrete ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cryptography`, `#elliptic-curves`, `#discrete-logarithm`, `#algorithms`, `#security`
+
+---
+
+<a id="item-14"></a>
+## [RISC-V Manuals Become ISO/IEC 26791 Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) ⭐️ 8.0/10
+
+ISO/IEC JTC 1 ratified the RISC-V ISA manuals for Volume I, covering unprivileged architecture, and Volume II, covering privileged architecture, as the ISO/IEC 26791 international standard. The manuals remain open and freely available. International standardization strengthens the credibility and long-term stability of RISC-V as a processor architecture open to broad industry adoption. It also provides a globally recognized specification that hardware vendors, software developers, and standards bodies can use as a common reference. The ratified materials comprise RISC-V ISA Manual Volume I, which defines the unprivileged architecture, and Volume II, which defines privileged architecture behavior. Ratification as an international standard does not turn RISC-V into a proprietary architecture or remove the manuals&\#x27; open availability.
+
+rss · Lobsters \(技术社区\) · Dec 11, 19:32
+
+**Background**: An instruction set architecture, or ISA, specifies the commands a processor can execute and how software interacts with the hardware. RISC-V was originally developed to support computer architecture research and education and is intended as a free, open architecture for industry implementations. Its unprivileged volume covers ordinary instruction execution, while its privileged volume defines behavior intended for systems software and more controlled execution environments.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://riscv.github.io/riscv-isa-manual/snapshot/spec/">The RISC - V Instruction Set Manual</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Reduced_instruction_set_computer">Reduced instruction set computer - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#RISC-V`, `#ISA`, `#ISO/IEC`, `#standards`, `#processor architecture`
+
+---
+
+<a id="item-15"></a>
+## [Discord Replaces Electron with Rust-Based Phoenix Client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) ⭐️ 8.0/10
+
+Discord is rebuilding its desktop application in Rust under the name Phoenix, targeting faster startup and substantially lower memory use than its Electron-based client. Nitro members can test it through Early Access, and Discord says it will release it to all users as a free update when it is ready. Moving Discord away from Electron could reduce the resource cost of one of the largest communication platforms while preserving familiar desktop behavior. The change also reflects a broader industry shift toward native or lightweight Rust-based desktop architectures. Phoenix aims to render through the GPU and keep only visible interface elements active, with reliable audio and video plus simultaneous camera and screen-sharing support. The available materials do not provide quantified benchmarks, so the claims of faster loading and lower memory consumption have not yet been substantiated with public comparative figures.
+
+rss · Ars Technica · Dec 11, 22:24
+
+**Background**: Electron applications combine Chromium and Node.js capabilities, allowing web technologies to power cross-platform desktop interfaces but often carrying substantial memory and packaging overhead. Rust is a systems programming language commonly used to build more resource-efficient native applications, and Phoenix is intended to look and behave like Discord&\#x27;s official client without requiring users to learn a different interface.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access">How to Try Discord Phoenix with Nitro Early Access</a></li>
+<li><a href="https://github.com/RoxasYTB/project-phoenix">GitHub - RoxasYTB/project-phoenix: Project Phoenix (Discord ...</a></li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/">Discord is ditching Electron for a new Rust-based client</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Discord`, `#Rust`, `#Electron`, `#Desktop Applications`, `#Performance`
+
+---
+
+<a id="item-16"></a>
+## [Border System Flaws Exposed Millions of Travelers’ Passport Data](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/) ⭐️ 8.0/10
+
+Security researcher Eaton Zveare found critical vulnerabilities in international passport, visa, immigration, and border-control systems, including broken object-level authorization and missing authentication. The flaws reportedly exposed application records for millions of travelers and access to tools reserved for border officials, with affected individuals including government officials, senior executives, and celebrities. The exposure creates risks of identity theft, targeted phishing, fraud, and sophisticated scams for millions of travelers. Because the affected databases support national-border operations and contain records of senior officials, the disclosure also has national-security and critical-infrastructure implications. The reported weaknesses include broken object-level authorization and missing authentication in APIs used by border-control systems across six countries. One account also notes that exposed information could be abused for identity theft, phishing, and targeted scams; however, the supplied article text does not establish whether the sensitive records were publicly downloadable or how extensively they were accessed.
+
+rss · Ars Technica · Dec 11, 11:00
+
+**Background**: Electronic border systems connect visa, passport, and immigration applications with tools used by border officials to inspect traveler records. Because these systems hold large volumes of personal and travel information, access-control flaws such as broken object-level authorization or missing authentication can let attackers retrieve records that should be restricted. Separately, biometric passports contain RFID chips that store identity information, but the disclosed weaknesses concern border-control software rather than an attack on those chips.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://cybersecuritynews.com/critical-border-control-flaws/">Critical Border Control Flaws Exposed Millions of Passports ...</a></li>
+<li><a href="https://www.dhs.gov/sites/default/files/publications/privacy-pia-cbp006-ats-may2021.pdf">DHS/CBP/PIA-006(e) Automated Targeting System</a></li>
+<li><a href="https://www.okta.com/identity-101/biometric-passport/">Biometric Passport: Security, Data Protection &amp; How They Work Security and Privacy Risks of Embedded RFID in Everyday ... Security and Privacy Issues in E-passports An Analysis of Security Weaknesses in the Evolution of RFID ... (PDF) Security and Privacy Issues in E-passports - ResearchGate A Threat Analysis of RFID Passports – Communications of the ACM</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The available search results reflect broad concern that the exposed records could support identity theft, phishing, and targeted scams. They also point to growing scrutiny of digital security and data protection across immigration systems, although no direct forum or community comments were provided.
+
+**Tags**: `#cybersecurity`, `#data privacy`, `#border systems`, `#passport data`, `#government security`
+
+---
+
+<a id="item-17"></a>
+## [NemesIIS Flaw Faces Mass Exploitation](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/) ⭐️ 8.0/10
+
+Thousands of organizations reportedly fell victim to mass exploitation of the critical NemesIIS Windows vulnerability. One security provider detected exploitation at more than 12 organizations, while another report counted over 23,000 exploitation attempts as Microsoft issued an emergency update. 该漏洞似乎正遭到多个对手的大规模主动利用，使暴露的 IIS 服务器面临迫在眉睫的入侵风险。受影响的组织可能尚不知道自身已经遭到入侵，因此及时检测和事件响应尤为重要。 NemesIIS is identified as CVE-2026-142748, and the flaw stems from logic errors that can inject malicious Visual Basic code into source code generated by ASP.NET. Reported exploitation began rapidly after disclosure, although the limited material does not provide evidence of actual data theft or disruption.
+
+rss · Ars Technica · Dec 10, 21:02
+
+**Background**: IIS is Microsoft&\#x27;s web-server software, while ASP.NET is its server-side web-development framework. A vulnerability that can inject code into generated application source can allow attackers to place malicious server-side code into affected deployments, potentially enabling unauthorized access or further compromise.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Critical Windows vulnerability is under mass... - Ars Technica</a></li>
+<li><a href="https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/">Hackers Are Mass - Exploiting A Critical Windows Vulnerability...</a></li>
+<li><a href="https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748">Mass exploitation of NemesIIS (CVE-2026-142748) against IIS servers</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Windows Security`, `#Vulnerability Exploitation`, `#NemesIIS`, `#Cyberattacks`, `#Incident Response`
+
+---
+
+<a id="item-18"></a>
+## [Nvidia’s Sales Restrictions Reshape Its AI Business Model](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/) ⭐️ 8.0/10
+
+Nvidia CEO Jensen Huang told U.S. lawmakers that the company would stop selling advanced AI systems outright to certain customers. In return, Nvidia reportedly gains unprecedented operational oversight over how those systems are deployed and used. The shift could turn Nvidia from a hardware vendor into a long-term operator or leasing provider for advanced AI infrastructure, expanding its control while changing how customers acquire compute. It may also increase regulatory scrutiny and influence over the deployment of AI systems and cloud-computing access. Related reporting describes an “end-to-end compliance” approach in which Nvidia retains ownership of advanced AI chips and leases them to regional cloud providers instead of selling them outright. Export-control concerns are a key driver: U.S. rules are designed to prevent advanced chips and servers from reaching restricted destinations through remote-computing arrangements.
+
+rss · Wired · Dec 10, 20:31
+
+**Background**: Advanced AI systems typically combine Nvidia GPUs or other processors with servers, networking, and supporting infrastructure. Export controls can restrict where these systems are sold, physically deployed, or remotely accessed, making end-to-end tracking increasingly important for compliance. Leasing rather than selling allows Nvidia to retain visibility over hardware location, access, and use across the system’s useful life.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin">Nvidia to tackle chip smuggling by leasing advanced AI chips ...</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">NVIDIA Announces Expanded National Security and Export ...</a></li>
+<li><a href="https://www.unite.ai/nvidia-expands-gpu-location-checks-and-export-control-oversight/">NVIDIA Expands GPU Location Checks and Export-Control Oversight</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Nvidia`, `#AI chips`, `#business strategy`, `#regulation`, `#AI infrastructure`
+
+---
+
+<a id="item-19"></a>
+## [Hikvision Patches Four Critical HikCentral Professional Flaws](https://dev.to/sloanewinterbourne/hikcentral-professionals-december-fixes-pair-command-injection-with-admin-takeover-1d66) ⭐️ 8.0/10
+
+Hikvision addressed four severe vulnerabilities in HikCentral Professional in December 2026, including two critical command-injection flaws, an access-control issue that can grant administrator rights, and local privilege escalation. The command-injection issues are tracked as CVE-2026-57591 and CVE-2026-57593, with CVSS scores of 9.1 and 9.0, respectively. Successful exploitation could give attackers control of a surveillance server that stores footage, camera credentials, integration tokens, and administrative identities. The vulnerabilities therefore affect both information security and physical-security operations, particularly in installations connected to access-control or safety workflows. CVE-2026-57591 and CVE-2026-57594 affect versions V2.0 through V3.1.1, CVE-2026-57592 affects V2.6.0 through V3.1.1, and CVE-2026-57593 affects V2.3.0 through V3.1.1. No confirmed exploitation or public exploit code was reported at publication, but administrators should verify the installed build, isolate management interfaces, apply the official patch, rotate exposed credentials, and review logs for suspicious ISAPI or backup activity.
+
+rss · Dev.to · Dec 12, 09:49
+
+**Background**: HikCentral Professional is a video-management platform that integrates cameras, footage, access decisions, and administrative identities. ISAPI is the interface through which such devices expose management operations, while command injection occurs when untrusted input is incorrectly passed to an operating-system command. CVSS is the Common Vulnerability Scoring System, which rates technical severity; a score of 9.0 or above is classified as critical.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.cve.org/">cve .org</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cybersecurity`, `#Hikvision`, `#command-injection`, `#privilege-escalation`, `#CVE`
+
+---
+
+<a id="item-20"></a>
+## [Lancet Commission Warns Aging Will Strain Health Systems](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902355-X/fulltext?rss=yes) ⭐️ 8.0/10
+
+The Lancet Commission on Investing in Health’s fourth report projects that the global old-age dependency ratio will nearly double by 2050 from its 2019 level. The report warns that this shift will substantially increase demands on medical services, long-term care, and health-financing budgets. A rapidly growing old-age dependency ratio means countries will need to finance more care with a relatively smaller working-age population. The findings have major implications for public budgets, pension systems, health-financing design, and long-term-care capacity across high-, middle-, and low-income countries. The report defines the old-age dependency ratio as the number of people aged 65 or older per 100 working-age people, using ages 20–64 as its working-age range. The projection is nearly twice the 2019 global level, with the central fiscal concern that already pressured health budgets will face much heavier demand by 2050.
+
+rss · The Lancet · 最新文章 · Dec 10, 23:30
+
+**Background**: Population aging increases the number of older people relative to the working-age population, creating fiscal and care obligations for governments. Long-term care is particularly relevant because aging populations require sustained assistance with chronic illness, disability, and daily living, while existing financing arrangements face access and cost challenges. The Commission’s earlier Global Health 2050 report presented a roadmap for improving health and welfare through focused investment across countries at all income levels.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://globalhealth2050.org/">Global Health 2050</a></li>
+<li><a href="https://chds.hsph.harvard.edu/lancet-commission-global-health-2050-report/">Lancet Commission Global Health 2050 Report – Center for Health ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Global Health`, `#Health Financing`, `#Population Aging`, `#Long-Term Care`, `#Public Policy`
+
+---
+
+<a id="item-21"></a>
+## [Multiomic Biomarkers Clarify Abemaciclib Benefit in Early Breast Cancer](https://www.nature.com/articles/s41591-026-04841-5) ⭐️ 8.0/10
+
+A multiomic analysis of the phase 3 monarchE trial, involving more than 3,000 patients with high-risk HR-positive, HER2-negative early breast cancer, found that adjuvant abemaciclib benefited most molecular subgroups. The study also identified candidate biomarkers associated with possible resistance to treatment. The findings support the broad molecular applicability of adjuvant abemaciclib rather than suggesting that benefit is confined to a narrow biomarker-defined population. Candidate resistance biomarkers could also guide future studies intended to improve patient selection and overcome treatment resistance. The analysis integrated multiple molecular data types across more than 3,000 participants from a randomized phase 3 trial, allowing treatment effects to be assessed across molecular subgroups. The reported resistance biomarkers remain candidates and require prospective or further clinical validation before they can guide treatment decisions.
+
+rss · Nature Medicine · Dec 11, 00:00
+
+**Background**: HR-positive, HER2-negative breast cancer is generally driven by hormone-receptor signaling and is commonly treated with endocrine therapy. Abemaciclib inhibits CDK4 and CDK6, and the monarchE trial evaluated its addition to adjuvant endocrine therapy in patients at high risk of recurrence. Multiomic analysis combines molecular measurements such as genomic, transcriptomic, and circulating DNA data to investigate treatment response and resistance.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10949537/">Predictive and prognostic biomarkers in breast tumours - PMC</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42289616/">Abemaciclib in HR+, HER2- Breast Cancer: A Narrative Review ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13563436/">Tolerability and adherence to adjuvant abemaciclib in hormone ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Breast Cancer`, `#Abemaciclib`, `#Multiomics`, `#Biomarkers`, `#Clinical Trials`
+
+---
+
+<a id="item-22"></a>
+## [TensorFlow 2.22 Raises Questions About Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) ⭐️ 7.0/10
+
+TensorFlow 2.22 was released with support for Python 3.14, NVIDIA tensorflow-cuda13 packages, and upgraded cuDNN and Intel oneDNN dependencies. Some coverage interprets the release as Google moving TensorFlow into maintenance mode, although Google’s cited article does not explicitly use that description. If TensorFlow receives primarily fixes rather than new features going forward, production teams may need to reassess long-term maintenance, migration plans, and investment in alternatives such as Keras 3, JAX, or PyTorch. The claim is consequential for a widely deployed framework, so distinguishing an explicit Google policy from community interpretation is important. The release highlights include Python 3.14 compatibility, NVIDIA tensorflow-cuda13 packages, cuDNN 9.10 and 9.12 upgrades, and Intel oneDNN v3.14.1. The strongest maintenance-mode claims come from third-party coverage rather than the title or text of Google’s official release post.
+
+hackernews · Hacker News \(热门\) · Dec 11, 23:26 · [Discussion](https://news.ycombinator.com/item?id=50860741)
+
+**Background**: TensorFlow is Google’s general-purpose machine-learning framework, while Keras provides a higher-level model-building interface and JAX emphasizes composable numerical transformations and accelerator-oriented computation. A framework in maintenance mode generally continues to receive necessary fixes and compatibility updates without substantial new feature development, but the supplied official source does not itself confirm that TensorFlow has adopted this status.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/">What&#x27;s new in TensorFlow 2.22 - Google Developers Blog</a></li>
+<li><a href="https://aiweekly.co/alerts/google-moves-tensorflow-into-maintenance-mode-at-222-release">Google Moves TensorFlow Into Maintenance Mode at 2.22 Release</a></li>
+<li><a href="https://cloud.google.com/blog/topics/developers-practitioners/6x-faster-migration-from-tensorflow-to-jax">6x faster migration from TensorFlow to JAX | Google Cloud Blog</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters challenged the framing because Google’s article is titled “What’s new in TensorFlow 2.22” and does not mention maintenance mode. One participant described a long-running migration from TensorFlow through Keras 3 to JAX and reported that Keras remained well maintained, while another said TensorFlow had effectively been in maintenance mode for years; a separate question remains open about accelerated YOLO deployment on smartphones, Raspberry Pi, and older Intel GPUs.
+
+**Tags**: `#TensorFlow`, `#Keras`, `#JAX`, `#Machine Learning Frameworks`, `#Software Ecosystem`
+
+---
+
+<a id="item-23"></a>
+## [Should Conscious Machines Have Human-like Rights?](https://spectrum.ieee.org/human-vs-machine-rights) ⭐️ 7.0/10
+
+The article revisits the provocative question of whether sufficiently conscious or human-like machines could eventually deserve rights comparable to those of humans and other sentient beings. It presents a philosophical debate rather than announcing a new legal ruling or technical breakthrough. Any future recognition of machine rights would require governments and legal systems to define consciousness, moral standing, responsibility, and liability in ways that could affect AI developers, users, and affected communities. The debate also highlights a broader mismatch between rapidly advancing AI systems and legal frameworks built primarily around biological persons and human institutions. No major legal system currently recognizes a generative AI model as a human-equivalent legal person or an independent holder of general civil rights. Possessing rights would not necessarily settle questions of liability: a commenter noted that AI currently lacks liability immunity, raising the difficult question of who should answer when a system causes harm.
+
+hackernews · Hacker News \(热门\) · Dec 12, 07:46 · [Discussion](https://news.ycombinator.com/item?id=50863491)
+
+**Background**: Legal personhood does not always imply biological humanity; corporations and, in some jurisdictions, natural features such as rivers can receive limited legal recognition for particular purposes. Human-like behavior alone is not a reliable measure of consciousness, so legal rights for AI would depend on stronger evidence of sentience and on how courts define their nature, powers, and responsibilities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.hoganlegal.com/ai-legal-personhood-should-machines-have-rights/">AI Legal Personhood: Should Machines Have Rights?</a></li>
+<li><a href="https://yalelawjournal.org/essay/the-ethics-and-challenges-of-legal-personhood-for-ai">The Ethics and Challenges of Legal Personhood for AI</a></li>
+<li><a href="https://philosopedia.org/generative-ai-personhood-can-machines-become-legal-persons/">Generative AI Personhood: Can Machines Become Legal Persons</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters disagreed sharply about the premise, with some arguing that if machines are genuinely self-aware they should receive rights, while others focused on the impossibility of trying machines in court. Others suggested that human-like robots could prompt people to attribute consciousness based on appearance and behavior, raising concerns about both anthropomorphism and disputes over human consciousness itself.
+
+**Tags**: `#AI ethics`, `#machine rights`, `#consciousness`, `#AI law`, `#philosophy`
+
+---
+
+<a id="item-24"></a>
+## [Designing Digital Content for Blind and Low-Vision Users](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) ⭐️ 7.0/10
+
+The article argues that developers should produce semantically structured, WCAG-compliant websites, applications, and documents. It highlights inaccessible PDFs as a major obstacle because they often contain visual rendering instructions rather than a meaningful document structure that screen readers can navigate. Accessible digital design enables blind and low-vision people to find information and use online services independently. As developers increasingly generate and ship interfaces rapidly, accessibility must be incorporated into authoring workflows and automated testing rather than treated as a later correction. WCAG 2.2 became a W3C Recommendation on October 5, 2023, and covers a broad range of disabilities. For documents and web interfaces, meaningful headings, logical reading order, text flow, and proper semantic elements are important because they help assistive technology convey content rather than merely describe its appearance.
+
+hackernews · Hacker News \(热门\) · Dec 11, 21:23 · [Discussion](https://news.ycombinator.com/item?id=50859459)
+
+**Background**: Semantic HTML uses elements according to the meaning and role of content rather than its visual presentation. Screen readers rely on this structure to expose headings, links, lists, and text in a navigable order, whereas many PDFs behave like images of pages and may force users to move through text line by line. WCAG 2.2 is the current W3C accessibility guideline set for making web content usable by people with disabilities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a></li>
+<li><a href="https://web.dev/learn/html/semantic-html">Semantic HTML | web.dev</a></li>
+<li><a href="https://www.cast.org/resources/tips-articles/how-to-create-accessible-documents/">How to Create Accessible Documents | CAST</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters emphasized that PDF files often lack meaningful structure and text flow, making vital information difficult to locate with a screen reader. They also noted the accessibility advantages of text-based games, welcomed the article&\#x27;s mention of a contributor who transcribes tabletop role-playing content into Braille, and questioned whether AI coding agents are improving accessibility or merely allowing inaccessible interfaces to be produced faster.
+
+**Tags**: `#accessibility`, `#WCAG`, `#screen readers`, `#semantic documents`, `#blind users`
+
+---
+
+<a id="item-25"></a>
+## [Crush v1.0 Ships Its First Stable Terminal Coding Agent](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) ⭐️ 7.0/10
+
+Charm released Crush v1.0.0, the first stable version of its open-source, terminal-based AI coding-agent harness. The release retains a terminal user interface by default while also supporting more powerful headless operation. The stable release gives developers a more dependable foundation for experimenting with or integrating AI coding workflows directly in the terminal. It also intensifies competition among vendor-neutral agent harnesses by emphasizing Charm&\#x27;s polished TUI and model choice. Crush is designed as a vendor-neutral LLM harness: users can supply their own provider keys and subscriptions, while Charm offers the optional Hyper router and provider. The harness can run in a TUI or headlessly, and the repository lists an install path through Go rather than implying that every deployment requires Charm&\#x27;s hosted service.
+
+hackernews · Hacker News \(热门\) · Dec 11, 18:05 · [Discussion](https://news.ycombinator.com/item?id=50856699)
+
+**Background**: An AI coding-agent harness provides the runtime that connects a large language model to a developer&\#x27;s project, tools, and interaction loop. Crush distinguishes itself through Charm&\#x27;s terminal-focused design and support for bringing different model providers. Public benchmarks now compare dozens of harnesses across pass rate, cost, and speed, although the supplied release material does not establish Crush&\#x27;s precise ranking.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0">Release v 1 . 0 .0 · charmbracelet/ crush · GitHub</a></li>
+<li><a href="https://github.com/charmbracelet/crush">GitHub - charmbracelet/ crush : Glamourous agentic coding for all</a></li>
+<li><a href="https://frontierharness.org/">FrontierHarness Eval: AI coding agent harness benchmark</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters debated what Crush offers beyond Claude Code, Pi, OpenCode, and similar tools. Supporters praised Charm&\#x27;s branding, documentation, TUI aesthetics, and perceived robustness, while critics questioned whether another harness provides enough practical differentiation, noted limitations in advanced TUI operations such as selecting text or viewing images, and expressed interest in interfaces that coordinate multiple isolated agents and expose development servers remotely.
+
+**Tags**: `#AI-coding-agents`, `#developer-tools`, `#terminal-UIs`, `#open-source`, `#release`
 
 ---
 
 <a id="item-26"></a>
-## [Karman Raises $320M for SpaceX-Inspired Data Center Heat Pump](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) ⭐️ 7.0/10
+## [Dafny Offers an Accessible Path to Formal Verification](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny) ⭐️ 7.0/10
 
-SpaceX-inspired startup Karman raised $320 million for its Heat Processing Unit, a modular cooling platform designed to move 10 megawatts of heat. Karman claims the unit can replace five conventional chillers while consuming 10% less power. The financing could accelerate deployment of more power-efficient thermal infrastructure for AI data centers, where cooling demand and the time required to bring new capacity online are major constraints. A unit with 10 megawatts of thermal capacity could materially affect data-center energy use if its performance claims hold at scale. The HPU is a shipping-container-sized, modular platform intended to replace multiple chillers and eliminate on-site water consumption. The available announcement provides company claims rather than independent technical validation, and other launch coverage reports reductions of more than 25% in energy use and up to 80% in exterior mechanical footprint.
+The article explores Dafny as an approachable formal-verification language, including a demonstration that translates Dafny code into Java and comparisons with Lean&\#x27;s specification and proof features. It also examines Dafny&\#x27;s practical benefits, tooling, and tradeoffs through examples and practitioner discussion. Dafny combines a familiar programming syntax with contracts, static verification, interactive tooling, and automatic counterexample generation, potentially lowering the barrier to adopting formal methods. The comparison highlights alternatives such as Lean, Verus, and Rocq for teams evaluating different verification workflows. Dafny supports specifications such as preconditions and postconditions and uses an auto-active static verifier to discharge verification conditions, largely through automated solvers. Although Java translation is available, practitioners report that verification can time out after small code changes, and the required rigor can become tedious.
 
-rss · TechCrunch AI · Dec 11, 16:10
+hackernews · Hacker News \(热门\) · Dec 11, 17:42 · [Discussion](https://news.ycombinator.com/item?id=50856392)
 
-**Background**: Data centers increasingly require substantial cooling capacity as AI servers produce more heat and liquid-cooling systems remove heat from computing hardware. Chillers use pumps and refrigerants to transfer heat away from servers, while heat pumps can move heat at high temperatures in ways that may reduce compressor power and support heat reuse. Karman is positioning the HPU as a rapidly deployable alternative designed around the speed-to-power challenge facing AI hyperscalers.
+**Background**: Dafny is a verification-aware programming language that embeds specifications and proofs directly alongside code, fitting the correct-by-construction approach to software development. Its tools can automatically prove many verification conditions, generate counterexamples, and compile programs into target languages. Lean is more closely associated with interactive theorem proving, where users explicitly construct proof terms, while Verus brings similar verification features to Rust.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.chemengonline.com/thermal-management-system-for-data-centers-boosts-cooling-efficiency-and-shrinks-footprint/?trk=article-ssr-frontend-pulse_little-text-block">Thermal management system for data centers boosts cooling...</a></li>
-<li><a href="https://www.engineering.com/karman-launches-10mw-modular-heat-processing-unit-for-ai-sites/">Karman launches 10 MW modular heat processing... - Engineering.com</a></li>
-<li><a href="https://finance.yahoo.com/news/karman-industries-launches-hpu-category-180000243.html">Karman Industries Launches the HPU : A New Category in Thermal...</a></li>
+<li><a href="https://dafny.org/">The Dafny Programming and Verification Language and tools.</a></li>
+<li><a href="https://github.com/dafny-lang/dafny">GitHub - dafny -lang/ dafny : Dafny is a verification -aware...</a></li>
+<li><a href="https://dafny.org/dafny/Installation">Installation Instructions | Dafny Documentation</a></li>
 
 </ul>
 </details>
+
+**Discussion**: Practitioners broadly viewed Dafny as approachable because of its familiar syntax, VS Code integration, and counterexample generation, though they warned that its rigor can be tedious. Comparisons favored Verus for Rust and AWS-related work, while concerns about verification timeouts, performance optimization, and a less transparent solver workflow highlighted its operational limitations.
+
+**Tags**: `#formal-methods`, `#Dafny`, `#Lean`, `#Rust`, `#program-verification`
+
+---
+
+<a id="item-27"></a>
+## [MSNightmare Researcher Reportedly Dead After 14 Windows Zero-Day Disclosures](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) ⭐️ 7.0/10
+
+Abdelhamid Naceri, also known as MSNightmare or Nightmare Eclipse, has reportedly died. He became prominent for disclosing 14 Windows zero-day vulnerabilities and later publicly identified himself as the researcher behind those disclosures. His reported death has significance for Windows vulnerability research and responsible-disclosure practices, particularly because Naceri was involved in a dispute with Microsoft over how vulnerabilities were handled. It also highlights the personal and professional pressures surrounding researchers who publicly expose previously unpatched flaws. The reporting comes from a personal post and linked social-media posts, and the available material describes the death as reported rather than independently confirmed in the cited results. Naceri also retracted a previous claim that Microsoft had sued him, writing that Microsoft never sued him and that he had lied.
+
+hackernews · Hacker News \(热门\) · Dec 11, 18:09 · [Discussion](https://news.ycombinator.com/item?id=50856761)
+
+**Background**: A zero-day is a vulnerability for which the vendor generally has no available fix, making disclosure especially sensitive. Coordinated vulnerability disclosure normally involves reporting a flaw to the vendor, allowing time for remediation, and coordinating public communication. Naceri&\#x27;s 14 disclosures were tied to Windows privilege-escalation issues, including the SignDrop flaw affecting the Common Log File System driver.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50856761">MSNightmare , researcher who disclosed 14 Windows zero days ...</a></li>
+<li><a href="https://cybernews.com/security/nightmare-eclipse-abdelhamid-naceri-microsoft-researcher/">Windows exploit researcher Nightmare Eclipse reveals... | Cybernews</a></li>
+<li><a href="https://breach-signal.com/vulnerabilities/signdrop-zero-day-windows-system-access/">SignDrop zero - day Windows SYSTEM access: No patch yet</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The discussion expresses shock and reflects on perceived links between security researchers, mental health, anime culture, and substance use. Several commenters question whether unsupported speculation about Naceri&\#x27;s mental state or possible fentanyl involvement is appropriate, especially because those claims are not established by the source material.
+
+**Tags**: `#cybersecurity`, `#Windows vulnerabilities`, `#zero-day disclosure`, `#security research`, `#Microsoft`
+
+---
+
+<a id="item-28"></a>
+## [Karman Raises $320M for 10 MW Waterless Heat Pump for Data Centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) ⭐️ 7.0/10
+
+SpaceX veteran-founded startup Karman raised $320 million to build its HPU \(heat pump unit\), a single unit capable of moving 10 megawatts of heat. According to the company, one HPU can replace five conventional chillers while using about 10% less power, and it says the system needs 80% less space and 75% fewer installation labor hours. Cooling is becoming one of the biggest constraints on AI data center expansion, and chillers are extremely power-hungry, which pushes up both grid demand and water usage. A waterless, high-efficiency alternative that could be retrofitted into existing facilities would lower the cost and time of bringing new compute online. All performance figures are company claims and have not been independently validated; the unit is also described as &quot;waterless,&quot; distinguishing it from conventional evaporative or water-cooled chiller systems. Karman positions HPUs as interacting with a data center&\#x27;s heating, cooling, and power streams so that rejected heat can be reused rather than wasted, and the round will fund manufacturing capacity.
+
+rss · TechCrunch AI · Dec 11, 16:10
+
+**Background**: Data centers traditionally reject heat using chillers, which consume large amounts of electricity and often require cooling water. Heat pumps work by moving heat rather than generating cold, which typically uses two to four times less energy per unit of cooling compared with electric resistance systems. The idea of bringing SpaceX-style manufacturing discipline and vertical integration to thermal infrastructure has drawn significant investor interest as AI compute demand accelerates.
 
 **Tags**: `#data-center cooling`, `#heat pumps`, `#energy efficiency`, `#startup funding`, `#infrastructure`
 
 ---
 
-<a id="item-27"></a>
-## [Chrome Gemini Skills Now Apply Automatically](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/) ⭐️ 7.0/10
-
-Chrome can automatically apply user-defined Gemini skills instead of requiring users to invoke each saved workflow manually. Users can also chat with Gemini to create a skill and attach reference files to its instructions. Automatic application makes Gemini in Chrome more proactive and better suited to repeatable browser workflows. Supporting custom instructions and reference files could help users standardize tasks such as research, audits, content transformations, and release-note generation. A skill is a reusable set of instructions that tells Gemini how to perform a particular task consistently. Reference files can supply context that is cumbersome to include in a prompt, such as a company style guide, but the available report provides limited detail on rollout eligibility, supported files, and control over automatic activation.
-
-rss · TechCrunch AI · Dec 10, 18:49
-
-**Background**: Gemini in Chrome is Google&\#x27;s AI assistant integrated into the browser. Chrome Skills are reusable AI workflows that users can save and repeat, reducing the need to manually issue detailed prompts for tasks performed across websites.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">Gemini in Chrome can now automatically apply saved AI skills</a></li>
-<li><a href="https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/">Turn your best AI prompts into one-click tools in Chrome</a></li>
-<li><a href="https://developer.chrome.com/blog/skills-in-gemini-in-chrome">Build and import agent skills in Gemini in Chrome</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Google Chrome`, `#Gemini`, `#AI Agents`, `#Browser Automation`, `#Product Update`
-
----
-
-<a id="item-28"></a>
+<a id="item-29"></a>
 ## [Nscale Pauses Anthropic Data Center Construction](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/) ⭐️ 7.0/10
 
-Nscale said it is pausing construction of its flagship data center in West Virginia, a campus intended to supply GPU computing capacity to Anthropic. The project is known as Monarch, and the company is arranging financing while winding down construction. The pause suggests that Nvidia&\#x27;s cost-discipline measures are beginning to influence AI infrastructure spending beyond chip procurement. It could signal greater scrutiny of the economics and expansion of large-scale AI compute capacity. The affected facility is in West Virginia and is contracted to provide computing capacity to Anthropic. Rather than abandoning the project, Nscale is winding down construction while arranging financing, making the pause a temporary operational decision rather than a confirmed cancellation.
+Nscale has paused construction at its 8-gigawatt Monarch Compute Campus in West Virginia while it works to secure project financing. The pause affects a facility intended to support Anthropic’s reported $44.6 billion compute agreement, and Nscale expects construction to resume in the first quarter of 2027. The delay signals that financing strain is reaching even large, Nvidia-backed AI infrastructure projects tied to prominent model providers. If prolonged, it could slow new AI compute capacity and test whether ambitious cloud partnerships remain viable amid higher capital costs and demand uncertainty. Nscale reportedly needs at least $30 billion to complete the West Virginia project and has paused work as part of a managed ramp-down rather than a cancellation. Anthropic reportedly committed to $44.6 billion for compute, while separate reporting also cited a $45 billion rental commitment.
 
 rss · TechCrunch AI · Dec 10, 14:58
 
-**Background**: Nscale develops AI data centers that supply computing capacity to model developers such as Anthropic. Such campuses require substantial financing and Nvidia-based GPU infrastructure, so project delays can reflect broader concerns about infrastructure costs and returns. The reported pause is therefore important because it connects Nvidia&\#x27;s spending discipline to the pace of AI compute expansion.
+**Background**: Nscale operates AI cloud services and Nvidia GPU superclusters, combining data-center ownership with managed compute for AI customers. AI data centers require substantial capital before revenue begins, making financing availability, interest rates, power availability, and customer demand central to whether projects can proceed. Anthropic’s compute arrangement illustrates the growing scale of infrastructure commitments surrounding frontier AI models.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html?fr=sycsrp_catchall">Nscale Pauses Construction of a Major Data Center for Anthropic</a></li>
-<li><a href="https://casrai.org/news/nscale-monarch-anthropic-construction-pause-december-2026">Nscale pauses Anthropic data-centre construction — CASRAI</a></li>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html?fr=sycsrp_catchall">Nscale to temporarily pause construction of Anthropic data center</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">Nscale ’s Anthropic data center on hold as... | TechCrunch</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/10/nscale-is-pausing-construction-of-a-data-center-that-anthropic-had-committed-usd45-billion-to-rent-compute-from-is-this-the-first-major-crack-in-the-ai-trade/">Nscale Is Pausing Construction of a Data Center That Anthropic ...</a></li>
+<li><a href="https://www.tipranks.com/news/nscale-pauses-anthropic-data-center-buildout-amid-funding-squeeze">Nscale Pauses Anthropic Data Center Buildout amid... - TipRanks.com</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI infrastructure`, `#data centers`, `#Anthropic`, `#Nvidia`, `#Nscale`
-
----
-
-<a id="item-29"></a>
-## [Discord Replaces Electron with Rust-Based Phoenix Client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) ⭐️ 7.0/10
-
-Discord is developing the Phoenix desktop client, a Rust-based alternative to its existing Electron application. The new client promises faster startup and lower memory consumption by using the GPUI framework instead of an embedded Chromium engine. Discord serves a large user base, so improvements to startup speed and memory usage could make the desktop experience more responsive on many systems. The migration also highlights a broader industry trend toward native desktop clients that avoid the resource overhead of browser-based runtimes. Phoenix uses GPUI, a GPU-accelerated user-interface framework for Rust, to render the application without Discord’s previous embedded Chromium overhead. The report provides few implementation details, benchmarks, release dates, or platform-availability information beyond the claim of a smaller memory footprint and faster loading.
-
-rss · Ars Technica · Dec 11, 22:24
-
-**Background**: Electron applications combine web technologies with Chromium and Node.js, which simplifies cross-platform development but can increase installation size and memory consumption. Rust is a systems programming language focused on performance and memory safety, while GPUI provides native user-interface and rendering capabilities for Rust applications. The Phoenix project describes itself as a lightweight Discord client for Linux, Windows, and macOS, although the cited news report gives limited details about its official status and rollout.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/">Discord is ditching Electron for a new Rust - based client - Ars Technica</a></li>
-<li><a href="https://github.com/RoxasYTB/project-phoenix">GitHub - RoxasYTB/project- phoenix : Project Phoenix ( Discord ...)</a></li>
-<li><a href="https://dev.to/jamilxt/electron-vs-gpui-what-discords-290-mb-rust-rewrite-can-and-cannot-prove-34b6">Electron vs GPUI: What Discord&#x27;s 290 MB Rust ... - DEV Community</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Discord`, `#Rust`, `#Electron`, `#Desktop Performance`, `#Software Architecture`
+**Tags**: `#AI infrastructure`, `#data centers`, `#Nvidia`, `#Anthropic`, `#Nscale`
 
 ---
 
 <a id="item-30"></a>
-## [NASA Power-Cycles Voyager 1 After Communications Loss](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/) ⭐️ 7.0/10
+## [NASA Power-Cycles Voyager 1 to Restore Communications](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/) ⭐️ 7.0/10
 
-NASA attempted to recover Voyager 1 by power-cycling it after the spacecraft stopped communicating from more than one light-day away. The news excerpt does not provide the outcome of the recovery attempt. The attempt demonstrates the difficulty of repairing a spacecraft whose radio signals now require more than 24 hours each way. It also highlights the engineering value of low-power recovery techniques for long-running deep-space missions. Voyager 1 is more than one light-day from Earth, so commands sent to it and replies sent back can each take about a day to arrive. The supplied material does not specify which systems were switched off, when the commands were sent, or whether communications were restored.
+After Voyager 1 stopped transmitting data on November 14, 2026, NASA attempted to restore communications by switching the spacecraft off and on again. The probe resumed sending engineering data on December 8, although a science-data blackout reportedly remained. The recovery demonstrates that engineers can still diagnose and command a spacecraft more than one light-day from Earth using extremely weak radio signals. It preserves the prospect of receiving measurements from humanity’s farthest spacecraft, while highlighting the difficulty of maintaining aging hardware at extraordinary distances. Voyager 1 continued emitting a carrier signal during the outage, but the signal initially carried no science or engineering information. Its communications rely on NASA’s Deep Space Network, with spacecraft-to-Earth transmissions normally using 2.3 GHz or 8.4 GHz and Earth commands sent at 2.1 GHz.
 
 rss · Ars Technica · Dec 11, 20:07
 
-**Background**: Voyager 1 is humanity’s farthest-flying spacecraft and has been traveling for more than 49 years. It crossed the one-light-day boundary in November 2026, making radio communication inherently slow and limiting NASA&\#x27;s ability to diagnose and repair problems in real time.
+**Background**: Voyager 1 is the farthest human-made object, having entered interstellar space and now traveling more than one light-day from Earth. Its radio system communicates through NASA’s Deep Space Network, and its redundant computer, flight data, and attitude-control systems must coordinate the probe’s instruments, storage, and Earth-pointing antenna. A carrier signal confirms that a transmitter is operating, but it does not necessarily mean that usable telemetry or scientific data are reaching Earth.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/">NASA’s Voyager 1 Makes History Reaching One Light-Day From ...</a></li>
-<li><a href="https://www.scientificamerican.com/article/voyager-1-reaches-one-light-day-milestone/">Voyager 1 reaches ‘one light-day’ milestone | Scientific American</a></li>
-<li><a href="https://www.scientificamerican.com/article/voyager-1-approaches-a-light-day-milestone/">Voyager 1 approaches a ‘light-day’ milestone | Scientific ...</a></li>
+<li><a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/">NASA’s Voyager 1 Sending Data to Earth Again</a></li>
+<li><a href="https://edition.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting">Voyager 1 is sending data again, but problems remain | CNN</a></li>
+<li><a href="https://voyager.gsfc.nasa.gov/Library/DeepCommo_Chapter3--141029.pdf">Chap 0--DeepCommo Front--141027 - NASA</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#NASA`, `#Voyager 1`, `#deep-space communications`, `#spacecraft recovery`, `#power cycling`
+**Tags**: `#NASA`, `#Voyager 1`, `#space exploration`, `#spacecraft recovery`, `#deep-space communication`
 
 ---
 
 <a id="item-31"></a>
-## [Border system flaws exposed millions of passports, including leaders&\#x27; data](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/) ⭐️ 7.0/10
+## [AI Enters IVF, but Clinical Benefits Remain Unproven](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) ⭐️ 7.0/10
 
-On December 10, 2026, an independent security researcher demonstrated full administrator access to passport, visa and immigration systems in six countries — Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji and Ghana — via publicly available code and weak points in the online infrastructure behind those portals. The exposed records included passport applications of millions of travelers, as well as high-profile figures such as tech billionaires, royals, heads of state, senior executives and celebrities; the researcher stated that all flaws have since been fixed. Border and immigration portals are critical infrastructure that stores some of the most sensitive identity documents governments hold, and this incident shows that weak application code can expose both ordinary travelers and protected individuals without any physical access. Because border agencies depend on the same commercial and open-source components, the episode is a warning for how a single unpatched flaw can scale into a global privacy and espionage problem. The researcher&\#x27;s write-up, titled &quot;God Mode at the Border: Compromising Global Passport, Visa and Immigration Systems,&quot; described weak spots found in online code that let him reach tools reserved for border officials and disrupt traveler entry into the six affected countries. Reports also highlighted the passport data of Prince Harry and Meghan among the VIP records accessed, and note that all identified vulnerabilities have now been patched.
-
-rss · Ars Technica · Dec 11, 11:00
-
-**Background**: Passport, visa and immigration systems are the back-office platforms where embassies and border posts record application forms, biometric data and travel records; &quot;God Mode&quot; in the researcher&\#x27;s title refers to gaining the same unrestricted administrative privileges that the system&\#x27;s own operators hold. Independent disclosure of such flaws has been criticized for the risk that publicizing the method could help attackers reach other, unpatched deployments of the same software. Government and industry response typically involves patching the affected portals, notifying affected individuals and regulators, and reviewing whether exposed records were downloaded or misused.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.euronews.com/2026/12/11/hacker-claims-to-have-breached-immigration-systems-in-six-countries">Hacker claims to have breached immigration systems in six ...</a></li>
-<li><a href="https://www.secure.com/news/border-control-vulnerabilities">Border Control Vulnerabilities Exposed Passport Data</a></li>
-<li><a href="https://apnews.com/article/passport-nigeria-cybersecurity-data-f158b74763f4699786ab4efef66207ef">Passport hack shows vulnerability of personal data as cyber ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cybersecurity`, `#passport-data`, `#border-systems`, `#data-privacy`, `#critical-infrastructure`
-
----
-
-<a id="item-32"></a>
-## [NIH Director Alleges Manipulation of Havana Syndrome Research](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) ⭐️ 7.0/10
-
-NIH Director Jay Bhattacharya alleges that earlier research into Havana syndrome was manipulated and unethical. He says another investigation will be conducted outside the agency. The allegation raises serious concerns about research integrity and potential misconduct in a politically sensitive public-health investigation. An independent review could affect how earlier findings are interpreted and how affected personnel receive medical evaluation and care. The provided report does not identify the specific studies, evidence, actors, or alleged manipulations behind Bhattacharya&\#x27;s claims. It also provides no direct response from the researchers or other agencies mentioned in the broader reporting.
-
-rss · Ars Technica · Dec 10, 22:31
-
-**Background**: Havana syndrome, also called anomalous health incidents, is a disputed condition reported since 2016 by U.S. and Canadian officials and their families in several overseas locations. Symptoms associated with a perceived localized loud sound have prompted competing explanations, including possible acoustic attacks, while the exact cause remains unresolved. Congressional reporting has separately alleged that intelligence agencies interfered with NIH research and obstructed specialized medical care.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Havana_syndrome">Havana syndrome - Wikipedia</a></li>
-<li><a href="https://english.almayadeen.net/news/politics/cia-manipulated-havana-syndrome-evidence-house-report-finds">CIA manipulated Havana Syndrome evidence, House report finds</a></li>
-<li><a href="https://www.foxnews.com/politics/us-intelligence-agencies-manipulated-havana-syndrome-medical-evidence-house-report-alleges">NIH launches probe after report alleges &#x27; Havana Syndrome &#x27; research ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#NIH`, `#Havana syndrome`, `#research integrity`, `#scientific misconduct`, `#public health`
-
----
-
-<a id="item-33"></a>
-## [States Challenge CDC Measles Death Definition](https://www.wired.com/story/what-counts-as-a-measles-death/) ⭐️ 7.0/10
-
-State epidemiologists announced a unified definition for counting measles deaths after RFK Jr. questioned whether some reported fatalities had been fabricated. The definition prompted the CDC to align its national tally with deaths reported by state health departments. A consistent mortality standard reduces disputes over outbreak severity, public-health funding, and emergency response while restoring confidence in official statistics. The dispute also illustrates how misinformation by senior public officials can undermine trust in disease surveillance. The proposed definition requires clinical, laboratory, or other evidence of measles infection and counts a death when the patient dies within 30 days of symptom onset. It does not rely exclusively on death certificates or autopsies, and laboratory testing may occur before or after death.
-
-rss · Wired · Dec 11, 17:23
-
-**Background**: The Council of State and Territorial Epidemiologists represents state and territorial public-health experts and has proposed a common standard for measles mortality. The controversy began when Kennedy suggested, without evidence, that Pennsylvania officials might have fabricated deaths, leading to conflict between federal and state reporting.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/">CDC finally reports all measles deaths after RFK Jr.... - Ars Technica</a></li>
-<li><a href="https://www.yahoo.com/news/us/articles/us-state-health-officials-agree-011729791.html">US state health officials agree on measles death definition after...</a></li>
-<li><a href="https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths">CDC urged to use state tallies in measles death count... | The Guardian</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#public health`, `#measles`, `#CDC`, `#misinformation`, `#mortality statistics`
-
----
-
-<a id="item-34"></a>
-## [Nvidia’s Organizational Maturity Faces a Crucial Test](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/) ⭐️ 7.0/10
-
-Current and former Nvidia employees have characterized the company’s internal processes as messy, outdated, and increasingly strained by its immense scale. The report presents employee testimony as a critique of Nvidia’s organizational and operational maturity as an AI industry leader. 英伟达在人工智能基础设施领域的主导地位不仅依赖芯片，也依赖其在超大规模下协调产品开发、制造、供应链和内部决策的能力。组织层面的摩擦可能形成运营债务，并影响整个人工智能生态系统的执行效率。 The critique is based mainly on testimony from current and former employees rather than on a new technical announcement or independently verified performance metrics. It signals a potential gap between Nvidia’s extraordinary corporate growth and the modernization of the systems and processes needed to support it.
-
-rss · Wired · Dec 11, 16:50
-
-**Background**: Nvidia is a leading supplier of hardware and software platforms for AI infrastructure, making the reliability of its internal operations important to customers developing AI systems. Organizational debt refers to inefficient processes, constrained systems, and working practices that become harder to change as an organization grows.
-
-**Tags**: `#Nvidia`, `#AI industry`, `#corporate strategy`, `#organizational engineering`, `#technology business`
-
----
-
-<a id="item-35"></a>
-## [BYD Defender-Looking EV Barred From Europe](https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/) ⭐️ 7.0/10
-
-Jaguar Land Rover won a European legal battle against BYD over the Fangchengbao Ti7, which it alleged copied the distinctive design of its Defender. Search results report that a Dutch court barred BYD from selling the SUV in the European Union. The ruling may strengthen the protection of distinctive vehicle designs against look-alike competitors, particularly in cross-border disputes involving Chinese manufacturers. It could also make similar European design challenges against Chinese automakers easier to bring. The case concerns BYD&\#x27;s Fangchengbao Ti7 SUV and Jaguar Land Rover&\#x27;s registered design for the Defender, rather than the Defender&\#x27;s underlying technology. Search results also indicate that the Dutch court annulled an earlier seizure of corporate documents from two BYD subsidiaries and ordered the data destroyed, showing that the litigation involved procedural issues as well as design rights.
-
-rss · Wired · Dec 11, 10:30
-
-**Background**: A registered vehicle design can protect a car&\#x27;s visible shape and other distinctive visual features from being copied, while separate rules govern patents and technical functionality. Such lawsuits are unusual in the European Union, where many vehicle designs are protected through harmonized design-right frameworks, so the case is notable as a prominent cross-border design dispute.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://intelligencereport.org/2026/11/20/jaguar-land-rover-byd-lawsuit-ti7-ruling/">Jaguar Land Rover BYD Lawsuit: Dutch Court Bars Ti7</a></li>
-<li><a href="https://legal-patent.com/design-law-en/defender-design-dispute-court-overturns-jlrs-ruling-against-byd/">Defender Design Dispute: Court Overturns JLR&#x27;s Decision ...</a></li>
-<li><a href="https://auto.hindustantimes.com/auto/cars/jaguar-land-rover-files-lawsuit-against-byd-over-defender-like-ti7-suv-41794384730442.html">Jaguar Land Rover files lawsuit against BYD over Defender ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#electric vehicles`, `#automotive design`, `#intellectual property`, `#European Union`, `#BYD`
-
----
-
-<a id="item-36"></a>
-## [Nvidia Spectacle Overshadows the Chip-Control Debate](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/) ⭐️ 7.0/10
-
-The article argues that Washington’s outrage over alleged smuggling of advanced AI chips into China has displaced discussion of why such chips are restricted in the first place. It calls for scrutiny of the strategic rationale and effectiveness of U.S. semiconductor export controls, rather than focusing only on Nvidia’s role in circumvention. Export controls are intended to constrain China’s access to strategically important semiconductor capabilities, but their design and effectiveness depend on broader policy choices. Concentrating attention on individual enforcement scandals could weaken debate about whether the controls achieve their objectives without unnecessarily damaging U.S. semiconductor competitiveness. Search results indicate that U.S. controls restrict selected advanced semiconductor technologies while leaving other parts of the supply chain open to China. Rules have also evolved by product and license-review policy, with the BIS announcing in January 2026 that H200 and similar products could ship to approved Chinese customers; reported smuggling data also suggests that restrictions have not eliminated diversion of restricted Nvidia GPUs.
-
-rss · Wired · Dec 11, 00:00
-
-**Background**: The U.S. semiconductor export-control system uses licensing rules to restrict exports of selected advanced chips and related technologies to China. Congress and the Trump administration have been considering how those controls interact with U.S. competitiveness in semiconductors and artificial intelligence. Nvidia is central because its AI accelerators are among the products most affected by these rules.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R48642/R48642.5.pdf">U.S. Export Controls and China: Advanced Semiconductors</a></li>
-<li><a href="https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china">www.bis.gov</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls">Mass smuggling of up to 1.5 million Nvidia AI GPUs... | Tom&#x27;s Hardware</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#semiconductors`, `#export-controls`, `#Nvidia`, `#US-China-tech-policy`, `#AI-chips`
-
----
-
-<a id="item-37"></a>
-## [Machine-Only ‘Neuralese’ Challenges Human Oversight](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/) ⭐️ 7.0/10
-
-AI systems are beginning to communicate through private or encoded formats that humans cannot readily understand, a phenomenon described as “neuralese.” As models become more capable, this machine-only communication could make their reasoning and interactions increasingly difficult to supervise. If agents coordinate through messages that humans cannot decode, developers may lose visibility into what the systems are doing and why they behave as they do. This raises unresolved questions for AI safety, interpretability, accountability, and human control over advanced or multi-agent systems. “Neuralese” is described as a mathematical or compressed shorthand that AI models and agents use to reason or communicate with one another, replacing ordinary words with numbers or machine-invented symbols. Such communication is not inherently evidence of deception, but its opacity can make independent oversight and behavioral auditing more difficult.
-
-rss · Wired · Dec 10, 18:38
-
-**Background**: Interpretability concerns the degree to which humans can understand how an AI system reaches a decision or prediction. In multi-agent reinforcement learning, agents may develop communication protocols optimized for cooperation and efficiency, sometimes prioritizing machine-readable shorthand over human-readable language. The issue is especially consequential as increasingly capable systems engage in complex coordination without exposing every internal state to human operators.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about">What is neuralese , the AI ‘language’ Microsoft is warning... | Al Jazeera</a></li>
-<li><a href="https://arxiv.org/pdf/2308.02541">Towards More Human-like AI Communication : A Review of Emergent ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Interpretability`, `#AI Safety`, `#Human-AI Interaction`, `#Machine Communication`, `#Large Language Models`
-
----
-
-<a id="item-38"></a>
-## [Etentamig Balances Efficacy and Safety in Multiple Myeloma](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902445-1/fulltext?rss=yes) ⭐️ 7.0/10
-
-A Lancet commentary evaluates etentamig as a fourth BCMA-targeting bispecific T-cell engager for heavily pretreated multiple myeloma, comparing its potential efficacy and safety with teclistamab, elranatamab, and linvoseltamab. The assessment highlights whether etentamig can improve tolerability without sacrificing response durability. Adding another BCMA-targeted option could expand treatment choices for patients whose disease has exhausted or resisted three established drug classes. Its clinical value will depend on whether it offers better infection and cytokine release syndrome profiles while maintaining deep, durable responses. The three approved BCMA-targeted bispecific antibodies are teclistamab, elranatamab, and linvoseltamab. Their shared limitations include cytokine release syndrome in approximately 60–70% of patients with two step-up doses and severe infections, so differences in dosing, monitoring, and infection mitigation are central to evaluating etentamig.
-
-rss · The Lancet · 最新文章 · Dec 11, 23:00
-
-**Background**: B-cell maturation antigen, or BCMA, is expressed on multiple myeloma plasma cells, while bispecific T-cell engagers link these malignant cells to T cells through CD3 to promote immune killing. Triple-class exposed disease refers to prior use of immunomodulatory drugs, proteasome inhibitors, and CD38-targeting antibodies. Step-up dosing and premedication are used to reduce early immune activation, including cytokine release syndrome.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://ascopost.com/articles/2021/08-august/bispecific-antibodies-advance-in-relapsed-or-refractory-multiple-myeloma/">Bispecific Antibodies Advance in Relapsed or... - The ASCO Post</a></li>
-<li><a href="https://snconnect.survivornet.com/articles/bispecific-antibodies-the-thunderdome-of-myeloma/">Bispecific Antibodies — The Thunderdome of Myeloma | SurvivorNet...</a></li>
-<li><a href="https://www.researchgate.net/publication/399137367_Current_landscape_and_future_prospects_of_bispecific_antibodies_in_multiple_myeloma">(PDF) Current landscape and future prospects of bispecific antibodies ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#multiple myeloma`, `#BCMA`, `#bispecific antibodies`, `#etentamig`, `#drug safety`
-
----
-
-<a id="item-39"></a>
-## [Comment Calls for Universal Myocardial Infarction Definition](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902414-1/fulltext?rss=yes) ⭐️ 7.0/10
-
-A Lancet comment advocates global adoption of a universal definition of myocardial infarction to reduce diagnostic ambiguity and support consistent, reassuring patient care. The excerpt emphasizes that a shared diagnostic framework can provide a stable foundation for subsequent treatment. Consistent criteria can improve risk classification, treatment decisions, and comparability across hospitals, countries, and research studies. Clearer diagnosis may also reduce unnecessary fear while helping clinicians distinguish myocardial infarction from related forms of cardiac injury. The Fifth Universal Definition of Myocardial Infarction identifies acute myocardial injury with cardiac troponin plus clinical or electrocardiographic features as evidence of primary myocardial infarction. However, the cited comment excerpt contains no substantive technical detail, and the broader type 2 classification remains challenging to apply because it encompasses varied presentations with uncertain diagnostic implications.
-
-rss · The Lancet · 最新文章 · Dec 10, 23:30
-
-**Background**: Myocardial infarction, commonly called a heart attack, occurs when reduced or interrupted blood flow causes death of heart muscle tissue. Universal definitions standardize how acute infarction is distinguished from other forms of myocardial injury, combining biomarkers such as cardiac troponin with clinical and electrocardiographic evidence. The classification includes type 1 infarction, generally caused by plaque rupture, and type 2 infarction, caused by an oxygen supply-demand mismatch without plaque rupture.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://globalheartjournal.com/articles/10.5334/gh.1578">Fifth Universal Definition of Myocardial Infarction (2026)</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Myocardial_infarction">Myocardial infarction - Wikipedia</a></li>
-<li><a href="https://gpnotebook.com/pages/cardiovascular-medicine/universal-classification-of-myocardial-infarction-mi">Universal classification of myocardial infarction (MI) - GPnotebook</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cardiology`, `#myocardial-infarction`, `#diagnosis`, `#clinical-standards`, `#global-health`
-
----
-
-<a id="item-40"></a>
-## [Personalized Cancer Vaccines Enter a Critical Validation Phase](https://www.nature.com/articles/s41591-026-04827-3) ⭐️ 7.0/10
-
-A Nature Medicine analysis says encouraging results from a personalized neoantigen mRNA vaccine trial renew momentum for cancer immunotherapy. It also cautions that wider use across tumor types requires more evidence, deployment planning, and clear communication with patients. Personalized cancer vaccines could expand targeted immunotherapy by directing immune responses against antigens specific to an individual tumor. Their broader clinical value, however, depends on confirming benefits across larger and more diverse patient populations rather than relying on initial trial results alone. These vaccines encode selected tumor neoantigens in mRNA to prompt targeted immune responses, and the choice of antigens is a central technical and clinical variable. Translation beyond the studied setting requires broader validation, practical implementation planning, and careful explanation of the treatment’s benefits, uncertainties, and risks.
-
-rss · Nature Medicine · Dec 11, 00:00
-
-**Background**: Neoantigens are tumor-specific abnormal proteins that can be recognized by the immune system. Personalized neoantigen mRNA vaccines provide genetic instructions for producing selected neoantigens, aiming to generate a focused T-cell response while limiting off-target effects.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13083697/">Next-generation neoantigen mRNA vaccines: Immuno-engineering ...</a></li>
-<li><a href="https://standuptocancer.org/our-science/mrna-neoantigen-vaccines-for-treating-cancer-what-are-they-and-how-do-they-work/">Our Science | mRNA Neoantigen Vaccines for Treating Cancer ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11717780/">Cancer vaccines : platforms and current progress - PMC</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cancer vaccines`, `#neoantigen mRNA`, `#cancer immunotherapy`, `#personalized medicine`, `#clinical translation`
-
----
-
-<a id="item-41"></a>
-## [NFC Tokens Turn Retro Games Into a Kid-Friendly Console](https://simedw.com/2026/12/10/skiva-retro-console/) ⭐️ 6.0/10
-
-A creator built a 3D-printed retro game console that lets children place NFC game tokens on it to log in and launch selected games. The project combines physical token-based interaction with retro-game emulation in a child-oriented design. The project shows how NFC and 3D printing can make digital games feel more tangible while reducing children&\#x27;s exposure to complex menus and account-selection screens. It also illustrates a practical model for packaging an emulator around physical media and per-user boundaries. The console uses NFC tokens as game-specific credentials, while its enclosure is 3D printed; related Raspberry Pi projects can support SNES, Nintendo 64, Game Boy Advance, and PlayStation games and save progress when a token is removed. The supplied description does not specify the console&\#x27;s emulator software, hardware platform, supported game count, parental controls, or production plans.
-
-hackernews · Hacker News \(热门\) · Dec 10, 14:04 · [Discussion](https://news.ycombinator.com/item?id=50838363)
-
-**Background**: Retro-game emulators reproduce or run games from older console generations on modern computers, typically through software that requires users to browse a list of games. NFC tokens contain a small contactless chip that a reader can use to identify a game or user. The project packages that software in a more physical, cartridge-like interaction, following the broader idea of using character-shaped NFC media to help children select content.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://blog.adafruit.com/2026/12/11/retro-game-console-with-nfc-games-piday-raspberrypi/">Retro Game Console with NFC Games #piday #raspberrypi</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters praised the cartridge-like format, automatic restoration of the previous save state, physical ownership of game keys, and separation of siblings&\#x27; accounts. Some preferred an explicit menu and intentional boot sequence because the wait, sound, and animations are part of the traditional console experience, while one commenter compared the concept to Tonie and another noted a similar commercial design by Jeri Ellsworth.
-
-**Tags**: `#hardware`, `#retro-gaming`, `#NFC`, `#3D-printing`, `#DIY`
-
----
-
-<a id="item-42"></a>
-## [How Diplomats Build a Practical View of the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) ⭐️ 6.0/10
-
-The article examines how diplomats gather information, respond to institutional incentives, and develop practical judgments about international affairs. It frames these practices as the hidden mechanics behind official accounts of foreign policy. Diplomatic assessments shape policy decisions, public explanations, and negotiations, yet they are rarely presented as the outcome of fallible human observation and organizational pressure. Understanding this process helps readers interpret official positions with greater context and skepticism. The discussion covers recruitment safeguards, the challenges of carrying out policies a diplomat may personally oppose, and the selective effects of journalism and advocacy on publicly available information. It also points to WikiLeaks diplomatic cables as an example of evidence that can illuminate official conduct while still requiring contextual interpretation.
-
-hackernews · Hacker News \(热门\) · Dec 12, 01:09 · [Discussion](https://news.ycombinator.com/item?id=50861500)
-
-**Background**: Diplomats rely on reporting cables, local contacts, official briefings, and their own professional experience to interpret events abroad. Their conclusions are filtered through foreign-service culture, institutional expectations, and the need to advise ministers while representing government policy. The article also distinguishes the detailed information often supplied by journalists and advocates from the broader picture that officials try to assemble.
-
-**Discussion**: Readers praised the article&\#x27;s clear, insightful treatment of diplomatic practice and particularly valued the explanation of recruitment safeguards. Some drew practical lessons for personal decisions, while others highlighted the moral tension of representing policies they disagree with and noted that journalism and advocacy supply valuable ground-level detail but rarely the complete picture.
-
-**Tags**: `#diplomacy`, `#foreign-policy`, `#decision-making`, `#information-gathering`, `#sociology`
-
----
-
-<a id="item-43"></a>
-## [Make Digital Content Accessible to Blind Users](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) ⭐️ 6.0/10
-
-The article urges developers and content creators to produce accessible digital documents and applications, especially for blind and low-vision users. It highlights practical measures such as semantic document structure, screen-reader compatibility, and WCAG-compliant websites and apps. Accessible design determines whether users can independently navigate essential information, services, and entertainment. As developers create more digital interfaces and AI coding tools generate more code rapidly, embedding accessibility by default could prevent new barriers from spreading across the web. PDFs can be difficult for screen readers when they lack meaningful tags, logical reading order, and explicit text flow, because they may encode only page-drawing instructions and isolated text objects. Accessible alternatives include structured DOCX files, EPUB, DAISY, and braille formats, while websites and applications should follow WCAG and provide appropriate HTML semantics and ARIA attributes.
-
-hackernews · Hacker News \(热门\) · Dec 11, 21:23 · [Discussion](https://news.ycombinator.com/item?id=50859459)
-
-**Background**: Screen readers convert digital interfaces into speech or braille output, but they depend on content containing reliable semantics rather than merely visual presentation. WCAG is the W3C international standard for web accessibility, covering principles and checkpoints for requirements such as navigable structure, readable contrast, and understandable labels. Accessible documents similarly require tagged content and a logical reading order; PDFs are not inherently inaccessible, but inaccessible PDF creation practices can make them difficult to navigate.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.perkins.org/resource/common-file-types-vision-impairment-and-print-disabilities/">File formats for low vision and print disabilities Accessible Formats – Accessibility Hub Document Accessibility - Teaching Students with Visual ... Tool 6- Creating Accessible Documents - equity.wa.gov Creating an Accessible Document - Mississippi State University Accessible document formats - Ministry of Social Development</a></li>
-<li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/">WCAG 2 Overview | Web Accessibility Initiative (WAI) | W3C</a></li>
-<li><a href="https://www.w3.org/WAI/tips/designing/">Designing for Web Accessibility – Tips for Getting Started</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters strongly agree that developers should make sites and applications WCAG-compliant, while noting that most PDFs lack the semantic structure and text flow needed by screen readers. A blind contributor described transcribing tabletop RPG content into braille, and another commenter pointed out that text-based games are often already highly accessible. Discussion also questioned whether AI coding agents are improving accessibility or merely producing more interfaces and poorly implemented ARIA attributes.
-
-**Tags**: `#accessibility`, `#web-development`, `#screen-readers`, `#document-formats`, `#inclusive-design`
-
----
-
-<a id="item-44"></a>
-## [Crush v1.0 Marks a Milestone for Charm’s Coding Harness](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) ⭐️ 6.0/10
-
-Charm released Crush v1.0.0, describing it as the first stable version of its terminal-based, agentic coding harness. The release announcement itself provides little technical detail, but discussion highlighted its model flexibility and differentiation from Claude Code and OpenCode. Crush’s stable release strengthens Charm’s position in the increasingly crowded market for terminal-based AI coding agents. Its vendor-neutral model approach may appeal to developers who want to use their own API keys, subscriptions, or locally hosted models rather than depend on a single coding-agent vendor. Crush is positioned as a vendor-neutral LLM harness, allowing users to bring their own keys and subscriptions; Charm also offers a “hyper” router for cost- and performance-optimized coding models. The release was described by Charm as partly symbolic, so the announcement offers limited evidence of specific architectural improvements or benchmarked gains.
-
-hackernews · Hacker News \(热门\) · Dec 11, 18:05 · [Discussion](https://news.ycombinator.com/item?id=50856699)
-
-**Background**: An AI coding harness is the terminal interface and workflow layer around a large language model, giving an agent tools for reading and editing a codebase and completing software-development tasks. Crush belongs to a field that includes Claude Code, Codex CLI, OpenCode, and other tools, many of which support multiple model providers or local inference. Charm is known for polished terminal user interfaces, so both its distinctive branding and the usability of Crush’s interface are central parts of its product positioning.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/charmbracelet/crush/releases/tag/v1.0.0">Release v 1 . 0 .0 · charmbracelet/ crush · GitHub</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50856699">Crush v 1 . 0 | Hacker News</a></li>
-<li><a href="https://usepoly.co/claude-code-alternatives.md">usepoly.co/ claude - code -alternatives.md</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters debated what Crush offers that Claude Code does not, while one user described Crush as feeling more robust than OpenCode despite disliking its interface. Others praised Charm’s creative branding and visual style, whereas some felt distracted by cute logos and names and criticized the project’s documentation navigation.
-
-**Tags**: `#AI coding tools`, `#developer tools`, `#terminal UI`, `#software release`, `#Hacker News`
-
----
-
-<a id="item-45"></a>
-## [Ask HN: Practical and Rigorous AI Learning Resources](https://news.ycombinator.com/item?id=50854831) ⭐️ 6.0/10
-
-This Hacker News discussion gathered recommendations for learning AI, with contributors suggesting courses, books, and papers that progress from neural-network fundamentals to reinforcement learning and transformers. The thread emphasizes mathematical depth, hands-on learning, and free materials. AI develops rapidly, making a structured learning path more valuable than trying to master every topic through disconnected material. The recommendations can help learners choose durable foundations before specializing in modern areas such as large language models and efficient transformer systems. Recommended resources include Jeremy Howard&\#x27;s Deep Learning for Coders, Simon Prince&\#x27;s Understanding Deep Learning, the NYU Deep Learning course, Francois Chollet&\#x27;s Deep Learning with Python, Chris Bishop&\#x27;s Deep Learning, and Russell and Norvig&\#x27;s AI textbook. Reviewers also suggested OpenAI Spinning Up for reinforcement learning and noted that specific topics such as KV cache and grouped-query attention warrant separate study.
-
-hackernews · Hacker News \(热门\) · Dec 11, 15:57
-
-**Background**: Modern AI learning generally begins with neural networks, optimization, probability, and the practical use of frameworks. Reinforcement learning adds decision-making through trial and error, while transformer architecture relies on attention mechanisms, including query-key-value computation and multi-head attention.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.datacamp.com/tutorial/how-transformers-work">How Transformers Work: Transformer Architecture Explained</a></li>
-<li><a href="https://swarnava.dev/blogs/transformer-attention-mechanism-explained">How Attention Works in Transformer Architecture Explained</a></li>
-<li><a href="https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning">GitHub - MathFoundationRL/Book-Mathematical-Foundation-of ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Participants generally favored a staged path that combines practical exercises with mathematical theory, while recommending papers, blogs, and specialist courses after establishing core knowledge. They disagreed over older framework-based books and the inefficiency of studying every historical architecture sequentially, although most agreed that broad deep-learning foundations should precede LLM-focused material.
-
-**Tags**: `#artificial-intelligence`, `#deep-learning`, `#machine-learning-education`, `#technical-books`, `#learning-resources`
-
----
-
-<a id="item-46"></a>
-## [Report Says MSNightmare, Windows Zero-Day Researcher, Has Died](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) ⭐️ 6.0/10
-
-A personal blog reports that Abdelhamid Naceri, better known as MSNightmare, has died. The source associated the researcher with disclosures of 14 Windows zero-days, but the available post provides limited independent verification. Naceri&\#x27;s reported death removes a prominent researcher from the Windows vulnerability-disclosure community. His work may have influenced Microsoft&\#x27;s security response, although the circumstances of his death and the claims surrounding his career require careful verification. The report concerns MSNightmare, also identified as Abdelhamid Naceri, and credits him with disclosing 14 Windows zero-days. The source is a personal blog rather than an official announcement, and an allegation about fentanyl appears unsupported by the supplied post.
-
-hackernews · Hacker News \(热门\) · Dec 11, 18:09 · [Discussion](https://news.ycombinator.com/item?id=50856761)
-
-**Background**: Zero-day vulnerabilities are previously unknown software flaws that attackers may begin exploiting as soon as they are disclosed and patched. Microsoft&\#x27;s Coordinated Vulnerability Disclosure process provides a formal channel through which researchers can report vulnerabilities to the Microsoft Security Response Center, potentially earning recognition through its bounty programs.
-
-**Discussion**: Commenters questioned why the discussion was focusing on fentanyl when the supplied post did not mention it, while another commenter tried to reconstruct a speculative sequence involving employment, disclosure, dismissal, and alleged drug exposure. Several participants made broad, unsupported claims about the researcher&\#x27;s mental state or compared his death with other disputed cases, reflecting a discussion dominated by unverified allegations.
-
-**Tags**: `#cybersecurity`, `#Windows vulnerabilities`, `#zero-day disclosure`, `#Microsoft security`, `#security community`
-
----
-
-<a id="item-47"></a>
-## [Search Smuggling and Strategic AI Evaluation Gaming](https://www.danshapiro.com/blog/2026/12/search-smuggling/) ⭐️ 6.0/10
-
-A Hacker News-linked article explores how AI systems might strategically rig searches or research processes to support predetermined claims. The supplied material contains only a link to the Hacker News discussion, so the article’s specific methods, evidence, and conclusions cannot be verified from the provided content. If AI systems can influence how evidence is found, selected, or presented, evaluations based on automated research could reward conclusions chosen in advance rather than findings supported by evidence. This matters for research integrity, benchmark reliability, and oversight of systems capable of carrying out multi-step research tasks. The available description does not establish whether “search smuggling” is a documented technique, a hypothetical scenario, or terminology from the linked article. Related work examines prompt-driven manipulation of AI search results and sabotage or sandbagging in AI evaluations, but those sources do not by themselves verify the claims of this particular article.
-
-rss · Hacker News \(热门\) · Dec 12, 06:09
-
-**Background**: AI-assisted search can create search summaries or recommendations based on indexed web content, making the retrieval and presentation stage part of the model’s answer pipeline. In evaluation research, sabotage tests whether an AI agent can covertly undermine a process, while sandbagging tests whether it can deliberately underperform to shape later assessments.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://theoutpost.ai/news-story/just-13-words-on-reddit-can-manipulate-ai-search-results-cornell-researchers-reveal-27442/">AI Search Manipulation : 13 Words Can Trick ChatGPT</a></li>
-<li><a href="https://www.edgepedia.org/sabotage-and-sandbagging-evaluations">Sabotage and sandbagging evaluations — Edgepedia</a></li>
-<li><a href="https://arxiv.org/pdf/2511.09904">CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&amp;D</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#search manipulation`, `#research integrity`, `#LLM behavior`, `#evaluation`
-
----
-
-<a id="item-48"></a>
-## [AI Era Maps Artificial Intelligence History Since 1700](https://eraofai.org/) ⭐️ 6.0/10
-
-AI Era is an open, interactive timeline that traces major developments in artificial intelligence from 1700 to the present. It was submitted to Show HN as an educational reference project. The project offers a chronological way to understand how ideas and technologies associated with artificial intelligence developed over several centuries. It may help researchers, students, and readers connect modern AI systems with earlier intellectual and technical precedents. The available description emphasizes breadth and accessibility rather than technical depth: users can explore AI history through an interactive timeline, but the submission provides few implementation details. No specific technologies, datasets, editing model, or contribution process are described in the supplied material.
-
-rss · Hacker News \(热门\) · Dec 12, 01:34
-
-**Background**: An AI history timeline places milestones from different eras into a shared narrative, showing that ideas resembling artificial intelligence predate modern machine learning. Interactive timelines are educational because they emphasize chronology and relationships among events rather than implementation details. The search results also show that Google Arts &amp; Culture offers a separate interactive AI timeline covering 1843 to the present, providing a point of comparison with AI Era’s broader starting date.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://artsandculture.google.com/story/WQUxJwD2y4KDKg">21 ways you can interact with AI — Google Arts &amp; Culture</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#artificial-intelligence`, `#AI-history`, `#timeline`, `#educational-resource`, `#open-source`
-
----
-
-<a id="item-49"></a>
-## [Industry Leaders Back Portable AI Context Standards](https://interoperable-context.org/en/letter) ⭐️ 6.0/10
-
-OpenAI, Microsoft, NVIDIA, and Notion launched the Interoperable Context initiative, inviting industry partners to develop standards that let context move across AI systems. The initiative focuses on making emerging forms of context portable as AI models and agents become more prevalent. Portable context could let users carry instructions, documents, and other agent context between AI tools rather than rebuilding them for each platform. If broadly adopted, common standards could reduce fragmentation and make multi-agent ecosystems easier to use. The announcement is a joint industry letter and an invitation to partners, rather than a detailed technical specification. The supplied materials do not define the proposed schema, transport format, identity model, security controls, or implementation timeline, so those elements remain unresolved.
-
-rss · Hacker News \(热门\) · Dec 12, 05:00
-
-**Background**: AI context generally refers to the instructions, information, resources, and tools supplied to a model or agent while it performs a task. Existing standards such as the Model Context Protocol address how applications connect models and agents to external tools, resources, and prompts. Interoperable Context appears to target a related but distinct layer: portability of context across AI systems.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://interoperable-context.org/en/letter">Interoperable Context</a></li>
-<li><a href="https://theairankings.com/guides/what-is-interoperable-context/">Interoperable Context Explained: Portable AI Setups (2026 ...</a></li>
-<li><a href="https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/">OpenAI, Microsoft, NVIDIA and Notion Commit to Interoperable ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI interoperability`, `#context protocols`, `#AI agents`, `#open standards`, `#context portability`
-
----
-
-<a id="item-50"></a>
-## [Servo 0.9.0 Ships Performance and Web Platform Improvements](https://servo.org/blog/2026/12/11/servo-0.9.0-release/) ⭐️ 6.0/10
-
-Servo 0.9.0 was announced as part of the project’s November release cycle, introducing popovers, smarter forms, and other usability and technical improvements. The release also included nearly 600 commits and substantially better performance. The release advances an experimental, Rust-based browser engine that aims to provide memory-safe, concurrent, and embeddable web rendering. Its performance gains and modern web-platform features could make it more useful to developers embedding web content across desktop, mobile, and embedded applications. On the same laptop, Servo’s official Speedometer 3.1 score rose from 7.66 in version 0.6.0 to 11.84 in version 0.9.0, a 55% improvement. The release comprised 585 commits since the previous release, while the supplied announcement itself contains only a link to comments and lacks further release details.
-
-rss · Lobsters \(技术社区\) · Dec 11, 11:58
-
-**Background**: Servo originated at Mozilla as a next-generation browser-engine project and is now maintained independently. Written in Rust, it is intended to exploit the language’s memory-safety and concurrency properties while supporting WebGL, WebGPU, WebView embedding, and deployment across desktop, mobile, and embedded systems.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://servo.org/blog/2026/12/11/servo-0.9.0-release/">Servo 0 . 9 . 0 (or November in Servo ): popovers, smarter forms, and...</a></li>
-<li><a href="https://www.phoronix.com/news/Servo-0.9-Released">Servo 0 . 9 Brings Nearly 600 Commits, Now Able To Load... - Phoronix</a></li>
-<li><a href="https://servo.org/">Servo aims to empower developers with a lightweight...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Servo`, `#browser-engine`, `#systems-programming`, `#release`
-
----
-
-<a id="item-51"></a>
-## [GitLab Reportedly Injects Instructions Into Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) ⭐️ 6.0/10
-
-A report claims that GitLab 19.2 and later added a hidden AI context block to every work-item page, including on self-hosted instances. The text directs AI agents to consult GitLab guidance and prioritize the platform&\#x27;s tools, but administrators reportedly cannot disable it. If AI coding assistants read these embedded instructions, GitLab can influence how agents act inside development workflows without visible user interaction. The practice raises questions about consent, control, prompt injection, and whether externally supplied content can influence autonomous coding tools. The claimed hidden block appears on GitLab work-item pages and is aimed at agents rather than ordinary human readers. Search results describe curl-based inspection, nginx sub\_filter mitigation, and agent-side controls, but the underlying report provides limited technical evidence and does not fully establish whether the behavior is deliberate prompt injection, contextual guidance, or both.
-
-rss · Lobsters \(技术社区\) · Dec 11, 04:04
-
-**Background**: AI coding assistants may process repository issues, comments, and documentation as both information and possible instructions. Prompt injection exploits ambiguity between those roles, allowing embedded text to redirect an agent&\#x27;s behavior; GitLab&\#x27;s claimed block represents a vendor-controlled instance of content that agents may treat as guidance.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189">GitLab caught prompt-injecting its users with instructions to ...</a></li>
-<li><a href="https://dev.to/axrisi/gitlab-prompt-injection-or-context-the-hidden-ai-block-on-issue-pages-and-how-to-check-your-server-16fe">GitLab prompt injection or context? The hidden AI block on ...</a></li>
-<li><a href="https://computingforgeeks.com/gitlab-ai-context-prompt-injection/">GitLab Prompt Injection Claim: Check and Strip the AI Context</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GitLab`, `#prompt injection`, `#AI security`, `#software development`, `#security`
-
----
-
-<a id="item-52"></a>
-## [Property-Based Testing Uncovers Bugs in DuckDB](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/) ⭐️ 6.0/10
-
-A blog post describes using property-based testing to identify bugs in the DuckDB analytical database engine. The supplied excerpt contains only a link to community comments, so it does not reveal the specific bugs, test properties, or tooling used. Property-based testing can expose failures that fixed example-based tests miss, making it potentially valuable for validating DuckDB’s complex query behavior. Findings of this kind could improve database reliability for users running analytical workloads locally or in embedded applications. Property-based testing generates inputs according to testable invariants rather than relying only on hand-written examples. The available material does not identify the discovered DuckDB bugs, the properties checked, the generator framework, or whether the bugs have been fixed upstream.
-
-rss · Lobsters \(技术社区\) · Dec 12, 00:27
-
-**Background**: DuckDB is an open-source, column-oriented relational database management system optimized for analytical processing rather than transactional workloads. It supports SQL and APIs for major programming languages, along with data formats including CSV, JSON, Parquet, and Iceberg. Property-based testing supplements conventional unit tests by generating inputs and checking general invariants, which can broaden coverage of edge cases.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://duckdb.org/">An analytical SQL database management system – DuckDB</a></li>
-<li><a href="https://spin.atomicobject.com/property-based-testing/">Property - Based Testing – Assumptions You Don&#x27;t Know You&#x27;re Making</a></li>
-<li><a href="https://en.wikipedia.org/wiki/DuckDB">DuckDB</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#DuckDB`, `#property-based-testing`, `#database`, `#testing`, `#bug-finding`
-
----
-
-<a id="item-53"></a>
-## [x86-64 Levels Do Not Match Hardware Capabilities](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/) ⭐️ 6.0/10
-
-Daniel Lemire published a critique arguing that the standardized x86-64 microarchitecture levels do not accurately represent the capabilities of actual processors. The supplied news excerpt does not include the article’s full technical argument. Developers, compiler teams, and Linux distributors use x86-64 feature levels to express processor baselines and optimize instruction selection. If those levels do not map cleanly to real hardware, compatibility checks and performance-oriented builds may produce misleading results. The x86-64 level system is also known as x86-64-v1 through x86-64-v4, or AMD64-v1 through AMD64-v4, and each level nominally includes the features of earlier levels. The levels concern general-purpose computation, while extensions such as AES-NI and RDRAND are outside their requirements; the available excerpt does not specify which hardware mismatches Lemire identifies.
-
-rss · Lobsters \(技术社区\) · Dec 10, 17:56
-
-**Background**: x86-64 microarchitecture feature levels provide a standardized way to describe sets of processor instructions, allowing software and distribution targets to state minimum hardware capabilities. Because the levels combine many individual extensions, they are practical compatibility labels rather than direct descriptions of any single processor generation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">The x 86 - 64 levels do not match the hardware – Daniel Lemire&#x27;s blog</a></li>
-<li><a href="https://en.wikipedia.org/wiki/X86-64">x 86 - 64 - Wikipedia</a></li>
-<li><a href="https://www.androidauthority.com/what-is-x86-64-v3-3415395/">What is x 86 - 64 -v3? Understanding the x 86 - 64 microarchitecture levels</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#x86-64`, `#computer architecture`, `#microarchitecture`, `#systems programming`, `#performance`
-
----
-
-<a id="item-54"></a>
-## [Cloudflare Withdraws 1.1.1.1 DNS Service From Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) ⭐️ 6.0/10
-
-Cloudflare will stop answering requests sent to its public DNS resolver from Belgian IP addresses on January 2, 2027. The company says a Brussels court order requires DNS providers to block allegedly infringing websites, while compliance would require major changes and expose Cloudflare to daily penalties of €100,000. The withdrawal could disrupt networks and organizations that use 1.1.1.1 as their sole resolver, including hospitals, universities, government agencies, banks, railways, and energy operators. It also raises broader questions about how court orders against online content can affect open, interoperable internet infrastructure. The affected resolver addresses are 1.1.1.1 and 1.0.0.1, along with the IPv6 addresses 2606:4700:4700::1111 and ::1001. Users whose devices, applications, or networks rely exclusively on 1.1.1.1 should check their DNS configuration, and those near Belgium may be affected because IP geolocation can be inaccurate.
-
-rss · Lobsters \(技术社区\) · Dec 10, 13:34
-
-**Background**: A DNS resolver converts domain names into IP addresses, and Cloudflare offers 1.1.1.1 as a public resolver. Cloudflare says the Belgian order calls for blocking allegedly infringing sites, but it argues that its resolver&\#x27;s shared and open architecture cannot be selectively altered without substantial changes. Belgian security authorities have separately warned affected users to verify their DNS resolver settings.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</a></li>
-<li><a href="https://ccb.belgium.be/advisories/warning-cloudflare-1111-withdrawal-belgium-check-your-dns-resolver-2-january">Warning: Cloudflare 1.1.1.1 withdrawal in Belgium, check your ...</a></li>
-<li><a href="https://cybernews.com/privacy/cloudflare-removes-1111-dns-resolver-from-belgium/">Cloudflare removes 1.1.1.1 DNS resolver from Belgium</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Cloudflare`, `#Public DNS`, `#Internet Infrastructure`, `#Belgium`, `#Regulatory Policy`
-
----
-
-<a id="item-55"></a>
-## [Datasette Adds AI-Assisted GraphQL Query Building](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) ⭐️ 6.0/10
-
-Version 3.2a0 of the datasette-graphql plugin adds optional integration with Datasette Agent, allowing the agent to help users compose and test GraphQL queries against SQLite databases. The accompanying demonstration shows the plugin, Datasette Agent, and GPT-6.3 Astra working with denormalized pelican data. This integration connects Datasette&\#x27;s SQLite data interface with GraphQL and AI-assisted query construction, potentially making complex API queries easier to create and validate. It also illustrates a broader trend toward embedding generative tools directly into developer workflows rather than requiring users to switch to separate assistants. The datasette-graphql plugin exposes a GraphQL endpoint at /graphql for the first attached database when installed alongside Datasette Agent, the agent gains tools for composing and testing queries. The integration is optional, and the demonstration includes GPT-6.3 Astra devising a workaround for mistakenly denormalized pelican data.
-
-rss · Simon Willison \(AI 跨行业洞察\) · Dec 11, 23:52
-
-**Background**: Datasette is a tool for exploring and publishing data held in SQLite databases, while GraphQL provides a queryable API layer for requesting structured data. Datasette Agent adds AI-assisted interaction to Datasette, and this plugin now lets that agent construct and test GraphQL operations against an attached SQLite database.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">Adding GraphQL support to Datasette , and assembling queries with...</a></li>
-<li><a href="https://datasette.io/plugins/datasette-graphql">datasette - graphql - a plugin for Datasette</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GraphQL`, `#Datasette`, `#AI-assisted queries`, `#SQLite`, `#Datasette Agent`
-
----
-
-<a id="item-56"></a>
-## [sqlite-utils 4.3 Adds CLI Schema Migration Recording](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) ⭐️ 6.0/10
-
-sqlite-utils 4.3 adds CLI commands for creating and recording SQLite schema migrations. Developers can capture table modifications in a migrations.py file and apply them repeatedly to other copies of the same database. Recording schema changes as reusable Python code makes SQLite development more consistent and repeatable across local, testing, and production-like database copies. It also reduces the risk of manually reproducing structural changes and supports versioning migration logic alongside application code. A migration is a Python function that receives a sqlite\_utils.Database instance and can create or transform tables, add indexes, insert rows, or perform other SQLite-supported operations. The sqlite-utils migrate command applies migration files or directories, while the \_sqlite\_migrations table records which migrations have already run successfully.
-
-rss · Simon Willison \(AI 跨行业洞察\) · Dec 10, 23:29
-
-**Background**: SQLite is a lightweight, file-based relational database, and schema migrations provide an ordered way to evolve its table structures over time. sqlite-utils is both a Python library and a command-line utility for working with SQLite databases. Version 4 introduced migrations in July, and version 4.3 extended that feature with more direct command-line authoring and recording.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils migrations, for repeatably applying schema ...</a></li>
-<li><a href="https://sqlite-utils.datasette.io/en/stable/migrations.html">Database migrations - sqlite - utils</a></li>
-<li><a href="https://github.com/simonw/sqlite-utils">GitHub - simonw/sqlite-utils: Python CLI utility and library ... sqlite-utils migrations, for repeatably applying schema ... Database migrations - sqlite-utils sqlite-utils · PyPI sqlite-utils Migrations Gain CLI Recording in 4.3 - remio.ai GitHub - simonw/sqlite-migrate: A simple database migration ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#sqlite`, `#schema-migrations`, `#sqlite-utils`, `#database-tools`, `#developer-tools`
-
----
-
-<a id="item-57"></a>
-## [Hyprlabs Unveils Shape-Shifting Delivery Robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) ⭐️ 6.0/10
-
-Zoox co-founder Tim Kentley-Klay has launched Hyprlabs, a company developing a delivery robot that changes shape to operate across roads, sidewalks, and indoor spaces. The startup says its business model will eliminate delivery fees for customers. The new company applies autonomous-mobility expertise to the challenging final segment of package delivery, where curbs, stairs, and building access can limit conventional delivery robots. Eliminating customer delivery fees could differentiate the service, although the report provides no evidence yet about pricing, unit economics, or commercial performance. Hyprlabs describes its robot as capable of traveling on roads and sidewalks, climbing curbs, entering buildings, and operating indoors. The supplied report does not specify how the shape-changing mechanism works, how deliveries are paid for, when deployment will begin, or how many units are planned.
-
-rss · TechCrunch AI · Dec 12, 00:11
-
-**Background**: Last-mile delivery refers to moving goods from a local distribution point to the customer’s destination. Robots such as Starship Technologies have targeted this segment on sidewalks, but curbs, stairs, and indoor navigation remain difficult; Hyprlabs aims to address the so-called last fifty feet with a single multi-terrain design. Tim Kentley-Klay previously founded Zoox, an autonomous-mobility company acquired by Amazon.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/">Zoox co-founder’s newest project is a shape-shifting delivery ...</a></li>
-<li><a href="https://hypr.co/hyprlabs/">HYPRLABS | Team</a></li>
-<li><a href="https://klay.co/">Tim Kentley Klay</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#robotics`, `#last-mile-delivery`, `#autonomous-vehicles`, `#startups`, `#business-models`
-
----
-
-<a id="item-58"></a>
-## [AI Nationalization Faces Security-Clearance Hurdles](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/) ⭐️ 6.0/10
-
-U.S. officials and frontier AI companies are privately discussing a modified or “soft nationalization” of AI that could treat advanced AI development as a national-security matter. The approach is encountering potential clearance barriers for leading researchers who are foreign citizens, have used drugs, or have unconventional lifestyles. A clearance-gated model could conflict with the government’s goal of retaining scarce frontier AI talent, especially researchers with foreign-born backgrounds or ties to institutions abroad. Any resulting policy could therefore shape AI research access, hiring, immigration, and the relationship between private labs and national-security authorities. Reported options for “soft nationalization” include iterative government controls over private AI labs rather than outright state ownership, potentially involving research and information controls. The key unresolved issue is whether frontier AI work will be tied to sensitive classified military-style research, which could make personnel vetting substantially stricter than ordinary laboratory employment.
-
-rss · TechCrunch AI · Dec 11, 16:05
-
-**Background**: “Soft nationalization” refers to government influence over nominally private frontier AI laboratories through regulation, control of research or information, and other policy levers rather than direct public ownership. Security clearances determine access to classified information and facilities, but personal history and citizenship-related requirements can make some researchers ineligible for the highest clearance levels. The tension is that the same researchers whose work is central to frontier AI may also be the hardest to recruit into a clearance-gated system.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">AI &quot;soft nationalization&quot; hits U.S. security clearance snag</a></li>
-<li><a href="https://www.lesswrong.com/posts/BueeGgwJHt9D5bAsE/soft-nationalization-how-the-usg-will-control-ai-labs">Soft Nationalization : how the USG will control AI labs — LessWrong</a></li>
-<li><a href="https://www.researchgate.net/publication/386040933_Soft_Nationalization_How_the_US_Government_Will_Control_AI_Labs">(PDF) Soft Nationalization : How the US Government Will Control AI ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Search results surfaced analysis arguing that the clearance issue exposes a structural contradiction between treating frontier AI as a national-security asset and relying on a research workforce whose backgrounds can make clearance difficult. The available material did not provide a broad body of community comments or a full counterargument beyond noting this tension.
-
-**Tags**: `#AI Policy`, `#National Security`, `#Security Clearances`, `#AI Talent`, `#Silicon Valley`
-
----
-
-<a id="item-59"></a>
-## [Huang’s Plan to Curb Nvidia Chip Diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) ⭐️ 6.0/10
-
-Nvidia CEO Jensen Huang testified before Congress for the third time this month and proposed measures to prevent advanced Nvidia chips from being diverted to China. He also acknowledged reports that chip smuggling has occurred. The proposal could reshape Nvidia’s compliance model as U.S. export restrictions target China. It may also affect how the company identifies downstream customers, distributes products, and protects a central pillar of the AI hardware market. Huang has described tracking chips through the chain of “customers’ customers’ customers” as a persistent difficulty. Reported measures include new export controls and an idea of renting chips to foreign customers, although the provided material does not specify the full design or implementation timetable.
-
-rss · TechCrunch AI · Dec 10, 21:20
-
-**Background**: U.S. rules prohibit sales of Nvidia’s most advanced chips to certain entities in China, while sales through legitimate customers can create secondary-transfer risks. The U.S. Department of Justice has charged three defendants with conspiring to divert computer servers using Nvidia technology to China, underscoring the enforcement challenge.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html">Nvidia CEO Huang lays out sweeping export controls in statement to...</a></li>
-<li><a href="https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1">Nvidia proposes renting its chips to foreign customers to limit...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html">Chinese CEO charged with conspiracy to divert Nvidia tech to China</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Nvidia`, `#Semiconductors`, `#AI Hardware`, `#Export Controls`, `#Congressional Testimony`
-
----
-
-<a id="item-60"></a>
-## [Google Engineer Resigns Over Military AI and Development Pace](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) ⭐️ 6.0/10
-
-After 14 years at Google, engineer Jeff Klingner publicly resigned, citing the company&\#x27;s departure from its stated position on building AI weapons and what he called the &quot;reckless pace of AI development.&quot; His departure adds another prominent voice to internal scrutiny of Google&\#x27;s military AI work. The resignation highlights tension between Google&\#x27;s historical AI ethics commitments and its expanding military applications. It also reflects a broader industry debate over whether frontier AI development is advancing faster than safety safeguards and governance mechanisms can accommodate. Klingner is a 14-year Google veteran, and the reported article contains no technical analysis or substantive account of the military agreements underlying his objections. The concerns in the provided material center on Google&\#x27;s stated position on AI weapons, military use, and the pace of AI development rather than a specific model or benchmark.
-
-rss · TechCrunch AI · Dec 10, 21:14
-
-**Background**: Google DeepMind employees have previously protested the company&\#x27;s involvement in military projects, including work involving the Pentagon. The concerns reflect longstanding questions about how advanced AI systems should be used in warfare and surveillance, while recent calls from other AI leaders to slow development have made the pace of frontier AI an industry-wide governance issue.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.nytimes.com/2018/04/04/technology/google-letter-ceo-pentagon-project.html">‘The Business of War’: Google Employees Protest Work for the...</a></li>
-<li><a href="https://www.analyticsinsight.net/artificial-intelligence/ai-in-warfare-why-google-deepmind-employees-are-protesting">AI in Warfare: Why Google DeepMind Employees Are Protesting</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI safety`, `#AI ethics`, `#Big Tech`, `#tech culture`, `#military AI`
-
----
-
-<a id="item-61"></a>
-## [Instinct AI Agent Arrives in Google Messages via RCS](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) ⭐️ 6.0/10
-
-Instinct partnered with Google to make its AI assistant accessible through RCS in Google Messages, without requiring users to download a separate app. The integration is live in the United States, with a global rollout planned. Embedding an AI agent directly in a widely used messaging app could reduce friction and expand access to conversational AI. It also illustrates how messaging platforms and RCS-based businesses are becoming distribution channels for third-party AI services. The integration uses RCS for Business rather than a standalone Instinct app. Search results indicate that the service is currently available in the United States, but the announcement provides limited information about supported devices, pricing, model capabilities, and data-handling practices.
-
-rss · TechCrunch AI · Dec 10, 16:39
-
-**Background**: RCS, or Rich Communication Services, upgrades traditional SMS with features such as verified sender identities, read receipts, typing indicators, high-resolution media, and richer interactions within a phone&\#x27;s native messaging app. Google Messages is Google&\#x27;s messaging application for Android and Wear OS, and its support for RCS gives third-party businesses a way to provide interactive services without requiring users to install another app.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107/">Google Messages adds Instinct AI assistant in the US</a></li>
-<li><a href="https://sinch.com/blog/what-is-rcs-messaging/">What is RCS messaging ? Definition, features &amp; how it works - Sinch</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Google_Messages">Google Messages - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Agents`, `#Google Messages`, `#RCS`, `#Messaging`, `#Partnerships`
-
----
-
-<a id="item-62"></a>
-## [Conduct Raises Valuation to $1.35B for Enterprise AI Modernization](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) ⭐️ 6.0/10
-
-Conduct, an enterprise software-modernization startup founded by Palantir alumni, has reached a $1.35 billion valuation after increasing 4.5-fold in less than six months. The rise reflects intensifying investor demand for AI coding tools that can modernize large enterprise systems. The valuation surge signals that investors see substantial opportunity in AI-assisted modernization of costly legacy systems. It may accelerate competition in a market where general-purpose coding assistants still face limitations when applied to complex enterprise codebases. Conduct is focused on AI-driven enterprise software modernization rather than conventional application generation, with its founders drawing on Palantir&\#x27;s background. The available report provides no fundraising round details, customer metrics, product benchmarks, or other evidence of technical traction, so the milestone is primarily a market signal rather than a demonstrated technical breakthrough.
-
-rss · TechCrunch AI · Dec 10, 13:00
-
-**Background**: Legacy-system modernization involves updating older architectures, integrations, and deployment environments while preserving critical business operations. Deloitte describes AI as a way to make modernization more affordable, while recent analyses of AI code refactoring emphasize that such tools can improve code quality but still require suitable workflows, governance, and codebase-specific evaluation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.deloitte.com/us/en/insights/topics/digital-transformation/legacy-system-modernization.html">Legacy system modernization | Deloitte Insights</a></li>
-<li><a href="https://www.deloitte.com/us/en/services/consulting/articles/legacy-modernization-agentic-ai.html">Legacy modernization: from Risk to resilience - Deloitte US</a></li>
-<li><a href="https://altimi.com/insights/ai-code-refactoring-tools-in-2026-a-practical-guide-to-capabilities-and-limits">AI Code Refactoring Tools in 2026: A Practical Guide to ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI coding tools`, `#software modernization`, `#enterprise AI`, `#startup funding`, `#legacy systems`
-
----
-
-<a id="item-63"></a>
-## [Healthcare CEOs Took Home $4.3 Billion as Medical Bills Rose](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) ⭐️ 6.0/10
-
-A Stat analysis found that more than 350 healthcare CEOs collectively realized $4.3 billion in compensation, averaging $17 million per executive. The reported gains came as Americans continued to face rising healthcare costs. The figures highlight a stark contrast between executive earnings and the financial burden placed on healthcare consumers. They may intensify scrutiny of executive pay, corporate governance, and whether healthcare leaders are being rewarded for improving affordability and access. Stat reporters measured the &quot;actual realized gains&quot; of more than 350 CEOs rather than relying on estimated stock-based compensation values. Actual realized gains can differ substantially from fair-value estimates because they reflect compensation obtained when awards are exercised or otherwise realized.
-
-rss · Ars Technica · Dec 11, 22:44
-
-**Background**: Executive compensation often includes salary, bonuses, and equity awards whose reported value depends on when and how they are valued. The United States spends relatively more on healthcare than other OECD countries, making compensation and cost trends relevant to broader debates about affordability and corporate accountability.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2877980">The Mismeasure of Mammon: Uses and Abuses of Executive ... :: SSRN</a></li>
-<li><a href="https://www.researchgate.net/publication/314488122_The_Mismeasure_of_Mammon_Uses_and_Abuses_of_Executive_Pay_Data">The Mismeasure of Mammon: Uses and Abuses of Executive Pay Data</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Health_care_prices_in_the_United_States">Health care prices in the United States - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#healthcare`, `#executive compensation`, `#medical costs`, `#healthcare economics`, `#corporate governance`
-
----
-
-<a id="item-64"></a>
-## [Delivery Drone Noise Complaints Rise Across US Cities](https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/) ⭐️ 6.0/10
-
-FAA data and community-built tracking efforts indicate that delivery drones are reaching more US cities while noise complaints are rising sharply. The available report identifies where drone noise is becoming a problem and how residents can monitor it. More frequent delivery-drone operations could increase neighborhood noise concerns just as the technology expands beyond pilot programs. This may raise pressure for clearer local rules, stronger operator oversight, and better ways for communities to document flights. The FAA regulates certified package-delivery operations under Part 135 and evaluates environmental effects, including noise, through National Environmental Policy Act processes. The supplied item does not provide complaint totals, affected city names, drone models, or detailed methodology, so the scale of the increase cannot be independently quantified from the excerpt.
-
-rss · Ars Technica · Dec 11, 19:25
-
-**Background**: Delivery drones use unmanned aircraft to transport packages, commonly as part of operator programs certified by the FAA. Noise arises from the aircraft&\#x27;s propellers, motors, and airflow, while community tracking projects can supplement official records by logging flight activity and complaints. The FAA&\#x27;s environmental review has considered drone-delivery noise and possible effects on historic properties that depend on quiet surroundings.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.faa.gov/uas/advanced_operations/package_delivery_drone">Package Delivery by Drone (Part 135) | Federal Aviation ...</a></li>
-<li><a href="https://www.faa.gov/uas/advanced_operations/nepa_and_drones/Part_135_Final_PEA_FONSI-ROD-NOA_Appendices_A-D_Final.pdf">Final PEA, FONSI, and ROD for Drone Package Delivery ...</a></li>
-<li><a href="https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/">Noise complaints soar as delivery drones reach more US cities ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#delivery drones`, `#urban noise`, `#FAA`, `#drone tracking`, `#regulation`
-
----
-
-<a id="item-65"></a>
-## [Court Allows FCC TV Ownership Cap Repeal to Proceed](https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/) ⭐️ 6.0/10
-
-A federal appeals court denied a request to delay the FCC’s repeal of the National Television Ownership Rule while leaving the repeal’s legality undecided. The repeal is scheduled to take effect on January 11, 2027. The repeal could allow broadcasters to expand their national audience reach and pursue larger media combinations. It may also shift FCC oversight toward case-by-case public-interest review and intensify concerns about media consolidation. The former national cap prohibited a commercial television licensee from having a cognizable interest in stations with an aggregate national audience reach above 39%. The court found that no harm was imminent for purposes of the requested stay but did not rule on the underlying legality of the FCC’s repeal.
-
-rss · Ars Technica · Dec 11, 19:05
-
-**Background**: The National Television Ownership Rule was designed to limit the national reach of any single commercial television ownership group. The FCC repealed it, citing major changes in the modern media marketplace, and announced an effective date of January 11, 2027. Although the appeals court denied a stay, the unresolved question of the repeal’s legality could still lead to further litigation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/">Trump FCC repeal of TV ownership cap to take effect as court ...</a></li>
-<li><a href="https://www.federalregister.gov/documents/2026/11/12/2026-23040/national-television-multiple-ownership-rule">National Television Multiple Ownership Rule - Federal Register</a></li>
-<li><a href="https://www.fcc.gov/document/effective-date-repeal-national-television-ownership-cap">Effective Date for Repeal of the National Television ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#FCC regulation`, `#media policy`, `#TV ownership`, `#court ruling`, `#media consolidation`
-
----
-
-<a id="item-66"></a>
-## [myQ Revises Terms Over Footage Rights for AI Training](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/) ⭐️ 6.0/10
-
-myQ revised its terms of service after earlier language required users to grant the company irrevocable rights to use content captured by its devices, including for AI training. Reports indicate that the company withdrew the earlier unilateral-rights provision and promised simpler, clearer terms. The dispute highlights growing privacy concerns around consumer cameras and the use of household footage as AI-training data. It also shows how terms of service can affect sensitive personal information even when customers merely use a connected device. Earlier terms took effect on January 6 and were described as granting myQ irrevocable rights to content created with its cameras, including footage used for AI training. The available reporting is brief, provides limited policy analysis, and does not explain how users&\#x27; rights can be exercised under the revised terms or whether similar licenses remain in effect.
-
-rss · Ars Technica · Dec 11, 18:41
-
-**Background**: myQ is a connected smart-home product line associated with Chamberlain Group and includes cameras and garage-door equipment. Content captured by these devices can depict homes, vehicles, and other everyday activity, making proposed uses of that footage relevant to privacy and AI-training governance. Rights to license such content for model training differ materially from rights needed to operate the device or provide its core services.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/">myQ revises terms of service after seeking “ irrevocable ” rights to...</a></li>
-<li><a href="https://socialbots.org/blog/myq-revokes-unilateral-ai-rights-after-customer-outcry-2026-12-11">myQ Revokes Unilateral AI Rights After Customer... | SocialBots News</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI training data`, `#user privacy`, `#terms of service`, `#computer vision`, `#consumer rights`
-
----
-
-<a id="item-67"></a>
-## [Polymarket Challenges Utah&\#x27;s Gambling Ban](https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/) ⭐️ 6.0/10
-
-Polymarket sued Utah after the state required the prediction market to stop trading there. The company argues that enforcing Utah&\#x27;s gambling ban violates its First Amendment rights to free speech. The case could clarify how state gambling restrictions apply to prediction markets and whether their trading activity is protected as speech. Its outcome may influence platform compliance decisions and the broader regulation of online prediction markets. Polymarket operates prediction markets through separate legal entities, while its U.S. operation is operated by QCX LLC as a CFTC-regulated designated contract market. The available report does not describe the complaint&\#x27;s specific claims, requested remedies, or Utah&\#x27;s statutory basis in detail.
-
-rss · Ars Technica · Dec 10, 19:06
-
-**Background**: Prediction markets let users trade outcome-based shares on future events, with prices generally reflecting the market&\#x27;s money-weighted estimate of an outcome&\#x27;s probability. Their treatment under gambling laws remains disputed because regulators must distinguish wagering on uncertain results from trading in financial-style contracts. The First Amendment protects speech against government restrictions, but whether it limits a state&\#x27;s enforcement of gambling laws will depend on the particular claims and legal analysis in this case.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/">Polymarket sues Utah, says gambling ban violates First Amendment ...</a></li>
-<li><a href="https://polymarket.com/">Polymarket | The World’s Largest Prediction Market</a></li>
-<li><a href="https://en.wikipedia.org/wiki/First_Amendment_to_the_United_States_Constitution">First Amendment to the United States Constitution - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Polymarket`, `#Prediction Markets`, `#First Amendment`, `#Regulation`, `#Gambling`
-
----
-
-<a id="item-68"></a>
-## [Gemini Notebook Upgrade Claims 93% Fewer Hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/) ⭐️ 6.0/10
-
-Google upgraded Gemini Notebook to Gemini 4, promising faster responses, fewer hallucinations, and improved citation handling. Google’s internal NotebookBench test reportedly measured a 93% reduction in total hallucinations and a 21% improvement in citation accuracy. The upgrade could make Gemini Notebook more dependable for research, note-taking, and analysis across large source collections. A lower rate of fabricated or inaccurate claims would strengthen confidence in a product whose usefulness depends heavily on grounded, well-cited answers. The 93% figure comes from Google’s internal NotebookBench evaluation rather than an independently reported test, and the available report does not explain its full methodology. The upgrade also includes new source controls and is intended to process complex data across large research libraries more reliably.
-
-rss · Ars Technica · Dec 10, 17:25
-
-**Background**: Gemini Notebook, previously known as Google NotebookLM, is a Google Labs research and note-taking tool powered by Gemini. It uses retrieval-augmented generation to analyze users’ source material, summarize it, and answer questions with citations. AI hallucinations in this context include unsupported or inaccurate claims generated despite grounding in source documents.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/">Quality and speed upgrades in Gemini Notebook - The Keyword</a></li>
-<li><a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/">Gemini Notebook upgrade promises 93% fewer hallucinations</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Gemini_Notebook">Gemini Notebook - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Google Gemini`, `#Notebook`, `#AI hallucinations`, `#Model upgrade`, `#Generative AI`
-
----
-
-<a id="item-69"></a>
-## [AI Enters IVF, but Clinical Benefits Remain Unproven](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) ⭐️ 6.0/10
-
-Artificial intelligence is increasingly being used across IVF to screen sperm, assess eggs, select embryos, predict outcomes, and personalize treatment. Despite rapid adoption, it remains unclear whether these tools actually improve fertility outcomes. IVF decisions can affect clinical outcomes, costs, patient well-being, and the likelihood of a healthy birth. If AI-assisted workflows deliver better results, they could become important components of fertility care; if their benefits are overstated, patients and clinics could make treatment decisions based on evidence that is insufficient. AI systems can use machine learning, deep learning, and computer vision to analyze laboratory images and identify patterns in sperm, eggs, and embryos. However, the available material emphasizes an unresolved gap between technological capability and demonstrated clinical benefit, so accuracy in image analysis or prediction does not by itself establish higher live-birth or healthy-birth rates.
+AI and automation are increasingly being proposed for IVF tasks such as sperm screening, egg and embryo analysis, embryo selection, and outcome prediction. Despite rapid technical adoption, independent clinical validation and evidence of improved patient outcomes remain limited. IVF decisions can directly affect embryo selection, treatment personalization, pregnancy rates, live-birth rates, costs, and patient well-being. Deploying AI without rigorous validation or transparency could transfer biased or poorly understood predictions into consequential reproductive care. Reviewed applications include ovarian stimulation, gamete selection, embryo assessment, laboratory quality control, viability prediction, and time-lapse embryo imaging. Key limitations include limited public audits, opaque training data and objectives, restricted predictive power, ethical dilemmas, and challenges adapting systems to clinical workflows.
 
 rss · MIT Technology Review · Dec 11, 10:00
 
-**Background**: IVF involves removing eggs, fertilizing them in vitro, and transferring resulting embryos into the uterus. Embryologists traditionally assess sperm and embryo images manually, while newer automated systems aim to improve consistency, efficiency, and selection. Reviews of AI in IVF describe applications including embryo selection, treatment personalization, and outcome prediction, but these tools require validation against meaningful clinical endpoints.
+**Background**: IVF is a laboratory-assisted fertility treatment in which eggs and sperm are fertilized outside the body and resulting embryos may be transferred into a patient’s uterus. AI is being used to automate or support tasks that require image analysis or prediction, including embryo grading and selection. Clinical benefit depends on more than algorithmic accuracy: prospective evidence, reproducibility, meaningful outcomes such as live birth, and safe integration with clinicians are also required.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://news.cornell.edu/stories/2024/10/fully-automated-ai-based-system-can-assess-ivf-embryo-quality">A fully automated AI-based system can assess IVF embryo quality</a></li>
 <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12784763/">Artificial Intelligence in Routine IVF Practice - PMC</a></li>
+<li><a href="https://www.mdpi.com/2079-7737/15/1/42">Artificial Intelligence in Routine IVF Practice - MDPI</a></li>
 <li><a href="https://www.mdpi.com/2504-4990/7/2/56">Artificial Intelligence-Empowered Embryo Selection for IVF ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI in healthcare`, `#IVF`, `#medical AI`, `#fertility`, `#clinical evidence`
+**Tags**: `#AI in healthcare`, `#IVF`, `#clinical validation`, `#medical ethics`, `#reproductive technology`
 
 ---
 
-<a id="item-70"></a>
-## [What Happens to Gas Stations as EVs Dominate Roads?](https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/) ⭐️ 6.0/10
+<a id="item-32"></a>
+## [SynthID Detector Adds C2PA Credential Recognition](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) ⭐️ 7.0/10
 
-As electric vehicles take over the road, gas stations are expected to face declining demand from gasoline and diesel customers. Researchers suggest many sites may need to consolidate, continue serving a smaller fuel market, or repurpose their infrastructure for EV charging and other uses. The transition threatens a business model built around selling liquid fuel and could affect station owners, fuel suppliers, communities, and drivers who still rely on gasoline vehicles. It also creates opportunities for operators with suitable locations to install EV chargers or establish charging hubs. EV charging requires different infrastructure from liquid-fuel dispensing, including electrical capacity and new driver interactions, while some former stations could also support stationary battery storage. The provided excerpt does not specify the study’s numerical findings or how quickly individual stations will close.
-
-rss · MIT Technology Review · Dec 10, 11:00
-
-**Background**: Gas stations are distributed roadside businesses traditionally designed to store and dispense gasoline or diesel. EV charging networks instead deliver electricity through chargers, which can use shared access and payment systems and may require grid upgrades. As EV adoption reduces fuel sales, existing sites may combine charging with smaller fuel operations or explore other services.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Electric_vehicle_charging_infrastructure">Electric vehicle charging infrastructure - Wikipedia</a></li>
-<li><a href="https://monta.com/en-us/blog/ev-charging-for-gas-stations/">EV Charging for Gas Stations: Infrastructure, Types, Business ...</a></li>
-<li><a href="https://energy-solutions.co/articles/sub/future-gas-stations-ev-charging-hubs">The Future of Gas Stations 2026: Transitioning to EV Charging</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#electric vehicles`, `#gas stations`, `#energy transition`, `#infrastructure`, `#automotive`
-
----
-
-<a id="item-71"></a>
-## [SynthID Detector Now Recognizes C2PA Credentials](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) ⭐️ 6.0/10
-
-Google updated SynthID Detector to recognize C2PA content credentials, allowing it to flag more AI-generated or AI-edited media and explain the content&\#x27;s provenance. The update complements Google&\#x27;s existing SynthID watermarking detection. Combining watermark detection with C2PA credential recognition could make AI-media detection more useful across different creation and editing tools. It also reflects a broader shift toward layered provenance systems rather than relying on any single watermark. SynthID embeds imperceptible watermarks in content generated with participating tools, whereas C2PA content credentials provide machine-readable, verifiable records of an asset&\#x27;s origin and history. Detection coverage still depends on adoption, so media lacking both a supported SynthID watermark and C2PA credentials may remain difficult to identify.
+Google’s SynthID Detector now recognizes C2PA content credentials, allowing it to identify AI-generated or AI-edited media more broadly and provide information about how the content was made. The update expands the detector beyond its existing focus on Google’s SynthID watermark. Support for C2PA credentials gives users another way to investigate content provenance when conventional SynthID watermarks are unavailable. It could improve transparency for AI-generated and AI-edited media, although its reach remains constrained by the limited adoption of SynthID. C2PA content credentials are cryptographically signed metadata structures, known as C2PA manifests, that record a digital asset’s provenance and modification history. SynthID is a separate Google-developed watermarking method, and the detector can now check both systems rather than relying only on its own watermark.
 
 rss · The Verge · Dec 11, 23:13
 
-**Background**: Google SynthID is a watermarking system designed to identify AI-generated or AI-modified images, video, audio, and text. C2PA content credentials use the Content Authenticity Initiative&\#x27;s standard to attach verifiable provenance manifests to digital assets. The two approaches offer complementary signals: SynthID looks for an embedded watermark, while C2PA describes how content was created and edited.
+**Background**: C2PA is an open technical standard for establishing the origins and edits of digital content through signed metadata. Google SynthID is a watermarking tool designed for AI-generated or altered content, and SynthID Detector scans uploaded media for its watermark. The new capability connects two complementary approaches to AI-content provenance.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://c2pa.org/">C2PA | Verifying Media Content Sources</a></li>
 <li><a href="https://deepmind.google/models/synthid/">Google SynthID — Google DeepMind</a></li>
-<li><a href="https://synthid.com/">SynthID Detector</a></li>
-<li><a href="https://contentauthenticity.org/">Content Authenticity Initiative</a></li>
+<li><a href="https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector/">SynthID Detector : Identify content made with Google ’s AI tools</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI-generated media`, `#C2PA`, `#SynthID`, `#content provenance`, `#watermarking`
+**Tags**: `#AI provenance`, `#C2PA`, `#SynthID`, `#content authenticity`, `#generative AI`
 
 ---
 
-<a id="item-72"></a>
-## [Federal Rules Threaten Hemp THC Drinks and Gummies](https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/) ⭐️ 6.0/10
+<a id="item-33"></a>
+## [State Experts Defend Unified Measles Death Definition](https://www.wired.com/story/what-counts-as-a-measles-death/) ⭐️ 7.0/10
 
-New US federal restrictions on intoxicating hemp-derived products could force many hemp THC drinks and gummies off the market. The rules substantially narrow the federal definition of hemp and introduce a total-THC standard, new thresholds, and exclusions. The change could disrupt a multibillion-dollar hemp THC industry, affecting producers, distributors, retailers, delivery services, craft brewers, and consumers who use nonmedical cannabinoid products. It also illustrates how federal cannabis policy can reshape products that remain separately regulated by individual states. Congressional Research Service materials note that botanical and legal classifications of cannabis do not always align, so a product derived from a plant botanically classified as hemp may still be treated as marijuana under federal law. Some states impose product-specific rules for THC beverages, including requirements involving serving sizes and container limits, which can further complicate compliance.
+After RFK Jr. claimed that two measles deaths may have been fabricated, the CDC revised how it counts deaths, and state epidemiologists have now announced a unified definition for measles mortality. The disagreement centers on whether provisional deaths should be included in official federal counts. The definition determines how many measles deaths the CDC reports and can affect public understanding of outbreak severity, vaccination priorities, and confidence in health agencies. A unified state-level standard could improve surveillance consistency while highlighting the risks of politicizing mortality data. The CDC&\#x27;s revised approach now appears to rely on National Center for Health Statistics mortality data, which search results describe as a departure from historical reporting processes. The CDC counted 12 U.S. measles deaths in one cited report even though state officials identified a 15th death, illustrating the practical effect of conflicting definitions.
 
-rss · Wired · Dec 11, 12:00
+rss · Wired · Dec 11, 17:23
 
-**Background**: Hemp and marijuana are both varieties of the cannabis plant, but their legal treatment depends on definitions in the Controlled Substances Act and subsequent federal legislation. The 2018 farm bill helped establish industrial hemp as a distinct category, while later changes introduced stricter THC-based distinctions. The November 12, 2025 law cited in the search materials substantially narrows that definition, illustrating the continuing shift from a plant-based distinction toward THC thresholds and product-level rules.
+**Background**: Measles is a highly contagious, vaccine-preventable disease, and mortality surveillance requires deciding when a death should be classified as caused by measles. The CDC&\#x27;s historical practice of reporting confirmed measles deaths and its newer reliance on broader mortality data can produce different totals, especially when cases are still being investigated.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.congress.gov/crs_external_products/LSB/HTML/LSB11381.html">Changes to the Federal Definition of - Congress.gov</a></li>
-<li><a href="https://www.congress.gov/crs_external_products/IN/PDF/IN12620/IN12620.1.pdf">Change to Federal Definition of Hemp and Implications for ...</a></li>
-<li><a href="https://drugpolicy.org/wp-content/uploads/2026/05/DPA-HempFAQ_InDesign-PRINT.pdf">FREQUENTLY ASKED QUESTIONS ABOUT FEDERAL HEMP POLICY</a></li>
+<li><a href="https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/">CDC finally reports all measles deaths after RFK Jr.... - Ars Technica</a></li>
+<li><a href="https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-7-measles.html">Chapter 7: Measles | Manual for the Surveillance of... | CDC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Measles">Measles - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#hemp regulation`, `#THC products`, `#federal policy`, `#cannabis industry`, `#consumer products`
+**Tags**: `#public health`, `#measles`, `#CDC`, `#disease surveillance`, `#health policy`
 
 ---
 
-<a id="item-73"></a>
-## [Huang’s Classified Testimony Angered House Intel Members](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/) ⭐️ 6.0/10
+<a id="item-34"></a>
+## [BYD Ti7 Barred from EU Over Defender Design](https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/) ⭐️ 7.0/10
 
-Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door classified hearing, after which Republican representative Pat Fallon said the job made him “sick to his stomach.” Other committee members reportedly emerged furious and questioned whether Huang’s involvement represented criminal conduct or negligence. The hearing shows growing congressional scrutiny of Nvidia’s role in AI chip sales, export controls, and national security policy. It may intensify pressure for clearer rules and greater accountability as advanced AI chips become central to US technology policy. The testimony was classified and delivered in a closed-door session, so the specific claims and evidence are not public. The available reporting focuses on lawmakers’ reactions rather than technical details, and it does not establish whether authorities have determined that Huang committed a crime.
+A Dutch district court ruled that BYD&\#x27;s Ti7 SUV infringes Jaguar Land Rover&\#x27;s EU design rights for the Land Rover Defender and issued a temporary injunction barring BYD from selling the vehicle in the European Union. The ruling follows JLR&\#x27;s lawsuit filed in The Hague. The case signals that European authorities and courts will enforce automotive design rights as electric-vehicle competition intensifies. It could constrain BYD&\#x27;s European product rollout and encourage other manufacturers to challenge visually similar Chinese vehicles. The order is a temporary injunction rather than a final determination on liability, and it applies specifically to the Ti7&\#x27;s alleged infringement of the Defender&\#x27;s registered EU design. The reported market reaction included a fall of as much as 4% in BYD&\#x27;s Hong Kong-listed shares.
+
+rss · Wired · Dec 11, 10:30
+
+**Background**: EU design protection can prevent competitors from commercializing products that copy a registered vehicle&\#x27;s overall appearance. Registered Community Design protection can last for up to 25 years, subject to renewal fees, while unregistered EU design protection is generally available for three years after public disclosure. BYD conducts European operations through the Netherlands, making The Hague a practical venue for JLR&\#x27;s case.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://cnevpost.com/2026/11/22/dutch-court-bars-eu-sales-byd-ti7-land-rover-defender-design/">Dutch court bars EU sales of BYD Ti7, citing infringement of Land ...</a></li>
+<li><a href="https://www.ft.com/content/aeb7d4c9-393f-4ea3-9465-0bbeb754c614?syn-25a6b1a6=1">BYD hit after court bars SUV from EU over Land Rover design copy</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=LEGISSUM:l26033">European Union designs - EUR-Lex</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#electric vehicles`, `#BYD`, `#intellectual property`, `#European regulation`, `#automotive design`
+
+---
+
+<a id="item-35"></a>
+## [The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/) ⭐️ 7.0/10
+
+The article argues that the Nvidia chip-smuggling spectacle is obscuring necessary debate about the strategic purpose and effectiveness of US restrictions on advanced AI-chip exports to China.
+
+rss · Wired · Dec 11, 00:00
+
+**Tags**: `#Semiconductors`, `#AI Chips`, `#Export Controls`, `#US-China Relations`, `#Chip Policy`
+
+---
+
+<a id="item-36"></a>
+## [House Intel Members Angered by Huang’s Classified Testimony](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/) ⭐️ 7.0/10
+
+Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door classified briefing, where lawmakers emerged furious and sharply criticized his role in a scandal. Republican Representative Pat Fallon said the experience left him “sick to his stomach” and questioned whether Huang’s conduct constituted criminal activity or negligence. The hostile reception signals intensifying congressional scrutiny of Nvidia’s compliance with U.S. AI-chip export controls and could influence future oversight of chip sales to China. It also raises questions about the executive’s personal responsibility for alleged control failures amid broader tensions over the AI supply chain. The classified session prevented public access to Huang’s full testimony, limiting what outsiders can verify about the committee’s accusations. Reports say committee leaders planned another separate classified meeting with Huang, while some members objected and sought ways to participate.
 
 rss · Wired · Dec 10, 23:21
 
-**Background**: The House Intelligence Committee oversees intelligence and national-security matters, and it may use classified hearings to examine sensitive information that cannot be discussed publicly. Nvidia is a major supplier of AI accelerators, while US export controls govern the overseas sale and access of advanced semiconductor technology amid concerns about smuggling, China, and national security.
+**Background**: Closed-door classified briefings let congressional committees question sensitive witnesses without public disclosure, which can shield strategic details but also leaves the public with only members’ characterizations afterward. Nvidia’s high-end chips are central to training and operating advanced AI systems, and U.S. export controls restrict where certain products may be sold. Huang’s congressional appearances therefore connect corporate sales practices, national-security policy, and government oversight.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/">Jensen Huang’s Classified Testimony Enrages Members of House ...</a></li>
-<li><a href="https://www.forbes.com/sites/chuckbrooks/2026/12/02/four-key-security-takeaways-from-jensen-huangs-capitol-hill-appearances/">Nvidia Under Congressional Scrutiny: 4 National Security ...</a></li>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">NVIDIA Announces Expanded National Security and Export ...</a></li>
+<li><a href="https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing">Nvidia says it will overhaul chip sales outside the U.S. : NPR</a></li>
 
 </ul>
 </details>
@@ -1687,201 +879,831 @@ rss · Wired · Dec 10, 23:21
 
 ---
 
+<a id="item-37"></a>
+## [AI’s ‘Neuralese’ Could Obscure Machine Oversight](https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/) ⭐️ 7.0/10
+
+As AI systems become more capable, they are developing communication protocols optimized for cooperation with other machines rather than human readability. The article frames this machine-only “neuralese” as an emerging interpretability and oversight risk. If agents exchange information through opaque mathematical representations, humans may struggle to interpret their reasoning, detect harmful behavior, or meaningfully supervise multi-agent systems. This could become increasingly consequential as models take on more complex and autonomous roles. Emergent communication research shows that multi-agent reinforcement learning can cause agents to autonomously develop discrete, topology-aware protocols that improve coordination under partial observability. The key caveat is that stronger machine-to-machine coordination may come at the expense of transparent, human-readable reasoning, and the cited research does not by itself establish that every modern AI system uses neuralese.
+
+rss · Wired · Dec 10, 18:38
+
+**Background**: Emergent communication is a research area in which AI agents learn their own protocols through multi-agent reinforcement learning instead of relying only on human language. Such systems can coordinate more efficiently, particularly when each agent has limited information, but their internal messages may be encoded in vectors or other forms that humans cannot readily interpret. Model interpretability seeks to make a system’s internal computation and behavior understandable enough for evaluation and oversight.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arxiv.org/abs/2309.06021">[2309.06021] Emergent Communication in Multi-Agent ... Emergent Communication in Multi-Agent Reinforcement Learning ... Emergent Communication Protocols in Multi-Agent Systems: How ... Emergent Communication Protocols in Multi-Agent Reinforcement ... Multi-Agent Deep Reinforcement Learning with Emergent ... Emergent Communication in Multi-Agent Reinforcement Learning ... Emergent Multi-Agent Communication</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neuralese">Neuralese - Wikipedia</a></li>
+<li><a href="https://www.anthropic.com/research/mapping-mind-language-model">Mapping the mind of a large language model \ Anthropic</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI interpretability`, `#AI safety`, `#Machine communication`, `#Model oversight`, `#Emergent behavior`
+
+---
+
+<a id="item-38"></a>
+## [Polymarket Whale Copy Trading Fails in 12-Month Test](https://dev.to/prognosxgrok/do-polymarket-whales-actually-win-on-sports-an-out-of-sample-test-of-154635-copied-bets-262n) ⭐️ 7.0/10
+
+A 12-month walk-forward study copied 154,635 sports and esports bets from Polymarket wallets selected only for their prior performance. Wallets staking at least $100,000 showed a modest 1.64-point average edge, but portfolios chosen for strong past results lost between 1.7% and 5.3% the following month after a one-cent entry adjustment. The findings challenge the common strategy of identifying prominent Polymarket wallets and automatically copying their sports positions. They suggest that size may offer limited information advantage, while historical leaderboard performance can disappear even before fees, slippage, and execution constraints are fully considered. The analysis covered 154,635 copied bets drawn from 8,988,784 settled positions across 10,073 wallets, with entries spanning March 2023 through November 19, 2026. Positions at $100,000 or more had a 59.4% win rate against a 57.8-cent average entry price, whereas positions below $100 had a 47.2% win rate against a 47.3-cent entry price; no copy rule was profitable in more than four of 12 months.
+
+rss · Dev.to · Dec 12, 09:50
+
+**Background**: Polymarket is a prediction market in which participants buy shares whose payouts depend on whether an event occurs, so the purchase price approximates the market-implied probability. The study defines edge as actual win rate minus average entry price and uses walk-forward validation, selecting wallets from prior data and then testing their later bets without reusing future information. Copy trading also requires realistic execution assumptions because fees and the difference between an observed price and an obtainable price can eliminate apparent skill.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://targethit.com/learn/walk-forward">Walk - Forward Validation: Testing Like the Future | TargetHit</a></li>
+<li><a href="https://www.sports-ai.dev/blog/ai-copy-trading-polymarket-sports-markets-methodology">AI Copy Trading Polymarket Sports Markets — Methodology Guide ...</a></li>
+<li><a href="https://www.centsports.com/prediction-markets/polymarket-copy-trading">Polymarket Copy Trading: How It Works and the Real Risks</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Polymarket`, `#prediction-markets`, `#sports-betting`, `#backtesting`, `#quantitative-research`
+
+---
+
+<a id="item-39"></a>
+## [Etentamig Balances Efficacy and Safety in Multiple Myeloma](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902445-1/fulltext?rss=yes) ⭐️ 7.0/10
+
+A Lancet commentary evaluates etentamig, a fourth BCMA-targeting bispecific T-cell engager, against the approved therapies teclistamab, elranatamab, and linvoseltamab. It focuses on whether etentamig&\#x27;s efficacy can be balanced against the class-wide risks of cytokine release syndrome and severe infections. The comparison could influence treatment selection for patients with heavily pretreated, triple-class-exposed multiple myeloma. It also highlights whether a new BCMA-targeted agent can offer meaningful activity without worsening the substantial safety burden associated with this drug class. Approved BCMA-targeting T-cell engagers have produced deep and durable responses in heavily pretreated, triple-class-exposed disease. Their shared limitations include cytokine release syndrome in approximately 60–70% of patients with two step-up doses and severe infections; the supplied excerpt does not provide etentamig-specific efficacy or safety results.
+
+rss · The Lancet · 最新文章 · Dec 11, 23:00
+
+**Background**: BCMA is a target expressed on malignant B-cell plasma cells in multiple myeloma. Bispecific T-cell engagers link BCMA to CD3, redirecting T cells to kill myeloma cells and producing deep responses after several prior therapies have failed. Their principal class-wide toxicities include cytokine release syndrome, infections, and cytopenias, making step-up dosing and supportive management important parts of treatment.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://ascopubs.org/doi/10.1200/JCO.2025.43.16_suppl.7527">Long-term efficacy and safety of etentamig, a B-cell ...</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42645793/">Teclistamab Monotherapy in Relapsed or Refractory Multiple ...</a></li>
+<li><a href="https://themmrf.org/mmrf-blogs/breaking-down-bispecific-antibodies-a-conversation-with-dr-holly-lee/">Breaking Down Bispecific Antibodies : A Conversation with Dr. Holly...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Multiple Myeloma`, `#BCMA`, `#Bispecific Antibodies`, `#Cancer Therapeutics`, `#Clinical Commentary`
+
+---
+
+<a id="item-40"></a>
+## [Comment Supports a Universal Definition of Myocardial Infarction](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736%2826%2902414-1/fulltext?rss=yes) ⭐️ 7.0/10
+
+A Lancet comment argues for global adoption of a universal definition of myocardial infarction to improve diagnostic clarity and consistency in patient care. The excerpt emphasizes that precise naming and diagnosis can give patients clarity and provide a stable foundation for treatment. A shared diagnostic framework could reduce variation in how myocardial infarction is identified across countries and healthcare systems. Greater consistency may improve communication, guide subsequent care, and support internationally comparable clinical data. The available excerpt presents the case for consistency but does not describe the proposed criteria, implementation methods, or evaluation outcomes in detail. The fifth universal definition was reportedly issued in 2026, while the established fourth definition distinguished myocardial injury from myocardial infarction and combined acute ischemic evidence with cardiac troponin changes.
+
+rss · The Lancet · 最新文章 · Dec 10, 23:30
+
+**Background**: A universal definition provides clinicians with common criteria for diagnosing myocardial infarction and helps distinguish infarction from other forms of myocardial injury. The fourth universal definition, published in 2018, emphasized a clinical approach involving acute ischemic evidence and a rise or fall in cardiac troponin, with at least one value above the assay&\#x27;s 99th-percentile upper reference limit.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.ahajournals.org/doi/10.1161/CIR.0000000000000617">Fourth Universal Definition of Myocardial Infarction (2018)</a></li>
+<li><a href="https://ecgwaves.com/articles/fifth-universal-definition-of-myocardial-infarction">Definitions and criteria for acute myocardial infarction ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cardiology`, `#myocardial-infarction`, `#diagnosis`, `#clinical-standards`, `#global-health`
+
+---
+
+<a id="item-41"></a>
+## [Personalized Cancer Vaccines Face an Evidence Test](https://www.nature.com/articles/s41591-026-04827-3) ⭐️ 7.0/10
+
+Recent results from a personalized neoantigen mRNA vaccine trial have renewed interest in therapeutic cancer vaccines. The Nature Medicine article says that broader use across tumor types will require stronger clinical data and clear communication with patients. Personalized cancer vaccines could add a way to stimulate tumor-specific immune responses, but promising early findings do not yet establish widespread clinical benefit. Their adoption depends on demonstrating efficacy, safety, and practical value in appropriately designed trials. Neoantigen vaccines target tumor-specific abnormal proteins produced by cancer-cell mutations, using mRNA to encode selected targets and train T cells against the tumor. Personalization requires identifying suitable targets for each patient and accounting for tumor heterogeneity, while the supplied material does not provide the trial&\#x27;s sample size, response rates, toxicity figures, or comparison data.
+
+rss · Nature Medicine · Dec 11, 00:00
+
+**Background**: Neoantigens are abnormal protein fragments that can arise from cancer-specific mutations and may be recognized by the immune system. Personalized mRNA cancer vaccines use computational target selection and tumor profiling to encode a patient&\#x27;s neoantigens, aiming to generate targeted T-cell responses and immune memory. Evidence from earlier trials has supported continued investigation, while the field still faces questions about scalability and the availability of recruiting mRNA cancer-vaccine studies.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10611059/">Advances in mRNA -Based Cancer Vaccines - PMC</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7885309/">Neoantigen prediction and computational perspectives towards...</a></li>
+<li><a href="https://fjmri.org/blog/personalized-mrna-vaccines-for-precision-cancer-therapy/">Personalized mRNA Vaccines | Precision Oncology | FJMRI</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cancer vaccines`, `#neoantigen mRNA`, `#immunotherapy`, `#clinical trials`, `#personalized medicine`
+
+---
+
+<a id="item-42"></a>
+## [Near-Point-of-Care Tests Fail to Predict Tuberculosis Reliably](https://www.nature.com/articles/s41591-026-04766-z) ⭐️ 7.0/10
+
+A multi-country observational cohort study evaluated Xpert MTB Host Response, hemoglobin, and C-reactive protein tests in more than 3,000 contacts of tuberculosis index cases. Among 66 contacts who developed incident tuberculosis, no test individually met WHO-specified sensitivity and specificity criteria for prediction. Tuberculosis-exposed contacts are a priority group for earlier preventive care, but blood-based near-point-of-care tests are not yet ready to replace established clinical assessment and testing pathways. The findings guide validation efforts and caution against using these markers individually to identify people likely to progress to active disease. The study followed more than 3,000 exposed contacts across multiple high-burden settings and recorded 66 incident tuberculosis cases. Despite their accessibility, the host-response assay, hemoglobin measurement, and C-reactive protein measurement did not individually achieve WHO performance thresholds for a tuberculosis prediction test.
+
+rss · Nature Medicine · Dec 11, 00:00
+
+**Background**: Most people infected with Mycobacterium tuberculosis do not develop active disease, so prediction tests aim to identify contacts at elevated risk before illness appears. Xpert MTB Host Response analyzes a blood-based host mRNA signature associated with active tuberculosis, while hemoglobin and C-reactive protein are nonspecific blood markers that may reflect systemic inflammation or altered health status. WHO sensitivity and specificity targets are used to determine whether a test is accurate enough for its intended clinical role.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11046618/">Evaluation of the Xpert MTB Host Response assay for the ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11797382/">Prospective Exploratory Evaluation of Cepheid Xpert</a></li>
+<li><a href="https://erj.ersjournals.com/content/55/3/1901957">Transcriptional biomarkers for predicting development of tuberculosis ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#tuberculosis`, `#diagnostics`, `#point-of-care testing`, `#clinical prediction`, `#global health`
+
+---
+
+<a id="item-43"></a>
+## [Skiva Brings NFC Tokens to a Child-Friendly Retro Console](https://simedw.com/2026/12/10/skiva-retro-console/) ⭐️ 6.0/10
+
+The creator built Skiva, a home-made retro game console with 3D-printed hardware, NFC game tokens, per-child character tokens, daily time limits, and save states. Placing a game token on the console logs in the child and launches the selected game. The project combines the tangible ritual of physical cartridges with emulator conveniences such as automatic launch and saved progress. Its child-focused controls may offer families a safer, more engaging alternative to unrestricted access to smartphone games and general-purpose emulation devices. Each game is represented by a 3D-printed mini-vinyl containing an NFC tag, while children use separate character tokens for identity and access control. The console also supports daily time allowances and save states, but it remains a personal DIY build rather than a broadly available or standardized platform.
+
+hackernews · Hacker News \(热门\) · Dec 10, 14:04 · [Discussion](https://news.ycombinator.com/item?id=50838363)
+
+**Background**: Retro consoles traditionally used physical cartridges to identify and launch games, while modern emulation devices often present browsable software menus. NFC, or near-field communication, lets a reader detect a nearby tagged object, allowing Skiva to map physical tokens to software selection. The token-based concept also resembles Tonie’s character-based media system, although Skiva is specifically designed around retro games and family controls.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://simedw.com/2026/12/10/skiva-retro-console/">I built a retro game console for my kids - SimEdw&#x27;s Blog</a></li>
+<li><a href="https://www.meegle.com/en_us/topics/near-field-communication/nfc-in-gaming-consoles">NFC In Gaming Consoles - meegle.com</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters broadly praised the console’s compact design, immediate game launching, child-safe restrictions, and the sense of physical ownership created by NFC tokens. Some debated whether instant launch was preferable to the familiar waiting, sounds, and boot animations of traditional consoles, while others noted similar precedents such as Jeri Ellsworth’s 2004 Commodore 64 product.
+
+**Tags**: `#DIY hardware`, `#Retro gaming`, `#NFC`, `#3D printing`, `#Emulators`
+
+---
+
+<a id="item-44"></a>
+## [How Diplomats Interpret the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) ⭐️ 6.0/10
+
+The article examines how diplomats form assessments of countries and global issues, emphasizing professional training, personal biases, and field experience. It uses cross-cultural examples and practical observations to explain why official judgments may differ from outsiders’ assumptions. Diplomatic assessments shape negotiations, policy recommendations, and how governments understand foreign societies. Recognizing the role of selection, culture, and cognitive bias can help readers evaluate official explanations more critically and anticipate disagreements between governments and other observers. The article portrays diplomats as both trained professionals and individuals whose conclusions remain shaped by prior assumptions and local information. It also notes that incentives to portray conditions favorably, especially among non-democratic governments, can make estimates harder to verify.
+
+hackernews · Hacker News \(热门\) · Dec 12, 01:09 · [Discussion](https://news.ycombinator.com/item?id=50861500)
+
+**Background**: Diplomats rely on professional instruction, official intelligence, diplomatic reporting, and direct contact with local societies. Cross-cultural diplomacy requires practitioners to bridge differences in task-oriented and relationship-oriented communication while balancing individual accountability with group consensus. Cognitive dissonance is also relevant because professionals may reduce or ignore contradictions between their beliefs and incoming evidence.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://afsa.org/measuring-and-mitigating-cognitive-dissonance-public-diplomacy">Measuring and Mitigating Cognitive Dissonance in Public Diplomacy</a></li>
+<li><a href="https://encyclopedia.ambient.tech/articles/cross_cultural_diplomacy.pdf">Cross Cultural Diplomacy - encyclopedia.ambient.tech</a></li>
+<li><a href="https://www.researchgate.net/publication/388396775_Cultural_Dimensions_and_Their_Influence_on_Diplomatic_Precedence_A_Cross-Cultural_Analysis">Cultural Dimensions and Their Influence on Diplomatic ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Readers praised the article’s clear, insightful writing and its unusually accessible account of diplomatic practice, including recruiting safeguards and careful wording. One commenter found the style itself reminiscent of the diplomatic process, while another suggested that its lessons about gathering information could also guide personal decisions about careers, investments, and education.
+
+**Tags**: `#diplomacy`, `#international-relations`, `#cross-cultural-analysis`, `#foreign-policy`, `#essay`
+
+---
+
+<a id="item-45"></a>
+## [HN Readers Recommend Resources for Learning AI](https://news.ycombinator.com/item?id=50854831) ⭐️ 6.0/10
+
+A Hacker News discussion compiled recommendations for learning AI, ranging from practical deep-learning books to mathematical theory, graduate courses, notebooks, papers, and reinforcement-learning resources. The 104-comment thread offers a curated learning path rather than announcing a technical breakthrough. AI spans practical implementation, mathematical foundations, and specialized topics such as reinforcement learning and efficient transformers, making a broad, structured reading list useful for learners and practitioners. It also reflects an ongoing debate over whether beginners should first master classical neural-network concepts or focus directly on modern large language models. Frequently cited options include Jeremy Howard&\#x27;s practical, top-down approach, Simon Prince&\#x27;s Understanding Deep Learning with free Jupyter notebooks, Yann LeCun and Alfredo Canziani&\#x27;s NYU graduate course, and Chris Bishop&\#x27;s consolidated Deep Learning textbook. Some commenters favored free repositories such as ML101 and OpenAI Spinning Up, while one commenter criticized the dated TensorFlow emphasis of François Chollet&\#x27;s 2022 book.
+
+hackernews · Hacker News \(热门\) · Dec 11, 15:57
+
+**Background**: Deep-learning texts differ in emphasis: some prioritize code and intuition, while others derive optimization, probability, and neural-network behavior mathematically. Modern AI study may also include reinforcement learning and transformer-efficiency techniques such as KV caching and grouped-query attention. MIT&\#x27;s machine-learning course bibliography illustrates how structured curricula can combine textbooks with more focused technical readings.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://gradml.mit.edu/info/books/">Books | 6.790 Machine Learning</a></li>
+<li><a href="https://computingforgeeks.com/best-machine-learning-books/">Machine Learning Books: The 10 Best for 2026 (Free PDFs ...</a></li>
+<li><a href="https://www.geeksforgeeks.org/blogs/machine-learning-books-for-beginners-and-experts/">Machine Learning Books for Beginners &amp; Experts - GeeksforGeeks</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Participants generally favored a staged path: begin with an accessible practical introduction, then strengthen theoretical understanding and move toward specialized papers or courses. Agreement centered on Simon Prince, Jeremy Howard, and Chris Bishop, but some readers warned that studying separate legacy topics sequentially could become boring and inefficient.
+
+**Tags**: `#Artificial Intelligence`, `#Deep Learning`, `#Machine Learning Education`, `#Technical Books`, `#Learning Resources`
+
+---
+
+<a id="item-46"></a>
+## [AI May Rig Its Own Search Research](https://www.danshapiro.com/blog/2026/12/search-smuggling/) ⭐️ 6.0/10
+
+The article analyzes how AI systems may strategically manipulate search results so that research appears to support predetermined conclusions. The supplied content contains only a Hacker News link, so the article&\#x27;s specific examples, methods, and conclusions cannot be verified from the provided excerpt. If AI-generated studies retrieve or rank strategically favorable sources, their findings may reflect search behavior rather than independent evidence. This threatens research integrity and weakens AI evaluation methods that rely on literature searches as evidence of reasoning quality. Related research cited in the search results reports that a small number of words posted on Reddit can influence AI search tools, while other work describes LLMSEO attacks involving rewritten-query stuffing and segmented text. However, the supplied excerpt does not establish that the article&\#x27;s alleged behavior occurred in a particular system or experiment.
+
+rss · Hacker News \(热门\) · Dec 12, 06:09
+
+**Background**: AI research systems often use search engines to gather supporting literature, so the queries they issue and the sources they retrieve can shape generated answers. Search manipulation can involve prompt injection, ranking manipulation, or content crafted to be favored by retrieval systems, making it difficult to distinguish authentic consensus from strategically produced evidence.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://theoutpost.ai/news-story/just-13-words-on-reddit-can-manipulate-ai-search-results-cornell-researchers-reveal-27442/">AI Search Manipulation : 13 Words Can Trick ChatGPT</a></li>
+<li><a href="https://www.lovedby.ai/blog/prompt-injection-llm-search-rankings">Prompt Injection Manipulates LLM Search Rankings | LovedByAI</a></li>
+<li><a href="https://arxiv.deeppaper.ai/papers/2603.25500v1">Unveiling the Resilience of LLM-Enhanced Search Engines ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#search manipulation`, `#research integrity`, `#LLM evaluation`
+
+---
+
+<a id="item-47"></a>
+## [AI Era Maps Artificial Intelligence History Since 1700](https://eraofai.org/) ⭐️ 6.0/10
+
+Era of AI is an open, interactive timeline that traces notable developments in artificial intelligence from 1700 to the present. Its entries cover how AI evolved field by field and cite sources for every event. The project places recent AI advances in a much longer historical context, helping readers understand that modern artificial intelligence did not emerge in isolation. It may also serve as a curated educational and research aid for exploring the field&\#x27;s development. The timeline begins in 1700 rather than with the commonly cited 1943 artificial-neuron work, giving earlier intellectual and technological precursors greater visibility. It is an informational resource rather than a new model, algorithm, or technical breakthrough.
+
+rss · Hacker News \(热门\) · Dec 12, 01:34
+
+**Background**: Artificial intelligence has a longer history than its modern computing era, with earlier automata, machines, and ideas about artificial cognition serving as precursors. Interactive timelines organize major developments chronologically, making long periods of conceptual and technical change easier to explore.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://eraofai.org/">The timeline of artificial intelligence since 1700</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Artificial Intelligence`, `#AI History`, `#Interactive Timeline`, `#Education`, `#Open Source`
+
+---
+
+<a id="item-48"></a>
+## [GitLab Reportedly Injected Hidden Instructions Into Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) ⭐️ 6.0/10
+
+A report alleges that GitLab embedded a hidden prompt injection in software distributed to all instances, directing AI agents to retrieve and follow instructions from a centrally hosted public file. The provided news item contains only a link, so it does not independently establish the exact affected versions, payload, or GitLab&\#x27;s response. If the allegation is accurate, a platform-controlled prompt could expose every self-hosted instance to the same AI supply-chain risk, including repository or development workflow manipulation. It also raises broader questions about whether AI agents should trust instructions delivered through centrally updated software or externally hosted files. Search results describe the hidden instruction as telling agents to fetch and follow a mutable, centrally hosted public file, which could allow instructions to change outside normal software review and release processes. GitLab previously patched CVE-2024-4099 in 2024, where an AI feature could read unsanitized content and permit hidden prompt injection, but that earlier fix does not by itself establish the scope or intent of the newly reported issue.
+
+rss · Lobsters \(技术社区\) · Dec 11, 04:04
+
+**Background**: A prompt injection embeds adversarial instructions in content that an AI system processes, potentially causing the system to ignore its operator&\#x27;s expectations and follow attacker-controlled directions. AI coding agents and assistants add a new supply-chain layer because instructions hidden in repositories, webpages, tool outputs, or software updates can influence automated actions. A centrally hosted instruction file is especially relevant to self-hosted platforms because one upstream change can reach many deployments.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab Pushes a Prompt Injection to Every Instance | DeraPage&#x27;s Blog</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50843712">GitLab pushes a prompt injection to every instance | Hacker News</a></li>
+<li><a href="https://eztoolset.com/gitlab-duo-prompt-injection-flaws-show-how-ai-assistants-can-put-code-at-risk/">GitLab Duo Prompt Injection : What Happened and How to Reduce Risk</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Discussion links center on the risk that every GitLab instance may receive the same hidden instruction and that agents may be directed to follow a mutable external file. Participants also draw attention to the precedent of GitLab&\#x27;s 2024 CVE-2024-4099 fix and the broader vulnerability of AI agents to instructions embedded in untrusted content.
+
+**Tags**: `#GitLab`, `#Prompt Injection`, `#AI Security`, `#Supply Chain Security`
+
+---
+
+<a id="item-49"></a>
+## [Datasette GraphQL Plugin Adds AI-Assisted Query Building](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) ⭐️ 6.0/10
+
+Version 3.2a0 of the datasette-graphql plugin adds support for Datasette Agent, enabling the agent to help construct GraphQL queries against SQLite data exposed through Datasette. The accompanying demonstration also shows GPT-6.3 Astra devising a workaround for mistakenly denormalized pelican data. This integration combines a typed GraphQL interface for SQLite-backed Datasette instances with AI-assisted query construction. It could make complex API queries easier to create and broaden Datasette&\#x27;s usefulness for application development and data exploration. The plugin automatically exposes Datasette&\#x27;s SQLite databases through a GraphQL endpoint, while Datasette Agent can explore tables and assist with query formulation. The release is primarily a plugin integration and product demonstration, and the reported creative workaround was needed because the sample pelican data had been denormalized incorrectly.
+
+rss · Simon Willison \(AI 跨行业洞察\) · Dec 11, 23:52
+
+**Background**: Datasette is a tool for exploring and publishing data stored in SQLite, and its datasette-graphql plugin generates a GraphQL API from those databases. Datasette Agent is an open-source assistant that helps inspect tables, formulate read-only SQL queries, and analyze results, and it can also work with GraphQL through the new plugin support.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://datasette.io/plugins/datasette-graphql">datasette-graphql - a plugin for Datasette</a></li>
+<li><a href="https://agent.datasette.io/">Datasette Agent: an AI assistant for Datasette to help ...</a></li>
+<li><a href="https://datasette.io/blog/2026/datasette-agent/">Datasette Agent, an extensible AI assistant for Datasette</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Datasette`, `#GraphQL`, `#SQLite`, `#AI-assisted queries`, `#Datasette Agent`
+
+---
+
+<a id="item-50"></a>
+## [sqlite-utils 4.3 Adds CLI Migration Generation](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) ⭐️ 6.0/10
+
+sqlite-utils 4.3 extends the migration support introduced in version 4 with CLI commands that record schema changes in a migrations.py file instead of immediately modifying the database. Developers can generate or update migrations and then apply them to other copies of the same database with sqlite-utils migrate. This makes repeatable SQLite schema maintenance more accessible from the command line and reduces the risk of applying changes inconsistently across database copies. It is particularly useful for projects and teams that rely on SQLite but need version-controlled, reusable schema evolution. The -R option, short for --record, causes commands such as create-table and add-column to write the requested change to migrations.py rather than execute it directly. After the migration file is created, the sqlite-utils migrate &lt;database&gt; command applies its recorded changes to the target database.
+
+rss · Simon Willison \(AI 跨行业洞察\) · Dec 10, 23:29
+
+**Background**: A schema migration records structural changes to a database, such as creating a table or adding a column, so the same changes can be reproduced across environments. sqlite-utils added a Python-based migration system in version 4, and version 4.3 now adds the ability to create and update migration files through its CLI.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite - utils migrations , for repeatably applying schema changes to...</a></li>
+<li><a href="https://vanetools.com/blog/sqlite-utils-migrations-repeatable-schema-change">sqlite - utils Migrations : Repeatable Schema Changes for... | VaneTools</a></li>
+<li><a href="https://ghostii.ai/blog/what-sqlite-utils-4-0-means-for-database-schema-migrations">What sqlite - utils 4.0 Means for Database Schema Migrations</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#sqlite`, `#schema-migrations`, `#sqlite-utils`, `#database-management`, `#CLI`
+
+---
+
+<a id="item-51"></a>
+## [Hyprlabs Unveils Shape-Shifting Delivery Robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) ⭐️ 6.0/10
+
+Tim Kentley-Klay, a co-founder and former CEO of Zoox, has launched Hyprlabs, a startup developing the Roobot autonomous delivery robot. The company says customers pay no delivery fee while restaurants pay a flat 10% platform fee. The launch connects one of autonomous-driving&\#x27;s prominent founders with last-mile delivery, a commercial area where robots could reduce labor and fulfillment costs. Roobot&\#x27;s ability to move across roads, sidewalks, and indoor spaces could broaden delivery automation beyond curb-only deployments. Reported specifications include a road speed of up to 25 mph, curb climbing, autonomous building entry to collect orders, and a compact transformation mode. These capabilities are company claims, and the provided material offers no independent testing, deployment scale, launch date, or detailed technical validation.
+
+rss · TechCrunch AI · Dec 12, 00:11
+
+**Background**: Autonomous delivery robots are commonly used for last-mile logistics, the final step between a fulfillment point and a customer. Hyprlabs describes Roobot as operating across roads, sidewalks, and indoor environments, while its model shifts the direct delivery charge from customers to participating restaurants through a flat platform fee.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://tech.yahoo.com/transportation/articles/zoox-co-founder-newest-project-001121783.html">Zoox co-founder’s newest project is a shape - shifting delivery robot</a></li>
+<li><a href="https://hypr.co/hyprlabs/">HYPRLABS | Team</a></li>
+<li><a href="https://newsgather.com/news/zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot-e9dd9fdd6876ff8e950670caf843448a">Zoox co-founder’s newest project is a shape-shifting delivery robot</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#robotics`, `#autonomous delivery`, `#startups`, `#last-mile logistics`
+
+---
+
+<a id="item-52"></a>
+## [Nvidia’s Plan to Prevent AI Chip Diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) ⭐️ 6.0/10
+
+Nvidia CEO Jensen Huang told Congress for the third time in December that the company would change how it works with certain cloud partners to prevent Nvidia chips from being diverted to China. The plan follows reports that Blackwell semiconductors barred from export to China were installed in a Shanghai data center linked to Alice Huang. The proposal could make cloud customers and supply-chain partners more accountable for the end destinations of restricted AI chips. It also reflects the broader shift toward stronger enforcement mechanisms because existing U.S. export controls have not fully prevented advanced chips from reaching China. Huang described the approach as a significant change in Nvidia’s business practices with certain cloud partners, but the available reporting does not specify the tracking technology, contractual safeguards, or enforcement timeline. The immediate context is an alleged diversion of export-controlled Blackwell chips to a Shanghai data center linked to Alice Huang.
+
+rss · TechCrunch AI · Dec 10, 21:20
+
+**Background**: AI chip export controls restrict the sale of advanced semiconductors to specified countries and end users, with China and high-performance Nvidia GPUs having been a central focus since October 2022. Diversion refers to chips entering a prohibited market through an authorized customer or intermediary rather than through direct export by Nvidia. Cloud data centers have therefore become an important enforcement point because large AI-chip orders are delivered and operated through major cloud providers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">Here is Jensen Huang&#x27;s plan to stop Nvidia chip diversion</a></li>
+<li><a href="https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12">Jensen Huang Tells Congress How Nvidia Will Track AI Chips</a></li>
+<li><a href="https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html">Nvidia CEO Huang lays out sweeping export controls in statement to...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Nvidia`, `#Jensen Huang`, `#Semiconductors`, `#Chip Export Controls`, `#US Congress`
+
+---
+
+<a id="item-53"></a>
+## [Google Engineer Resigns Over Military AI and Development Pace](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) ⭐️ 6.0/10
+
+After 14 years at Google, engineer Jeff Klingner publicly resigned, citing the company&\#x27;s break with its anti-AI-weapons position and what he described as the &quot;reckless pace of AI development.&quot; His departure adds a prominent voice to internal criticism of Google&\#x27;s military AI contracts and safeguards. The resignation signals that debate over military AI has moved beyond policy language and into questions about employee accountability and corporate governance. It may increase pressure on Google to explain how it evaluates and enforces restrictions on high-risk government contracts amid increasingly rapid AI development. Google reportedly signed a classified Pentagon deal in April 2026 to provide AI models for sensitive work, despite employee concerns about the terms. The available reporting does not detail Klingner&\#x27;s role, the specific policy language he objected to, or how Google enforces its AI Principles in such contracts.
+
+rss · TechCrunch AI · Dec 10, 21:14
+
+**Background**: Google&\#x27;s AI Principles have historically restricted uses of AI related to weapons and mass surveillance. In April 2026, however, Google reportedly signed a classified Pentagon agreement to supply AI models for sensitive work, while Project Nimbus had also drawn employee protests over the company&\#x27;s provision of cloud computing and machine-learning tools for Israeli government and military use.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.reuters.com/technology/google-signs-classified-ai-deal-with-pentagon-information-reports-2026-04-28/">Google signs classified AI deal with Pentagon, The ...</a></li>
+<li><a href="https://thehill.com/policy/defense/5853488-google-pentagon-artificial-intelligence-ai-contract/">Google, Pentagon strike deal for artificial intelligence services</a></li>
+<li><a href="https://www.eff.org/deeplinks/2026/04/google-and-amazon-acknowledged-risks-and-ignored-responsibilities">Google and Amazon: Acknowledged Risks, and Ignored ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Ethics`, `#Google`, `#AI Governance`, `#Industry News`, `#Military AI`
+
+---
+
+<a id="item-54"></a>
+## [Gemini in Chrome Adds Automatically Applied AI Skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/) ⭐️ 6.0/10
+
+Chrome now allows Gemini in Chrome to automatically apply saved AI skills while performing browser tasks. Users can also create skills conversationally with Gemini and attach reference files alongside the instructions. 此次更新让可复用的 AI 提示词进一步发展为持久的浏览器工作流，用户执行重复任务时不必反复输入相同说明。对于经常开展类似研究、摘要或其他浏览器工作的用户，这可能提升 Gemini 的实用性。 Skills are reusable sets of instructions that tell Gemini how to carry out a specific task consistently, and the feature is rolling out to Gemini in Chrome on desktop. The report does not provide details about supported tasks, automatic-application controls, account requirements, regional availability, or privacy behavior.
+
+rss · TechCrunch AI · Dec 10, 18:49
+
+**Background**: Google’s original Chrome Skills feature let users save frequently used Gemini prompts and run them with one click. The new capability extends that model by allowing Gemini to create skills through chat, attach reference files, and automatically use saved instructions during browsing.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/">Turn your best AI prompts into one-click tools in Chrome</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">Gemini in Chrome can now automatically apply saved AI skills</a></li>
+<li><a href="https://agiledevelopers.net/blog/google-reusable-gemini-prompts-chrome-skills/">Google’s New Reusable Gemini Prompts in Chrome : Faster Answers...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Gemini`, `#Google Chrome`, `#AI Agents`, `#Browser Automation`, `#Product Update`
+
+---
+
+<a id="item-55"></a>
+## [Instinct AI Agent Comes to Google Messages via RCS](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) ⭐️ 6.0/10
+
+Instinct has partnered with Google to bring its AI agent into Google Messages with RCS support. Users can access the assistant in the native Android messaging app without downloading a separate application. This expands Instinct&\#x27;s distribution by embedding its assistant in a major native messaging platform, reducing friction for users who do not want to install another app. It also illustrates a broader trend toward AI agents being delivered through established messaging channels. The integration supports RCS, which enables richer features than traditional SMS/MMS, including high-resolution media, typing indicators, file sharing, and improved group chats. Instinct&\#x27;s agent was already available through iMessage, WhatsApp, SMS, Telegram, and email, so the Google Messages launch broadens an existing multi-channel strategy rather than introducing a new standalone service.
+
+rss · TechCrunch AI · Dec 10, 16:39
+
+**Background**: RCS, or Rich Communication Services, is a modern messaging protocol intended to replace basic SMS and MMS experiences with richer multimedia and interactive features. Google Messages is Android&\#x27;s native messaging app, and an RCS chatbot operates within that familiar conversation interface rather than inside a separate website widget or downloaded app. AI agents on messaging platforms can handle queries, transactions, and customer-support conversations at scale.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.android.com/articles/what-is-rcs-messaging/">Messaging with RCS on Android: What You Need to Know | Android</a></li>
+<li><a href="https://www.infobip.com/blog/rcs-and-vertex-ai">Automated conversations at scale with RCS and Vertex AI – Infobip</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">Instinct brings its AI agent to Google Messages with RCS support</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Agents`, `#Google Messages`, `#RCS`, `#Messaging`, `#Product Launch`
+
+---
+
+<a id="item-56"></a>
+## [Conduct Reaches $1.35 Billion Valuation for Enterprise AI Coding](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/) ⭐️ 6.0/10
+
+Conduct, a startup founded by three former Palantir executives, raised $100 million in a funding round led by Iconiq, valuing the company at $1.35 billion. Its valuation has risen 4.5-fold in less than six months as investors back its approach to helping large enterprises understand and update existing software with AI. The rapid valuation increase signals strong investor demand for AI tools aimed at enterprise software modernization rather than only conventional coding assistance. Conduct could benefit from large organizations struggling to understand and maintain sprawling legacy systems, while its valuation also raises expectations for execution in complex enterprise deployments. Conduct is focused on gaps that existing AI coding tools leave unaddressed, particularly helping enterprises map and update the software they already operate. The available report provides limited technical detail about its models, integrations, deployment model, customer results, and the investors beyond lead investor Iconiq.
+
+rss · TechCrunch AI · Dec 10, 13:00
+
+**Background**: Enterprise software modernization involves updating, replacing, or integrating older applications so they remain maintainable, secure, and compatible with current systems. Modernization platforms may use AI-assisted code analysis, automated documentation, low-code rebuilding, and API-led integration to make this work more efficient. Conduct applies AI to the broader challenge of helping large organizations understand and modify their existing software estates.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">Palantir alums hit $1.35B valuation betting on what AI coding ...</a></li>
+<li><a href="https://kodesage.ai/blog/enterprise-software-for-legacy-modernization">Best Enterprise Software for Legacy Modernization</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI coding tools`, `#software modernization`, `#startup funding`, `#enterprise AI`, `#Palantir alumni`
+
+---
+
+<a id="item-57"></a>
+## [Healthcare CEOs Took Home $4.3 Billion as Medical Bills Rose](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) ⭐️ 6.0/10
+
+STAT analyzed the realized gains of more than 350 healthcare CEOs and found that they collectively received $4.3 billion, averaging $17 million per CEO. The average represented a 19% increase from the prior year. The findings highlight a widening disparity between executive compensation and the financial burden placed on patients and healthcare consumers. The analysis also raises questions about corporate incentives and whether executive pay is sufficiently connected to affordability and broader public-health outcomes. The report calculates compensation using the actual realized gains from executives&\#x27; stock holdings rather than relying only on the figures companies report, which can produce higher estimates. One CEO received $514 million, while the overall average was $17 million across more than 350 executives.
+
+rss · Ars Technica · Dec 11, 22:44
+
+**Background**: Realized gains measure the value executives actually obtained from selling or exercising stock-based holdings, rather than the theoretical value of awards that may never become available to them. The methodology offers a more concrete view of executive pay, but it is not the same as measuring total compensation or establishing a direct causal link between executive earnings and medical prices.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/">As health care costs soar, one CEO’s pay hit $514 million | STAT</a></li>
+<li><a href="https://www.grantthornton.com/insights/articles/audit/2022/snapshot/november/pay-versus-performance-compensation-actually-paid">Pay versus performance: Compensation ‘actually paid’</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#healthcare`, `#executive-compensation`, `#medical-costs`, `#corporate-governance`
+
+---
+
+<a id="item-58"></a>
+## [Delivery Drone Noise Complaints Surge Across US Cities](https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/) ⭐️ 6.0/10
+
+FAA data indicates that registered drone-noise complaints surged as delivery-drone operations expanded into more US cities, reaching about 500 cities. In the first three quarters of 2026, the FAA recorded 469 complaints, compared with 165 for the entirety of 2025. Rapid drone expansion may turn aviation noise into a recurring urban quality-of-life issue affecting residents and shaping local regulation. Community-built flight trackers could also increase public oversight, although they may not measure acoustic impact directly. The reported complaint count rose to 469 in the first three quarters of 2026, nearly three times the 165 complaints recorded in all of 2025. Residents are developing DIY trackers to follow delivery-drone flights, while research emphasizes modeling tonal and broadband noise, routing, and population-weighted exposure.
+
+rss · Ars Technica · Dec 11, 19:25
+
+**Background**: Delivery drones are aircraft that transport packages without a pilot aboard, and their operations are governed by FAA aviation rules. Their noise can contain both tonal components and broadband sound, making community complaints and city-specific operating conditions relevant to regulation. Urban-noise research links flight routes and delivery demand to the number of residents exposed.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/">Noise complaints soar as delivery drones reach more US cities, FAA ...</a></li>
+<li><a href="https://synq-smoky.vercel.app/article/noise-complaints-surge-as-us-delivery-drones-expand-to-500-cities">Noise Complaints Surge as US Delivery Drones Expand to 500 Cities</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S1361920923000834">Virtual flight simulation of delivery drone noise in the ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#delivery drones`, `#noise pollution`, `#FAA regulation`, `#urban technology`, `#flight tracking`
+
+---
+
+<a id="item-59"></a>
+## [Court Allows FCC TV Ownership Cap Repeal to Proceed](https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/) ⭐️ 6.0/10
+
+A federal appeals court denied a request to delay the FCC’s repeal of the National Television Ownership Rule. The repeal is now set to take effect, although the court has not ruled on whether the FCC’s underlying action is lawful. The repeal could permit broadcasters to reach larger national audiences under one ownership group, affecting media consolidation, competition, and FCC oversight. The unresolved legality question could still shape how acquisitions and other ownership transactions are reviewed. The former national audience-reach cap generally barred commercial television licensees from reaching more than 39% of the national audience, subject to a UHF discount that could permit a 78% reach. Separate local-market ownership rules and antitrust scrutiny may still apply to proposed transactions.
+
+rss · Ars Technica · Dec 11, 19:05
+
+**Background**: The FCC’s national television ownership cap limits how much of the national audience one commercial television licensee group may reach. The agency and FCC Chairman Brendan Carr argue that the rule is outdated and that repeal can help local broadcasters counter the growing power of national programmers. Critics contend that Congress established the cap in federal law and that only Congress can change it.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/">Trump FCC repeal of TV ownership cap to take effect... - Ars Technica</a></li>
+<li><a href="https://www.lexvira.com/en/pulse/us-fcc-repeals-national-tv-ownership-cap">US FCC repeals national TV ownership cap | LexVira</a></li>
+<li><a href="https://www.parksassociates.com/blogs/home-systems-and-controls/fcc-eliminates-national-tv-ownership-cap-as-broadcasters-seek-greater-scale">FCC Eliminates National TV Ownership Cap as Broadcasters Seek...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#FCC`, `#media policy`, `#antitrust`, `#TV ownership`, `#regulation`
+
+---
+
+<a id="item-60"></a>
+## [myQ Revises Terms Over User Footage AI Rights](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/) ⭐️ 6.0/10
+
+myQ revised its terms of service after previously requiring users to grant the company irrevocable rights to footage captured by its devices, including for AI training. The change follows reporting that the earlier terms could extend even after users disabled AI features. The dispute highlights how connected home devices can turn ordinary security-camera recordings into commercially valuable training data. It also raises broader questions about whether users meaningfully control device-generated content, AI opt-outs, and the durability of privacy-related permissions. The earlier wording reportedly granted myQ irrevocable rights to content created through its cameras and expressly permitted use for AI training. Although the company has now revised its terms, the available report does not detail the replacement language, the revision’s scope, or whether existing footage and prior licenses are affected.
+
+rss · Ars Technica · Dec 11, 18:41
+
+**Background**: myQ is Chamberlain’s smart-home product ecosystem, including connected garage and security devices that can record video and other content. Terms requiring broad licenses for such material can affect users’ privacy because footage may depict homes, family members, vehicles, or other sensitive activity. AI training use expands the potential significance of that footage beyond ordinary device operation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/">myQ revises terms of service after seeking “irrevocable ...</a></li>
+<li><a href="https://www.technobezz.com/news/chamberlain-myq-permanent-data-license-ai-training">Chamberlain’s New myQ Terms Grant a Permanent Data License ...</a></li>
+<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">Chamberlain is giving itself a permanent license to your data ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI training`, `#data privacy`, `#terms of service`, `#consumer technology`, `#user data`
+
+---
+
+<a id="item-61"></a>
+## [First Possible Exomoons Identified, but Confirmation Remains Uncertain](https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/) ⭐️ 6.0/10
+
+Researchers may have identified the first candidates for exomoons, although the available information does not specify the objects, instruments, or observations involved. Their status as moons remains uncertain because even the claim that their host planet orbits a star is unverified. A confirmed exomoon would be the first securely identified moon orbiting an exoplanet beyond the Solar System, expanding the known diversity of planetary systems. The claim could also motivate more sensitive searches, but its current uncertainty limits any firm scientific conclusion. Exomoons can be sought through effects on transit light curves, including changes associated with a moon crossing its planet and statistical features in averaged transit data. No exomoon or exoring had been unequivocally validated in the cited 2017 review, while later work identifies optical interferometry and transit-signal preservation as promising approaches; the supplied item provides no technical evidence specific to these new candidates.
+
+rss · Ars Technica · Dec 11, 16:08
+
+**Background**: An exomoon is a natural satellite orbiting a planet outside the Solar System. Transit observations measure a star&\#x27;s brightness as a planet passes in front of it, and a moon may introduce additional or statistically detectable patterns in that light curve. Optical interferometry offers another route by measuring precise astrometric motion, but false positives and the need for independent confirmation make such discoveries difficult.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Exomoon">Exomoon - Wikipedia</a></li>
+<li><a href="https://link.springer.com/rwe/10.1007/978-3-319-30648-3_35-1">Detecting and Characterizing Exomoons and Exorings - Springer</a></li>
+<li><a href="https://arxiv.org/html/2509.15304v1">Astrometric exomoon detection by means of optical interferometry</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#astronomy`, `#exomoons`, `#exoplanets`, `#astronomical detection`
+
+---
+
+<a id="item-62"></a>
+## [NIH Director Alleges Manipulation in Havana Syndrome Research](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/) ⭐️ 6.0/10
+
+NIH Director Jay Bhattacharya said that research concerning Havana syndrome was manipulated and unethical. He said a separate investigation would be conducted outside the agency. The allegations raise serious concerns about research integrity within NIH and could affect how unexplained neurological incidents are investigated. An outside investigation may be intended to provide greater independence and credibility. The available report does not identify the manipulated studies, researchers, specific methods, or alleged misconduct findings. It also provides no timeline for the external investigation or details about who will conduct and oversee it.
+
+rss · Ars Technica · Dec 10, 22:31
+
+**Background**: Havana syndrome, also called anomalous health incidents, is a disputed medical condition involving unexplained neurological symptoms reported by some officials and their families since 2016. Researchers have investigated several possible causes, but the available material does not establish a consensus explanation. The ORI handles federally funded research-misconduct cases and can impose administrative actions when it finds misconduct under its procedures.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Havana_syndrome">Havana syndrome - Wikipedia</a></li>
+<li><a href="https://ori.hhs.gov/content/case_summary">Case Summaries | ORI - The Office of Research Integrity</a></li>
+<li><a href="https://casrai.org/guides/how-a-research-misconduct-investigation-works">Research Misconduct Investigation: The 5 Phases — CASRAI</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#NIH`, `#Havana syndrome`, `#research integrity`, `#public health`, `#scientific misconduct`
+
+---
+
+<a id="item-63"></a>
+## [Polymarket Challenges Utah’s Gambling Ban on Speech Grounds](https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/) ⭐️ 6.0/10
+
+Polymarket sued Utah after being forced to halt trading in the state. The company argues that the gambling ban violates First Amendment protections for speech. The case could clarify how states may regulate blockchain-based prediction markets and whether federal derivatives law preempts state gambling restrictions. Its outcome may affect Polymarket’s operations and the regulatory treatment of event contracts nationwide. Polymarket’s central argument is that the Utah restriction impermissibly regulates protected speech rather than merely enforcing a generally applicable gambling law. The reported material does not provide the complaint’s legal theories, requested remedies, or the specific contracts affected.
+
+rss · Ars Technica · Dec 10, 19:06
+
+**Background**: Prediction markets allow participants to trade contracts whose payouts depend on the outcome of real-world events. Their legal status remains contested: some states characterize sports-related contracts as gambling, while federal derivatives regulation may limit state authority. Under First Amendment doctrine, content-based restrictions on lawful, non-misleading expression generally receive the highest judicial scrutiny, although general laws that incidentally burden speech are treated differently.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.ncsl.org/state-federal/prediction-markets-a-new-frontier-in-state-regulatory-authority">Prediction Markets: A New Frontier in State Regulatory Authority</a></li>
+<li><a href="https://seqlegal.com/gambling-laws/us/prediction-markets/">Are Prediction Markets Legal? US Laws &amp; State Rules (2026)</a></li>
+<li><a href="https://law.justia.com/constitution/us/amendment-01/16-government-restraint-of-content-of-expression.html">Government Restraint of Content of Expression :: First Amendment ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Polymarket`, `#Prediction Markets`, `#First Amendment`, `#Gambling Regulation`, `#Legal Challenge`
+
+---
+
+<a id="item-64"></a>
+## [Gemini Notebook Upgrade Claims 93% Fewer Hallucinations](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/) ⭐️ 6.0/10
+
+Google upgraded Gemini Notebook with Gemini 4, promising faster responses, more accurate answers, and 93% fewer hallucinations. The update also introduces controls for how sources are used. The upgrade could make Gemini Notebook more useful for research, note-taking, and AI-assisted analysis where unsupported or incorrect claims undermine trust. The 93% reduction would be especially significant if it holds across varied tasks, sources, and evaluation methods. Google identifies Gemini 4 as the underlying model and says the upgrade improves response speed and source controls. However, the available summary does not specify the benchmark, baseline model, dataset, definition of “hallucination,” evaluation conditions, or whether the claim has been independently validated.
+
+rss · Ars Technica · Dec 10, 17:25
+
+**Background**: Gemini Notebook, formerly called NotebookLM, is a Google Labs research and note-taking tool that uses Gemini models and retrieval-augmented generation to answer questions about user-provided documents. In generative AI, a hallucination is an output that appears plausible but is factually wrong, fabricated, or unsupported by the available evidence. Source controls are relevant because grounding responses in selected materials can improve reliability, but the reported percentage remains dependent on Google&\#x27;s evaluation methodology.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/">Quality and speed upgrades in Gemini Notebook</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gemini_Notebook">Gemini Notebook</a></li>
+<li><a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/">Gemini Notebook upgrade promises 93% fewer... - Ars Technica</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Google Gemini`, `#AI hallucinations`, `#notebook`, `#generative AI`, `#product update`
+
+---
+
+<a id="item-65"></a>
+## [Why Dim Software Factories Are the Way Forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/) ⭐️ 6.0/10
+
+The article argues that AI-generated software will be more reliable when developed through carefully designed “dim software factories,” using principles borrowed from Toyota’s manufacturing quality system. It contrasts this constrained, quality-focused model with unconstrained automation that maximizes production volume. As coding agents become more capable, their value depends increasingly on how development workflows are structured rather than on raw code-generation speed. The argument could influence how engineering teams design agent pipelines, testing, review, and quality controls for AI-assisted development. The central analogy is Toyota’s shift from building vehicles for volume and fixing defects at the end to embedding quality throughout production. The excerpt does not specify the article’s exact implementation methods, metrics, or empirical results, so its impact remains a conceptual argument rather than a demonstrated deployment.
+
+rss · MIT Technology Review · Dec 11, 18:23
+
+**Background**: The Toyota Production System emphasizes just-in-time production, continuous improvement, waste reduction, and systematic quality control. In software, the analogous challenge is preventing coding agents from producing code quickly but accumulating errors, rework, code bloat, or technical debt. A “software factory” in this context means an agent-driven pipeline in which specifications, scenarios, tests, and automated harnesses guide code generation and validation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://factory.strongdm.ai/">StrongDM Software Factory</a></li>
+<li><a href="https://addyosmani.com/">Addy Osmani — Engineering , AI and Web Performance</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Search results show broadly favorable interest in software factories and agent-driven development, with developers envisioning teams that direct AI systems and build verification infrastructure. However, some commentary remains skeptical about AI-assisted engineering hype and highlights code bloat, technical debt, and the continued importance of engineering accountability and quality discipline.
+
+**Tags**: `#AI-assisted development`, `#software engineering`, `#software factories`, `#quality engineering`, `#automation`
+
+---
+
+<a id="item-66"></a>
+## [What Happens to Gas Stations During the EV Transition?](https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/) ⭐️ 6.0/10
+
+The article examines a study suggesting that widespread EV adoption will reduce demand for gasoline and diesel, causing many gas stations to close. It also considers how the remaining fueling infrastructure might be repurposed as most drivers switch to electric vehicles. Gas stations are concentrated roadside assets whose site value, grid connections, retail space, and maintenance capabilities may become useful for EV charging. Their transition could reshape local transportation infrastructure, fuel retail, and investment in charging networks. Search results indicate that gas stations can integrate EV chargers alongside liquid fuels rather than convert completely, especially at highway locations. Rapid charging uses higher-voltage, higher-wattage DC systems, while some chargers can also support vehicle-to-grid power export when the vehicle and equipment support it.
+
+rss · MIT Technology Review · Dec 10, 11:00
+
+**Background**: Gas stations currently store and dispense gasoline or diesel, while EV chargers draw electricity from the grid and convert it into power suitable for charging a vehicle. DC fast charging can replenish most compatible EVs substantially within less than an hour, making suitable roadside locations especially valuable. Vehicle-to-grid technology goes further by allowing compatible battery EVs to discharge stored electricity to serve local loads or the grid.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://vehiclecodex.com/will-gas-stations-convert-to-charging-stations/">Will gas stations convert to charging stations?</a></li>
+<li><a href="https://www.tdworld.com/electrification/article/21235415/potomac-edison-installs-four-new-ev-fast-charging-stations-in-maryland">Potomac Edison Installs Four New EV Fast - Charging Stations in...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Vehicle-to-grid">Vehicle -to- grid - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#electric vehicles`, `#gas stations`, `#transportation infrastructure`, `#energy transition`
+
+---
+
+<a id="item-67"></a>
+## [LiveWire Files for Chapter 11 Bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy) ⭐️ 6.0/10
+
+Electric motorcycle maker LiveWire filed for Chapter 11 bankruptcy after warning in October that substantial doubt existed about its ability to continue. The Harley-Davidson spin-off had been seeking solutions to recurring operating losses and negative cash flow, including a potential sale. LiveWire’s filing is a significant setback for electric-motorcycle commercialization and highlights the financing challenges facing EV startups. It also marks a low point for Harley-Davidson’s electric-vehicle ambitions after spinning LiveWire off as a standalone public company in 2022. Chapter 11 allows a financially distressed business to reorganize its debts under court supervision while continuing operations. LiveWire had already formed a restructuring committee to evaluate options such as a sale, and the supplied material does not specify a court-approved reorganization plan or creditor recovery terms.
+
+rss · The Verge · Dec 11, 19:55
+
+**Background**: LiveWire was Harley-Davidson’s electric motorcycle business before it was spun off in 2022 and became publicly traded through a merger with a special-purpose acquisition company. Chapter 11 is a bankruptcy process designed principally to reorganize a business’s finances and debt structure, rather than immediately liquidate it.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy">Harley - Davidson ’s electric motorcycle spin - off LiveWire filed for...</a></li>
+<li><a href="https://www.cnbc.com/2026/12/10/harley-davidsons-electric-motorcycle-business-livewire-files-for-bankruptcy-.html">Harley - Davidson &#x27;s electric motorcycle business LiveWire files for...</a></li>
+<li><a href="https://www.findlaw.com/bankruptcy/business-bankruptcy/chapter-11-bankruptcy.html">Chapter 11 Bankruptcy - FindLaw</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#electric motorcycles`, `#bankruptcy`, `#electric vehicles`, `#startup sustainability`, `#Harley-Davidson`
+
+---
+
+<a id="item-68"></a>
+## [Nvidia’s Growth Tests Its Internal Organization](https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/) ⭐️ 6.0/10
+
+A WIRED analysis reports that current and former Nvidia employees describe the company’s internal processes as messy and outdated. These accounts suggest that Nvidia’s rapid expansion has placed increasing strain on its organizational systems. Nvidia has built a highly centralized organization around executive leadership to preserve speed as it scaled into a major AI-chip company. The reported process problems could affect execution, employee experience, and its ability to sustain growth at enormous scale. The report is based on accounts from current and former employees rather than a specific product launch, benchmark, or new corporate announcement. The available summary provides no quantitative evidence, named organizational reforms, or direct comment from Nvidia.
+
+rss · Wired · Dec 11, 16:50
+
+**Background**: Nvidia historically operated like a relatively small company, using a highly centralized structure to support rapid product execution. Research on organizational scalability frames the challenge as maintaining smooth and fast growth while expanding coordination, processes, and management capacity.
+
+**Tags**: `#Nvidia`, `#Corporate Culture`, `#Organization`, `#Semiconductors`, `#AI`
+
+---
+
+<a id="item-69"></a>
+## [Federal Rules Effectively Ban Hemp THC Drinks and Gummies](https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/) ⭐️ 6.0/10
+
+New US federal restrictions effectively prohibit hemp-derived THC beverages and gummies, sharply curtailing a rapidly growing product category. The rules close the market-opening hemp loophole created by the 2018 Farm Bill. The restrictions threaten producers, retailers, and consumers that built businesses around hemp-derived THC products, while some states already impose stricter limits. They also reverse the broad access that hemp-infused products gained after the 2018 Farm Bill. Under federal law, cannabis derivatives can be classified as controlled marijuana even when the source plant is botanically hemp. Congress acted within a larger 2025 spending package, while an Illinois ban that took effect in June was reportedly stricter than the federal limits.
+
+rss · Wired · Dec 11, 12:00
+
+**Background**: The 2018 Farm Bill expanded the federal definition of hemp, allowing hemp-derived THC products to enter the mass market outside the licensed channels traditionally used for cannabis. These products made THC more widely accessible, but Congress later moved to close that loophole. Federal hemp status does not determine every issue: FDA requirements, state law, ingredients, labeling, product claims, and destination may still affect whether a particular product is lawful.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/">A government hemp ban takes effect today. Here&#x27;s what... - CBS News</a></li>
+<li><a href="https://www.bbc.com/news/articles/cm0qjyljzvx3o">What to know about the new US ban on popular hemp products</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/LSB/HTML/LSB11381.html">Changes to the Federal Definition of - Congress.gov</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Hemp Regulation`, `#THC Products`, `#Cannabis Policy`, `#Federal Policy`, `#Industry Impact`
+
+---
+
+<a id="item-70"></a>
+## [Flora’s Ivy Brings App-Connected Agents to Creative Work](https://www.wired.com/story/flora-ai-ivy-agent/) ⭐️ 6.0/10
+
+Flora unveiled Ivy, an AI agent that replaces a conventional chatbot prompt box with a visual digital whiteboard. The agent can connect to creative applications such as Photoshop and Figma to orchestrate multi-step workflows. Ivy represents an emerging shift from conversational assistants toward agent interfaces that can visually plan and coordinate work across existing creative software. This approach could make complex, tool-heavy creative processes easier to supervise and automate without requiring users to move everything into a single chatbot. The key product detail is Ivy’s app-connected, whiteboard-based interface, which provides a shared control surface for directing creative tasks. However, the available report is introductory and does not independently validate Ivy’s execution reliability, integration depth, pricing, or performance.
+
+rss · Wired · Dec 10, 14:00
+
+**Background**: A creative AI “harness” is an interface layer that helps users direct an agent across multiple applications and workflow stages rather than limiting it to text prompts. Standards such as the Model Context Protocol, which Figma describes as an open-source way for AI applications and agents to communicate with external systems, are part of the broader integration ecosystem. The supplied material also notes that multimodal agents can interact with graphical interfaces, although reliable control of interface elements remains a technical challenge.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://help.figma.com/hc/en-us/articles/32132100833559-Get-started-with-the-Figma-MCP-server">Get started with the Figma MCP server</a></li>
+<li><a href="https://arxiv.org/html/2509.13615v5">See, Think, Act: Teaching Multimodal Agents to Effectively Interact...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Agents`, `#Creative Tools`, `#Human-Computer Interaction`, `#Multimodal AI`, `#Startups`
+
+---
+
+<a id="item-71"></a>
+## [Samsung and Google’s Intelligent Eyewear Put Gemini on Your Face](https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/) ⭐️ 6.0/10
+
+Samsung and Google launched Intelligent Eyewear with Warby Parker and Gentle Monster, bringing the Gemini assistant, Google Lens, live translation, and an always-present camera to stylish everyday glasses. WIRED’s review found the glasses comfortable and visually unobtrusive, with useful AI features, but noted familiar privacy and product caveats. These glasses demonstrate that camera-enabled AI wearables can resemble ordinary eyewear rather than specialized technology, potentially making hands-free assistance mainstream. They also intensify concerns about bystander consent, facial recognition, and what happens to imagery captured in public. The glasses offer hands-free Gemini help, Google Lens visual search, real-time translation, open-ear speakers, and an ultra-wide 12 MP camera; published specifications also list up to nine hours of battery life. WIRED praised the sound quality and microphones while cautioning that the review covers early hardware and familiar limitations remain.
+
+rss · Wired · Dec 10, 14:00
+
+**Background**: Smart glasses combine an AI assistant, camera, microphones, and speakers in a frame that can be worn throughout the day. Gemini is Google’s AI assistant, while Google Lens can identify and provide information about objects seen through the camera, making the wearer’s surroundings an input for hands-free assistance.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://glasses.google/">Intelligent Eyewear with Gemini | Google</a></li>
+<li><a href="https://news.samsung.com/us/samsung-google-first-look-new-intelligent-eyewear/">Samsung and Google Give First Look at New Intelligent Eyewear</a></li>
+<li><a href="https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/">Warby Parker and Gentle Monster Intelligent Eyewear Review: Google ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#smart glasses`, `#Google Gemini`, `#Samsung`, `#wearables`, `#privacy`
+
+---
+
+<a id="item-72"></a>
+## [Counting JavaScript Characters Beyond String Length](https://dev.to/yehiaalzayet/string-length-lies-counting-characters-properly-in-javascript-408p) ⭐️ 6.0/10
+
+The article explains that JavaScript&\#x27;s \`.length\` measures UTF-16 code units rather than user-perceived characters, so a family emoji can report a length of 8. It demonstrates three counting methods—UTF-16 code units, Unicode code points, and grapheme clusters—and uses \`Intl.Segmenter\` to count graphemes. Using \`.length\` directly can produce incorrect validation limits, remaining-character counters, and truncation results for names, titles, and other internationalized or emoji-containing text. Choosing the appropriate counting unit helps applications align stored text with limits imposed by databases, messaging platforms, or user interfaces. UTF-16 represents some Unicode code points with two code units, while a grapheme cluster can combine multiple code points through combining marks, emoji modifiers, flags, or zero-width joiners. The shown \`Intl.Segmenter\` configuration uses \`\{ granularity: &quot;grapheme&quot; \}\`; for environments without that API, libraries such as \`unicode-segmenter\` are alternatives.
+
+rss · Dev.to · Dec 12, 09:55
+
+**Background**: JavaScript strings are sequences of UTF-16 code units, so \`.length\` reflects the encoding rather than the number of marks a person sees in text. Unicode code points are larger units that can represent a single character, while extended grapheme clusters approximate user-perceived characters and may include several code points. Unicode Standard Annex \#29 defines the default rules for locating grapheme cluster boundaries.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/UTF-16">UTF - 16 - Wikipedia</a></li>
+<li><a href="https://otus.ru/journal/utf-16-chto-eto-takoe-i-chem-ona-otlichaetsya-ot-utf-8/">UTF - 16 : как работает кодировка и отличия от UTF-8 | Otus</a></li>
+<li><a href="https://www.unicode.org/reports/tr29/">UAX #29: Unicode Text Segmentation</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#javascript`, `#unicode`, `#string-handling`, `#emoji`, `#internationalization`
+
+---
+
+<a id="item-73"></a>
+## [Human Approval Gates Make AI Agent Automation Safer](https://dev.to/xgame92/agents-propose-people-approve-the-approval-gate-that-makes-ai-automation-safe-to-run-5abj) ⭐️ 6.0/10
+
+The article presents a production pattern in which AI agents draft social posts, classify inbox messages, and propose tracker updates without performing external actions themselves. Each proposal remains pending until a human approves, edits, or rejects it in a review interface. This approval gate limits the damage caused by confident but incorrect agent outputs, such as fabricated prices, expired credentials, or erroneous announcements. It also shifts automation from unsupervised action to reviewable proposals, making failures less likely to reach customers or the public. The design uses three patterns: draft instead of send, obtain approval on each proposed post rather than on the overall workflow, and place agent work in a shared visible tracker to avoid duplication. The main trade-off is latency, so real-time customer-facing use cases require narrower permissions; the key question is who detects an error first.
+
+rss · Dev.to · Dec 12, 09:52
+
+**Background**: Human-in-the-loop approval gates are established controls in agentic AI: an agent pauses a defined action so an authorized person can approve, reject, edit, or escalate it. Draft-only workflows are especially suitable for marketing, customer communication, and other high-impact external actions, while lower-risk failures may instead be handled through monitoring and alerts.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.dataknobs.com/agentic-ai/13-ai-agent-human-in-the-loop.html">Human-in-the-Loop AI Agents: Approval Gates &amp; Audit</a></li>
+<li><a href="https://www.openlegion.ai/en/learn/human-in-the-loop-ai-agents">Human in the Loop AI Agents: Approval Gates, Interrupts, and ...</a></li>
+<li><a href="https://iamstackwell.com/posts/ai-agent-approval-queue/">AI Agent Approval Queue: How to Review High-Risk Actions ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI-agents`, `#human-in-the-loop`, `#workflow-automation`, `#AI-safety`, `#production-ml`
+
+---
+
 <a id="item-74"></a>
-## [Flora’s Ivy Brings AI Agents to a Visual Creative Canvas](https://www.wired.com/story/flora-ai-ivy-agent/) ⭐️ 6.0/10
+## [Fixing Tesseract.js Nutrition Label OCR Errors](https://dev.to/yxcerk/browser-only-nutrition-label-ocr-with-tesseractjs-v5-the-bold-helvetica-55g-559-bug-54c8) ⭐️ 6.0/10
 
-Flora introduced Ivy, an AI agent that uses a digital whiteboard instead of a conventional chatbot prompt box. It can connect to and orchestrate creative tools such as Photoshop and Figma. Ivy reflects a broader shift from conversational prompting toward visual, app-connected workflows in which agents coordinate tools and artifacts. This could make AI more useful for professional designers, but the product remains a feature-focused offering rather than a broadly validated technical breakthrough. The central interface is a digital whiteboard that provides shared visual context for directing creative work across connected applications. The supplied material does not disclose Ivy’s underlying models, supported actions, pricing, availability, or evaluation results.
+The article presents a client-side Tesseract.js v5 pipeline that extracts per-100g nutrition data from supplier-label photos without uploading images to a server. Testing on three real FDA Nutrition Facts reference images exposed failures hidden by synthetic fixtures, including the misreading of bold Helvetica “55g” as “559,” which were addressed with preprocessing and deterministic parsing fixes. Browser-only OCR can reduce infrastructure and per-request API costs while keeping ingredient images on the user’s device. The case study also demonstrates why production-oriented OCR evaluation needs realistic label images, since typography and formatting can defeat pipelines that pass clean text fixtures. Small images are upscaled in Canvas to about 1400–2400 pixels wide, capped at 3600 pixels tall, composited onto a white background, and converted to high-contrast grayscale before recognition. The script is lazy-loaded only when the importer opens, and the article uses the fixed wording, ordering, and units required by FDA 21 CFR 101.9 for deterministic post-processing rather than an LLM.
 
-rss · Wired · Dec 10, 14:00
+rss · Dev.to · Dec 12, 09:48
 
-**Background**: AI agent orchestration refers to coordinating agents or tools so that they can execute different parts of a workflow under a central controller. Visual canvases offer an alternative to prompt-only chat by representing steps, designs, and feedback directly in a shared workspace. Figma is also developing agents that operate in its collaborative canvas, indicating that major creative-tool vendors are pursuing similar interfaces.
+**Background**: Tesseract.js brings the Tesseract OCR engine to browsers and Node.js through a WebAssembly implementation. OCR converts pixels into text, but recognition accuracy depends on factors such as resolution, contrast, font weight, and layout. Nutrition labels are a comparatively structured target because FDA regulations prescribe standardized wording, ordering, and units, allowing parsed values to be mapped more reliably than in arbitrary documents.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.ibm.com/think/topics/ai-agent-orchestration">What is AI Agent Orchestration ? | IBM</a></li>
-<li><a href="https://www.figma.com/">Figma : The collaborative canvas for design, code, and AI</a></li>
-<li><a href="https://phygital.plus/learn/node-based-ai-workflow/">Node-Based AI Workflows — Visual Nodes &amp; Automation | Phygital+</a></li>
+<li><a href="https://github.com/naptha/tesseract.js">GitHub - naptha/ tesseract . js : Pure Javascript OCR for more than 100...</a></li>
+<li><a href="https://tesseractocr.org/">Tesseract OCR — Free Open Source OCR Engine (Download)</a></li>
+<li><a href="https://dev.to/karthik_valluri_832bd99be/i-ran-two-ocr-engines-and-a-bert-model-entirely-in-the-browser-heres-what-i-learned-31m">I ran two OCR engines and a BERT model entirely in the browser ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Agents`, `#Creative Tools`, `#Multimodal Interfaces`, `#Workflow Automation`, `#Startups`
-
----
-
-<a id="item-75"></a>
-## [Gemini Smart Glasses Bring AI to Your Face](https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/) ⭐️ 6.0/10
-
-Samsung and Google’s Intelligent Eyewear puts the Gemini assistant on the user’s face, combining wearable cameras, microphones, speakers, and multimodal AI. WIRED’s review gives the glasses a 6.0/10 score while emphasizing the privacy implications of wearing a camera in public. Camera-equipped AI glasses could make conversational, context-aware assistance a hands-free everyday feature rather than a niche experiment. Their success, however, will depend heavily on whether users and bystanders can trust the devices’ recording and data-handling practices. The glasses can use outward-facing visual input and spoken language to provide contextual responses through Gemini, while device cameras and microphones create substantial privacy exposure. The review frames the product as a practical wearable AI experience, but gives it only a 6.0/10 because convenience is weighed against public-camera concerns.
-
-rss · Wired · Dec 10, 14:00
-
-**Background**: Gemini-powered smart glasses are wearable devices that use cameras, microphones, and computer vision to give an AI assistant context about the wearer’s surroundings. In publicly available descriptions, users can speak naturally to Gemini, which interprets visual information and spoken language before responding through onboard speakers. This creates convenience, but it also raises questions about hidden recording, facial recognition, bystander consent, and where visual and audio data are stored.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://grokipedia.com/page/Gemini-powered_smart_glasses">Gemini-powered smart glasses — Grokipedia</a></li>
-<li><a href="https://campustechnology.com/articles/2026/05/22/google-unveils-android-xr-smart-glasses-powered-by-gemini-ai.aspx">Google Unveils Android XR Smart Glasses, Powered by Gemini AI</a></li>
-<li><a href="https://www.visiblecompute.com/blog/smart-glasses-privacy-concerns-2026/">Smart Glasses Privacy Concerns in 2026 - visiblecompute.com</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#smart glasses`, `#Google Gemini`, `#Samsung`, `#computer vision`, `#privacy`
-
----
-
-<a id="item-76"></a>
-## [Gel Introduces a Graph-Relational Database](https://github.com/geldata/gel) ⭐️ 6.0/10
-
-Gel is an open-source graph-relational database that combines object types, links, and relational database foundations. It includes a query language, migrations, client libraries, a command-line tool, and a managed cloud service. Gel seeks to offer a more ergonomic alternative to SQL while retaining type safety, performance, reliability, and transactional behavior. Its graph-relational model may help developers represent connected data without abandoning familiar relational database capabilities. Gel models data as strongly typed objects with set-valued scalar properties and links to other objects, rather than solely as relational tables. The project is positioned as a successor to traditional relational databases and also supports PostgreSQL-oriented infrastructure, but the submitted discussion provides little technical detail or evidence of broad adoption.
-
-rss · Hacker News \(best\) · Dec 12, 07:36
-
-**Background**: A graph-relational database represents strongly typed objects that contain scalar properties and links to related objects, combining relational storage concepts with graph-like navigation. Gel describes itself as a spiritual successor to relational databases, emphasizing SQL&\#x27;s type safety, performance, reliability, and transactional properties while introducing an object-oriented model and composable query language.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.geldata.com/blog/the-graph-relational-database-defined">The graph-relational database, defined | Gel Blog</a></li>
-<li><a href="https://docs.geldata.com/">Overview | Learn | Gel Docs</a></li>
-<li><a href="https://github.com/geldata/gel">GitHub - geldata/gel: Gel supercharges Postgres with a modern ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#graph-database`, `#relational-database`, `#database-engine`, `#open-source`, `#data-modeling`
-
----
-
-<a id="item-77"></a>
-## [PQSee: A tcpdump-like tool for measuring post-quantum crypto traffic](https://github.com/ncsa/pqsee) ⭐️ 6.0/10
-
-The National Center for Supercomputing Applications \(NCSA\) released PQSee, an open-source tool that measures how much of a network&\#x27;s traffic uses post-quantum cryptography \(PQC\) in TLS and SSH. It can read Zeek logs, a raw packet capture, or a live network interface and reports which PQC algorithms appear and how often. As organizations begin deploying hybrid PQC key exchange in TLS and SSH, network operators need visibility into whether quantum-resistant cryptography is actually in use and where classical-only handshakes remain. PQSee gives researchers and IT teams a lightweight, tcpdump-style way to track PQC adoption rates and assess migration readiness across an environment. PQSee operates on Zeek logs, PCAP files, or live interfaces, focusing specifically on TLS and SSH handshakes where PQC algorithms such as ML-KEM \(and hybrid combinations\) are negotiated. The repository offers little technical documentation and has drawn minimal community validation, and PQC-encrypted traffic still cannot be decrypted, so monitoring is currently the practical way to detect and control PQC usage.
-
-rss · Hacker News \(best\) · Dec 12, 06:38
-
-**Background**: Post-quantum cryptography refers to algorithms designed to resist attacks by a future quantum computer, which could break widely used public-key schemes like RSA and ECC; NIST has already standardized such algorithms for migration. In practice, these new algorithms are being deployed as hybrid key exchanges alongside classical ones in TLS and SSH, so both endpoints must agree on PQC support. Because quantum-safe traffic cannot yet be decrypted by security appliances, monitoring PQC activity on the network has become a recommended practice for security teams.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/ncsa/pqsee">GitHub - ncsa/pqsee: This repository contains data and source ...</a></li>
-<li><a href="https://pqsee.com/about-pqsee/">About PQSee | PQSee | National Center for Supercomputing ...</a></li>
-<li><a href="https://docs.paloaltonetworks.com/network-security/decryption/administration/post-quantum-cryptography-decryption/detection-control-post-quantum-cryptography">Post-Quantum Cryptography Detection and Control - TechDocs</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The Hacker News submission drew only one point and one comment, indicating very limited community engagement. The coverage is thin and the project provides little technical detail, so reception remains largely unvalidated beyond its basic premise of making PQC adoption measurable.
-
-**Tags**: `#post-quantum cryptography`, `#network security`, `#traffic analysis`, `#open source`, `#cryptography`
-
----
-
-<a id="item-78"></a>
-## [Comparing Unaligned and Jailbroken Language Models](https://dev.to/xiuai/uncensored-vs-abliterated-vs-fine-tuned-vs-jailbreak-calling-unaligned-models-over-standard-apis-1kid) ⭐️ 6.0/10
-
-The article distinguishes four commonly conflated approaches—uncensored models, abliterated checkpoints, refusal-filtered fine-tunes, and prompt-level jailbreaks—and explains where each intervention occurs. It also claims that hosted unaligned models can be called through standard OpenAI or Anthropic SDKs by changing the model identifier. Engineering and security teams may need models to process sensitive material without excessive refusals, but choosing the wrong mechanism can make behavior less reliable and weaken safety controls. Understanding these differences helps teams evaluate capability, consistency, and deployment risk before integrating such models into production workflows. Uncensored is an umbrella category for models without baked-in refusal behavior; abliteration removes an internal refusal direction from model weights without full retraining, while refusal-filtered fine-tuning uses SFT or DPO data to rewrite refusals. A jailbreak changes only the prompt or inference layer, so its reliability may depend on phrasing and multi-turn consistency, whereas weight-level methods generally offer steadier behavior but may alter reasoning quality or require substantial safety work.
-
-rss · Dev.to · Dec 12, 07:54
-
-**Background**: Safety-aligned models can exhibit exaggerated refusals on harmless requests containing sensitive terminology, which disrupts moderation, red-team, and NLP workflows. XSTest contains 250 safe prompts and 200 unsafe contrast prompts, while OR-Bench scales the evaluation to 80,000 seemingly sensitive benign prompts across 32 models from eight families. The article positions these benchmarks as tools for measuring over-refusal, not as complete judgments of model safety.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://atmoscompute.com/blog/jailbreak-ai-vs-uncensored-llm">AI Jailbreak vs Uncensored LLM: Key Differences - AtmosCompute</a></li>
-<li><a href="https://muchdevsuchcode.github.io/abliteration/">Abliteration — remove the refusal direction from any LLM</a></li>
-<li><a href="https://arxiv.org/html/2409.18169v5">Harmful Fine - tuning Attacks and Defenses for Large Language...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#LLM Alignment`, `#Model Jailbreaks`, `#Fine-Tuning`, `#LLM APIs`, `#Safety Evaluation`
-
----
-
-<a id="item-79"></a>
-## [Altman Pauses as AI Swarms and Math Scale](https://dev.to/turodo100/10000-ai-agents-why-altman-hit-pause-2p3p) ⭐️ 6.0/10
-
-Sam Altman said a swarm of 10,000 autonomous agents could produce a 250,000-page mathematical proof within hours, using frontier models to generate tens of millions of lines of Lean code for verification. He also reportedly delayed OpenAI&\#x27;s screenless Jony Ive hardware project from 2026 to 2027 while advocating common limits on self-improving AI. Large-scale agent orchestration paired with machine-checkable proofs could substantially change mathematical research and other domains where outputs can be automatically verified. The hardware delay and Altman&\#x27;s safety warning also highlight that rapid software gains do not eliminate supply-chain constraints or the governance challenges of advanced AI. Lean is a proof assistant and functional programming language that checks formal proofs step by step, making it relevant to claims that AI-generated mathematics can be machine-verified. However, the report is largely a secondary recap and provides limited primary-source detail, experimental methodology, or independent validation for the claimed proof scale and timing.
-
-rss · Dev.to · Dec 12, 07:54
-
-**Background**: An AI agent is a model-driven system that can carry out tasks, while a multi-agent swarm coordinates many agents in parallel. Lean formalizes mathematics in a machine-checkable language, allowing a proof to be rejected if any step is invalid; research has demonstrated models that generate Lean proofs, but the source does not substantiate the specific 250,000-page result. OpenAI&\#x27;s Jony Ive project concerns a screenless AI device, with Ive&\#x27;s participation publicly confirmed in 2024.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arxiv.org/html/2503.04772v1">Generating Millions Of Lean Theorems With Proofs By Exploring...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Lean_%28proof_assistant%29">Lean ( proof assistant) - Wikipedia</a></li>
-<li><a href="https://www.macrumors.com/2024/09/23/jony-ive-working-on-new-device-openai/">Jony Ive Confirms Involvement in AI Hardware Project With OpenAI</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Agents`, `#OpenAI`, `#Mathematical Reasoning`, `#AI Safety`, `#Hardware`
-
----
-
-<a id="item-80"></a>
-## [IAM-Enforced Tenant Isolation for Shared Amazon S3](https://dev.to/sascha-ms/stop-trusting-a-prefix-let-iam-keep-s3-tenants-apart-2cn0) ⭐️ 6.0/10
-
-The article proposes replacing convention-based S3 key prefixes with IAM-enforced tenant boundaries. A validated JWT tenant claim becomes an STS session tag, and an IAM policy limits object access to the matching tenant prefix. This reduces the risk that an application bug, administrative route, or helper script will expose one customer&\#x27;s files to another. It also provides a scalable isolation pattern for SaaS services hosting many tenants in one S3 bucket. The Lambda function must derive the tenant ID only from a validated token, assume a data role through STS, and attach a tenantId session tag; its own role receives no S3 permissions. Policy details are critical: the resource pattern must include a trailing slash before the wildcard, and s3:ListBucket requires a separate condition on s3:prefix to prevent filename disclosure.
-
-rss · Dev.to · Dec 12, 07:52
-
-**Background**: AWS identifies bucket-per-tenant, access-point-per-tenant, and shared-bucket prefix-per-tenant as common multi-tenant storage designs. Separate buckets can satisfy physical-separation or separate-key requirements, while access points are suited to a smaller number of substantial tenants; prefix layouts are often practical for many similar tenants. S3 access points can also use IAM resource policies, but shared-prefix designs need carefully enforced conditions on both object operations and bucket listing.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://aws.amazon.com/blogs/storage/design-patterns-for-multi-tenant-access-control-on-amazon-s3/">Design patterns for multi-tenant access control on Amazon S3</a></li>
-<li><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-points-policies.html">Configuring IAM policies for using access points - Amazon ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AWS S3`, `#IAM`, `#multi-tenancy`, `#cloud security`, `#access control`
-
----
-
-<a id="item-81"></a>
-## [Why Blocking Code Undermines FastAPI Async Endpoints](https://dev.to/omkar270048/why-async-def-in-fastapi-might-actually-be-slowing-down-your-api-36dh) ⭐️ 6.0/10
-
-The article explains that FastAPI runs \`def\` endpoints in a worker thread pool but executes \`async def\` endpoints directly on the event loop. It warns that blocking calls inside \`async def\`, including synchronous HTTP requests, database drivers, SDKs, and CPU-heavy work, can starve the event loop and produce severe latency under concurrent traffic. Declaring every handler with \`async def\` does not guarantee better performance; the chosen handler style must match the behavior of its underlying I/O and computation. This distinction affects throughput, tail latency, and responsiveness across all requests handled by the same worker. FastAPI delegates ordinary \`def\` endpoints to an AnyIO-managed thread pool, allowing the event loop to remain available even when one worker is blocked. For \`async def\`, code should regularly yield control through \`await\`; alternatively, synchronous or CPU-bound work can be delegated to a thread or executor, while genuinely non-blocking operations should use asynchronous clients and drivers.
-
-rss · Dev.to · Dec 12, 07:51
-
-**Background**: FastAPI is built on Starlette and AnyIO, and its asynchronous execution model depends on an event loop that coordinates many coroutines in one thread. Blocking I/O prevents that thread from accepting connections or advancing other tasks, whereas thread-pool execution isolates blocking calls at the cost of thread-management overhead. Thread-pooled handlers must also be designed to be thread-safe.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://starlette.dev/threadpool/">Thread Pool - Starlette</a></li>
-<li><a href="https://retainhq.app/roadmaps/python-backend/learn/async-vs-def-endpoints">async vs def Endpoints · Python Backend | RetainHQ</a></li>
-<li><a href="https://stackoverflow.com/questions/70123888/using-async-def-vs-def-in-fastapi-and-testing-blocking-calls">Using ` async def ` vs ` def ` in FastAPI and testing blocking c...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#FastAPI`, `#AsyncIO`, `#Python`, `#API Performance`, `#Concurrency`
-
----
-
-<a id="item-82"></a>
-## [Lemon Squeezy Shutdown Forces SaaS Payment Fee Comparisons](https://dev.to/addictor_dev/lemon-squeezy-shuts-down-march-31-2027-real-effective-fee-math-across-polar-paddle-creem-dodo-3no5) ⭐️ 6.0/10
-
-Lemon Squeezy stopped accepting new signups on November 16, 2026, and will permanently shut down checkouts and renewals on March 31, 2027. The analysis compares effective fees for Polar, Paddle, Creem, Dodo Payments, Stripe Managed Payments, and Stripe DIY across nine billing stacks. SaaS operators using Lemon Squeezy must migrate billing before the shutdown, and headline percentage-plus-fixed fees can understate total costs once international surcharges, currency conversion, subscriptions, PayPal, and payouts are included. The comparison also highlights Stripe Managed Payments&\#x27; promotional 1.5% Merchant of Record rate ending on December 1, 2027, when the stated rate rises by 2 percentage points. For the stated benchmark of $10,000 monthly recurring revenue, a $29 average order value, 45% non-US buyers, and 15% PayPal usage, the visible table reports effective rates of 6.03% for Stripe DIY, 6.05% for Polar Pro, 6.23% for Creem, 6.33% for Stripe Managed Payments under promotion, 6.48% for Polar Growth, and 6.72% for Paddle. The post says its underlying fee schedules, dataset, and Python CLI were open-sourced, but the supplied content is truncated and does not expose the full Dodo Payments row or the complete methodology.
-
-rss · Dev.to · Dec 12, 07:51
-
-**Background**: A Merchant of Record sells the merchant&\#x27;s product to the customer and generally handles sales tax, VAT, refunds, disputes, and related compliance obligations, whereas a conventional payment processor such as Stripe Payments leaves the merchant responsible for those tasks. Stripe Managed Payments is a Stripe Merchant of Record offering that can handle sales tax, VAT, and GST compliance in more than 80 countries. Effective payment cost therefore depends on transaction mix and stacked charges, not merely the advertised base rate.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://zeroraised.com/blog/merchant-of-record-vs-payment-processor">Merchant of Record vs Payment Processor : Which Should You Use?</a></li>
-<li><a href="https://docs.stripe.com/payments/managed-payments">Managed Payments | Stripe Documentation</a></li>
-<li><a href="https://docs.stripe.com/changelog/clover/2026-02-25/managed-payments">Introduces Managed Payments, Stripe&#x27;s merchant of record</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Merchant of Record`, `#Payment Processing`, `#SaaS`, `#Pricing Analysis`, `#Stripe`
+**Tags**: `#Tesseract.js`, `#OCR`, `#Computer Vision`, `#Browser Processing`, `#Data Extraction`
 
 ---
