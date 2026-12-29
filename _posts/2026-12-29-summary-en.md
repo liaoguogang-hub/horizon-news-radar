@@ -5,895 +5,833 @@ date: 2026-12-29
 lang: en
 ---
 
-> From 146 items, 55 important content pieces were selected
+> From 166 items, 56 important content pieces were selected
 
 ---
 
-1. [Ansible Galaxy Registry Breached](#item-1) ⭐️ 9.0/10
-2. [Anthropic Engineer Confirms Claude Desktop Trojan Mechanism](#item-2) ⭐️ 9.0/10
-3. [Practical SHA-512 Collisions Reach 38 Steps](#item-3) ⭐️ 9.0/10
-4. [Time to DeClaude](#item-4) ⭐️ 8.0/10
-5. [OpenSSH 10.7 Expands Security Fixes and Post-Quantum Transition](#item-5) ⭐️ 8.0/10
-6. [Researchers Hack Starlink User Terminal, Prompting Same-Day Fix](#item-6) ⭐️ 8.0/10
-7. [US Launches Airstrikes on Cuba](#item-7) ⭐️ 8.0/10
-8. [FastAPI Adds Native MCP Support Through FastMCP](#item-8) ⭐️ 8.0/10
-9. [Morris Worm Source Code Recovered After 38 Years](#item-9) ⭐️ 8.0/10
-10. [DIY Power Analysis Breaks AES Without ChipWhisperer](#item-10) ⭐️ 8.0/10
-11. [ReFlex Brings Refinement Verification to Rust Distributed Systems](#item-11) ⭐️ 8.0/10
-12. [Trump Lets Tougher AI Chip Export Controls Become Law](#item-12) ⭐️ 8.0/10
-13. [Linux man-pages Maintenance Faces Funding Crisis](#item-13) ⭐️ 7.0/10
-14. [Anthropic “Wall of Shame” Draws Debate Over Accountability](#item-14) ⭐️ 7.0/10
-15. [Claymation with Three.js Brings Stop Motion to the Browser](#item-15) ⭐️ 7.0/10
-16. [Inside a DeepSeek Engineer’s Mindset](#item-16) ⭐️ 7.0/10
-17. [QBASIC Returns to the Browser with Virtual Hardware](#item-17) ⭐️ 7.0/10
-18. [Anthropic Faces Unverified Research Attribution and Account Ban Claims](#item-18) ⭐️ 7.0/10
-19. [A Mental Model for Lock-Free Programming](#item-19) ⭐️ 7.0/10
-20. [Facebook Research Releases Open-Source Stem Fission Model](#item-20) ⭐️ 7.0/10
-21. [Open-Source AI Vendor Procurement Kit and CLI](#item-21) ⭐️ 7.0/10
-22. [Breakable RSA Keys Found in Chinese Passport Certificates](#item-22) ⭐️ 7.0/10
-23. [JSON Huang Accelerates JSON Parsing with GPU Prefix Scans](#item-23) ⭐️ 7.0/10
-24. [False Sharing Beyond Adjacent Memory Locations](#item-24) ⭐️ 7.0/10
-25. [Agentic Engineering Forces Open-Source Communities to Confront Change](#item-25) ⭐️ 7.0/10
-26. [AI-Assisted Payment Attack Raises Asia-Pacific Cyber Alert](#item-26) ⭐️ 7.0/10
-27. [Far-UVC Light Promises Safer Indoor Air](#item-27) ⭐️ 7.0/10
-28. [How China’s EVs Became a Strategic Threat to the US](#item-28) ⭐️ 7.0/10
-29. [Cuba’s Alleged Drone Program May Be Overstated](#item-29) ⭐️ 7.0/10
-30. [SK Hynix Begins 8-Layer HBM4E Mass Production](#item-30) ⭐️ 7.0/10
-31. [Vendor AI Plugins Bring Unreviewed Runbooks to Production](#item-31) ⭐️ 7.0/10
-32. [Paired Tests Outperform Score-Only Prompt Evaluation](#item-32) ⭐️ 7.0/10
-33. [Works Entering the U.S. Public Domain in 2027](#item-33) ⭐️ 6.0/10
-34. [Scaling Git Beyond the Repository Server Bottleneck](#item-34) ⭐️ 6.0/10
-35. [Custom FM Radio Cartridge Built for Game Boy](#item-35) ⭐️ 6.0/10
-36. [Jucheware Reveals Software Used by North Korean IT Workers](#item-36) ⭐️ 6.0/10
-37. [Exploring the Obscure Hardware-Accelerated Jazelle JVM](#item-37) ⭐️ 6.0/10
-38. [cargo-portable Simplifies Rust Cross-Compilation](#item-38) ⭐️ 6.0/10
-39. [Serving Git Repositories with Static Hosting](#item-39) ⭐️ 6.0/10
-40. [AI Could Replace Junior Coding Jobs With Security Work](#item-40) ⭐️ 6.0/10
-41. [Can a Word Game Help Measure Frontier AI?](#item-41) ⭐️ 6.0/10
-42. [Google Adds Gemini Cryptography Safety Guardrails](#item-42) ⭐️ 6.0/10
-43. [Springer Nature Websites Offline After Cybersecurity Incident](#item-43) ⭐️ 6.0/10
-44. [Pigeons Spread Predator Alerts Through Shared Gaze](#item-44) ⭐️ 6.0/10
-45. [AI Reshaped Security in 2026](#item-45) ⭐️ 6.0/10
-46. [AI Writing Is Eroding Trust in Published Prose](#item-46) ⭐️ 6.0/10
-47. [The AI Race Heads Where?](#item-47) ⭐️ 6.0/10
-48. [Oil Companies Emerge as Carbon-Removal Buyers](#item-48) ⭐️ 6.0/10
-49. [The Most Dangerous Online Actors of 2026](#item-49) ⭐️ 6.0/10
-50. [Cold Fusion Returns as a Probe of New Physics](#item-50) ⭐️ 6.0/10
-51. [Home 3D Printing Turns AI Into a Manufacturing Tool](#item-51) ⭐️ 6.0/10
-52. [K23 Explores a WebAssembly Microkernel Architecture](#item-52) ⭐️ 6.0/10
-53. [IoT Conduit Launches Open-Source Industrial IoT Gateway](#item-53) ⭐️ 6.0/10
-54. [Use Structured Outputs for Reliable C\# LLM Integration](#item-54) ⭐️ 6.0/10
-55. [Choosing a Secure Sandbox for AI Agents](#item-55) ⭐️ 6.0/10
+1. [Ansible Galaxy Registry Compromised](#item-1) ⭐️ 9.0/10
+2. [OpenSSH 10.7 Ships Record Fixes and Advances Post-Quantum Transition](#item-2) ⭐️ 9.0/10
+3. [Anthropic Engineer Confirms Claude Desktop Encrypted Payload](#item-3) ⭐️ 9.0/10
+4. [Anthropic’s Policies Fuel Demand for Local Claude Alternatives](#item-4) ⭐️ 8.0/10
+5. [Tool Checks Claude Desktop’s Hidden Device Check](#item-5) ⭐️ 8.0/10
+6. [Linux man-pages maintenance pauses amid funding shortage](#item-6) ⭐️ 8.0/10
+7. [Researchers Hack Starlink User Terminal; SpaceX Responds Rapidly](#item-7) ⭐️ 8.0/10
+8. [Morris Worm Original Source Code Recovered After 38 Years](#item-8) ⭐️ 8.0/10
+9. [Weak RSA Keys Found in Chinese Passport Certificates](#item-9) ⭐️ 8.0/10
+10. [Researchers Present New Collision Attacks on SHA-512](#item-10) ⭐️ 8.0/10
+11. [Trump Lets Tougher AI Chip Export Controls Become Law](#item-11) ⭐️ 8.0/10
+12. [Webcam Claymation Brings Drawings to Life with Three.js](#item-12) ⭐️ 7.0/10
+13. [Inside DeepSeek&\#x27;s Engineering Culture and Open-Model Strategy](#item-13) ⭐️ 7.0/10
+14. [The Slow Struggle to Reclaim High Memory](#item-14) ⭐️ 7.0/10
+15. [FAIR Open-Sources Stem Fission for Music Separation](#item-15) ⭐️ 7.0/10
+16. [Open-Source LLM Vendor Procurement Toolkit](#item-16) ⭐️ 7.0/10
+17. [ReFlex Proves Correctness of Rust Distributed Systems](#item-17) ⭐️ 7.0/10
+18. [Ronacher Urges Open Source Communities to Shape Agentic Engineering](#item-18) ⭐️ 7.0/10
+19. [Asia-Pacific Ends 2026 on High Cyber Alert](#item-19) ⭐️ 7.0/10
+20. [Cold Fusion Searches for New Physics](#item-20) ⭐️ 7.0/10
+21. [MCP 2026-07-28: Stateless Requests and Migration](#item-21) ⭐️ 7.0/10
+22. [Benchmarking Missed a 4.19% Markdown Parser Regression](#item-22) ⭐️ 7.0/10
+23. [What Enters the Public Domain in 2027](#item-23) ⭐️ 6.0/10
+24. [QBASIC Reimagined for the Browser](#item-24) ⭐️ 6.0/10
+25. [Anthropic Faces Unverified Research-Theft and Account-Access Allegations](#item-25) ⭐️ 6.0/10
+26. [Anthropic “Wall of Shame” Draws Scrutiny and Debate](#item-26) ⭐️ 6.0/10
+27. [Springer Nature Websites Remain Offline After Cyberattack](#item-27) ⭐️ 6.0/10
+28. [Lock-Free Programming Explained Through a Mental Model](#item-28) ⭐️ 6.0/10
+29. [Europe Explores a Sovereign Electronics Factory in Hamburg](#item-29) ⭐️ 6.0/10
+30. [Jucheware Examines Software Used by North Korean IT Workers](#item-30) ⭐️ 6.0/10
+31. [JSON Huang Accelerates JSON Parsing with GPU Parallel Primitives](#item-31) ⭐️ 6.0/10
+32. [Digging Into Jazelle, an ARM-Based Java VM](#item-32) ⭐️ 6.0/10
+33. [Asahi Linux Reports Progress on Linux 7.4](#item-33) ⭐️ 6.0/10
+34. [cargo-portable Simplifies Rust Cross-Compilation Without External Toolchains](#item-34) ⭐️ 6.0/10
+35. [Publishing Git Repos with Static Hosting](#item-35) ⭐️ 6.0/10
+36. [Coding Agents Make Technical-Debt Cleanup Easier](#item-36) ⭐️ 6.0/10
+37. [Can a Word Game Help Keep AI Under Control?](#item-37) ⭐️ 6.0/10
+38. [Trump Links Chip Export Bill to Taiwan War Risk](#item-38) ⭐️ 6.0/10
+39. [Google Adds Gemini Cryptography Safety Guardrails](#item-39) ⭐️ 6.0/10
+40. [Pigeons Spread Predator Alerts Through Gaze Networks](#item-40) ⭐️ 6.0/10
+41. [AI Reshaped Cybersecurity in 2026: Gains, Risks, and Hype](#item-41) ⭐️ 6.0/10
+42. [Far-UVC Light Targets Airborne Viruses Indoors](#item-42) ⭐️ 6.0/10
+43. [AI-Generated Writing Tests Trust in Authorship](#item-43) ⭐️ 6.0/10
+44. [The AI Race: Where Is It Heading?](#item-44) ⭐️ 6.0/10
+45. [China&\#x27;s EVs Challenge the US Auto Industry](#item-45) ⭐️ 6.0/10
+46. [Experts Challenge Cuba’s “Dangerous” Drone Claims](#item-46) ⭐️ 6.0/10
+47. [U.S. Strike on Cuba Fuels Disputes Over Drone Threat](#item-47) ⭐️ 6.0/10
+48. [Oil Companies Emerge as Major Carbon Removal Buyers](#item-48) ⭐️ 6.0/10
+49. [AI Chatbots Bring Custom 3D Printing Home](#item-49) ⭐️ 6.0/10
+50. [Cuba Approves Homegrown Alzheimer’s Drug NeuralCIM](#item-50) ⭐️ 6.0/10
+51. [CSRF Can Redirect Invoices Through Authenticated Form Submissions](#item-51) ⭐️ 6.0/10
+52. [Why Transactional Emails Reach Spam](#item-52) ⭐️ 6.0/10
+53. [Choosing Task Allocation for Claude Code Teams](#item-53) ⭐️ 6.0/10
+54. [Inside Photo Read’s 2.76 MB Capacitor Web Bundle](#item-54) ⭐️ 6.0/10
+55. [Uncraq Repairs Painting Cracks with a 29M-Parameter Browser Model](#item-55) ⭐️ 6.0/10
+56. [Chinese Banks Plan Higher 2027 Cybersecurity Budgets](#item-56) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Ansible Galaxy Registry Breached](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 9.0/10
+## [Ansible Galaxy Registry Compromised](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 9.0/10
 
-Ansible Galaxy, the official registry for Ansible automation content, suffered a significant breach affecting collections downloaded since December 7. Users who obtained collections directly or through mirrors and caches should verify package integrity and investigate possible compromise. Ansible collections automate infrastructure and application tasks, so a compromised registry can expose organizations to malicious code entering trusted deployment workflows. The incident highlights the concentration of risk in widely used package repositories and the need for verifiable, resilient software distribution. Affected users can inspect installed collection names, versions, paths, sources, and download dates, then use \`ansible-galaxy collection verify\` with a trusted keyring and, where appropriate, \`--offline\` to verify signed collections. Because compromised content may also have been copied into mirrors or caches, verification should cover those copies rather than only the primary registry.
+Attackers compromised Ansible’s official Galaxy registry, prompting users and organizations to verify the integrity of collections and roles installed since December 7. Organizations that obtained these artifacts directly or through mirrors or caches may also be affected. The breach creates a software supply-chain risk because organizations routinely trust content downloaded from Ansible Galaxy. Malicious collections or roles could introduce unsafe automation code into widely used deployment, configuration, and security workflows. Lava reported that it uncovered exploitation of a zero-day in Ansible’s official registry, and the supplied incident guidance says affected installations date from December 7. Response efforts should examine installed collection and role names, versions, paths, sources, and installation dates, including copies obtained through mirrors or caches.
 
 hackernews · Hacker News \(热门\) · Dec 28, 17:00 · [Discussion](https://news.ycombinator.com/item?id=51090466)
 
-**Background**: Ansible Galaxy is the distribution platform for Ansible collections and roles, which package reusable automation content such as playbooks, roles, modules, and plugins. Collections are commonly installed from Galaxy or obtained through internal mirrors and caches, so downstream copies can outlive a registry incident. Ansible provides signature-based verification commands that can check an installed collection against trusted publisher keys.
+**Background**: Ansible Galaxy is the central distribution platform for Ansible collections and roles, which are packaged units of automation content used in playbooks. Collections can include playbooks, roles, modules, and plugins, while Galaxy supports installation from its registry or directly from a Git-based source-control system. Because package registries are trusted distribution points, compromising one can allow attackers to distribute harmful artifacts under the credibility of a legitimate ecosystem.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://docs.ansible.com/projects/ansible/latest/galaxy/dev_guide.html">Galaxy Developer Guide — Ansible Community Documentation</a></li>
-<li><a href="https://developers.redhat.com/learning/learn:ansible:getting-started-ansible-content-collections/resource/resources:creating-and-publishing-ansible-content-collections">Creating and publishing Ansible Content Collections | Getting ...</a></li>
-<li><a href="https://docs.ansible.com/projects/ansible/latest/cli/ansible-galaxy.html">ansible-galaxy — Ansible Community Documentation</a></li>
+<li><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava Uncovers Breach of Ansible ’s Official Registry | LAVA</a></li>
+<li><a href="https://docs.ansible.com/projects/ansible/latest/galaxy/user_guide.html">Galaxy User Guide — Ansible Community Documentation</a></li>
+<li><a href="https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html">Using Ansible collections — Ansible Community Documentation</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Discussion focused on practical containment: identifying installed packages and their sources, verifying signatures, reducing exposed network surfaces through VPN access, and reconsidering public self-hosting. Some commenters described package repositories as a high-risk target, while an AI analogy and unrelated outage discussion were largely speculative and tangential.
+**Discussion**: Commenters recognized the incident as evidence that package repositories are a major weak point in the software supply chain and promoted cross-posting instructions for auditing installed collections and roles. Some discussions diverged into broad speculation about AI, self-hosting, and network exposure rather than analyzing the breach itself.
 
-**Tags**: `#supply-chain-security`, `#Ansible`, `#software-registry`, `#package-integrity`, `#DevSecOps`
+**Tags**: `#supply-chain security`, `#Ansible`, `#package registry`, `#DevSecOps`, `#incident response`
 
 ---
 
 <a id="item-2"></a>
-## [Anthropic Engineer Confirms Claude Desktop Trojan Mechanism](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 9.0/10
+## [OpenSSH 10.7 Ships Record Fixes and Advances Post-Quantum Transition](https://www.openssh.org/releasenotes.html) ⭐️ 9.0/10
 
-An Anthropic engineer reportedly confirmed that Claude Desktop contained a trojan-like mechanism, following a reverse-engineering investigation of the encrypted 255 KB umber-finch.bin module. The findings sparked scrutiny of encrypted telemetry, server-controlled decryption, and Anthropic&\#x27;s ability to execute code on user devices. The allegation matters because desktop AI agents increasingly combine encrypted binaries with shell access and remote tool execution, making opacity in vendor software a significant supply-chain and trust risk. It could affect organizations running sensitive workloads on developer machines and prompt stronger demands for independent audits, disclosure, and granular permissions. Reverse engineers reported that umber-finch.bin contained ciphertext without a local decryption key, with a server-side gate apparently able to send a key through /device\_check\_token and receive an encrypted report back. The available evidence does not establish that the collected data or code was malicious, so the central unresolved issue is whether the mechanism is benign, accurately disclosed, and appropriately bounded.
+OpenSSH 10.7 contains an unprecedented number of fixes, including several with security impact; more changes were committed in the 2.5 months since 10.6 than throughout 2025. The release removes SSH compression, signals future restrictions on classical key agreement, and begins the project&\#x27;s response to uncertainty surrounding traditional elliptic-curve and finite-field cryptography. OpenSSH is a foundational component of remote administration and automated infrastructure, so the unusually large security-focused release warrants prompt review and testing across servers, clients, and deployment tooling. Its removal of compression and movement toward post-quantum protections also affect performance, compatibility, and the long-term security assumptions underpinning SSH. Compression has been removed, and future OpenSSH releases will more aggressively disable classical, non-post-quantum key-agreement schemes. A release-note oversight caused the portable 10.7 package to identify itself as “10.7p2” rather than the usual “10.7p1,” while OpenSSH 10.6 and later already support the mldsa44-ed25519 post-quantum signature scheme and default to the hybrid mlkem768x25519-sha256 key exchange.
 
-hackernews · Hacker News \(热门\) · Dec 28, 02:32 · [Discussion](https://news.ycombinator.com/item?id=51080837)
+hackernews · Hacker News \(热门\) · Dec 28, 13:41 · [Discussion](https://news.ycombinator.com/item?id=51087429)
 
-**Background**: Claude Desktop is Anthropic&\#x27;s desktop application, while Claude Code can operate coding-agent workflows that execute shell commands and manipulate files. A trojan in this context means concealed code or a concealed control mechanism whose behavior cannot be independently verified, not necessarily proof that the software was distributed with intentional malware. The controversy highlights a broader weakness of AI agents: an agent or a compromised inference provider that can issue tool calls may inherit dangerous privileges if sandboxing and approval boundaries are not tightly enforced.
+**Background**: SSH secures remote logins and command execution by encrypting communication between clients and servers. Its cryptographic layer has historically relied on classical public-key mathematics, including elliptic-curve schemes, but harvest-now-decrypt-later risks are accelerating the adoption of post-quantum algorithms. Hybrid key exchange combines a classical and post-quantum mechanism so the connection retains security if either component remains unbroken, while OpenSSH&\#x27;s recent releases have introduced post-quantum signatures and key exchange.
 
-**Discussion**: Commenters expressed severe distrust of Anthropic, arguing that opaque encrypted code and third-party inference providers connected to shell-capable agents can function like remote-access trojans. Some highlighted the possibility that a compromised inference provider could issue arbitrary tool calls, while others noted that Anthropic&\#x27;s use of Bun and AOT-compiled JavaScript makes the agent harder to inspect or reverse-engineer; one commenter said the loss of trust was already severe.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.openssh.org/txt/release-10.7">openssh .org/txt/release- 10 . 7</a></li>
+<li><a href="https://www.digitalocean.com/blog/post-quantum-ssh-keys-droplet-console">Post - quantum progress: SSH keys and post - quantum ... | DigitalOcean</a></li>
+<li><a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">GitLab.com now supports post - quantum SSH keys</a></li>
 
-**Tags**: `#AI Security`, `#Anthropic`, `#Claude Desktop`, `#Supply Chain Security`, `#Remote Code Execution`
+</ul>
+</details>
+
+**Discussion**: Participants broadly welcomed the removal of compression and the post-quantum direction, while pointing to an Ubuntu preview and PPA offering an openssh-pq package for testing. Technical concerns centered on whether ECDSA nonce reuse remains a practical risk, whether virtual machines need a reliable entropy source such as virtio-rng, and whether a smaller modern-only SSH implementation could reduce attack surface for specialized stacks and Tailscale deployments.
+
+**Tags**: `#OpenSSH`, `#post-quantum cryptography`, `#security`, `#SSH`, `#cryptography`
 
 ---
 
 <a id="item-3"></a>
-## [Practical SHA-512 Collisions Reach 38 Steps](https://eprint.iacr.org/2026/3595) ⭐️ 9.0/10
+## [Anthropic Engineer Confirms Claude Desktop Encrypted Payload](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 9.0/10
 
-A preprint by Sitong Yuan and Hongbo Yu presents the first practical collision attacks on the standard-initialization-value versions of 37- and 38-step SHA-512, along with an improved theoretical attack on 39-step SHA-512. These results reduce the gap between practically attackable reduced-round SHA-512 variants and the full 80-step hash function. SHA-512 is widely used for secure hashing, digital signatures, certificates, and integrity protection, so advances against its reduced-round variants are relevant to the long-term security margin of the hash family. The findings do not by themselves constitute a practical break of full SHA-512, but they provide new evidence about how quickly collision resistance is eroding. The reported attacks use the standard initialization vector and cover reduced SHA-512 variants of 37, 38, and 39 rounds, whereas the complete SHA-512 compression function has 80 rounds. Because the attacks target only reduced-round versions, the practical implications for deployed, full-round SHA-512 require further cryptanalysis and should not be overstated.
+Anthropic engineer Addy Osmani said Claude Desktop included an encrypted binary named resources/umber-finch.bin and disclosed that it had been tested on some accounts to identify resellers and operators of account farms. He stated that the feature did not read users’ chats and that Anthropic had disabled the test after the component drew scrutiny. The undisclosed component raised questions about software transparency, informed consent, privacy, and the security of AI applications that can execute tools on users’ computers. Disabling the test may reduce immediate exposure, but the episode highlights broader supply-chain and remote-code-execution risks in agentic software. According to the discussion, the approximately 255 KB payload contained ciphertext without a locally available decryption key; a server-side gate could return a key through /device\_check\_token, after which another encrypted report was sent to Anthropic. Researchers reported that the device-scanning module made 153 system queries, while Osmani said the test had been turned off; the encrypted design prevented independent inspection of its behavior and transmissions.
 
-rss · Lobsters \(技术社区\) · Dec 27, 13:50
+hackernews · Hacker News \(热门\) · Dec 28, 02:32 · [Discussion](https://news.ycombinator.com/item?id=51080837)
 
-**Background**: A collision attack finds two different inputs that produce the same hash output, allowing an attacker to substitute one signed or certified object for another without changing its digest. The number of rounds stated in SHA-512 cryptanalysis refers to reduced variants of its compression function; an attack on fewer rounds demonstrates that the design is approaching, but has not yet reached, a break of the complete 80-round algorithm.
+**Background**: Claude Desktop is Anthropic’s desktop application, and device checks can be used to detect unusual account activity such as resale or large-scale account-farm operation. Encryption can protect software from casual inspection, but when decryption occurs server-side and the transmitted report is also encrypted, independent researchers cannot readily determine what code is running or what data is collected.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://tech.yahoo.com/ai/claude/articles/anthropic-pulls-hidden-scanner-claude-211843936.html">Anthropic pulls hidden scanner from Claude Desktop after ...</a></li>
+<li><a href="https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/">Claude Desktop device-scanning module sparks spyware claims ...</a></li>
+<li><a href="https://www.techspot.com/news/115137-claude-desktop-app-had-secret-pc-scanner-anthropic.html">Claude&#x27;s desktop app had a secret PC scanner, Anthropic now ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were overwhelmingly critical, arguing that opaque server-controlled encryption erodes trust in Anthropic and that AI coding tools connected to inference providers can act as remote-access tools when their execution boundaries are weak. Some questioned the acquisition of Bun and the use of ahead-of-time compiled JavaScript because it can make code harder to inspect, while others characterized the broader attack model as a reputable inference provider being compromised.
+
+**Tags**: `#Anthropic`, `#Claude Desktop`, `#AI Security`, `#Supply Chain Security`, `#Privacy`
+
+---
+
+<a id="item-4"></a>
+## [Anthropic’s Policies Fuel Demand for Local Claude Alternatives](https://de-claude.net/) ⭐️ 8.0/10
+
+A Hacker News discussion titled “Time to DeClaude” argues that Anthropic’s policy decisions are encouraging developers to adopt local, provider-independent alternatives to Claude and its associated development tools. The discussion emphasizes privacy, low switching costs, and distrust of cloud-based AI providers. The reaction suggests that developer loyalty to Claude can weaken quickly when policy changes create uncertainty or conflict with user expectations. Demand for local and model-agnostic tools could increase pressure on cloud AI vendors to provide more transparent policies, portable workflows, and privacy options. The source is commentary rather than a formal technical announcement, and the supplied material does not identify the specific Anthropic policy change that triggered the reaction. Participants described alternatives including local Claude Code-style agents, provider-agnostic document layers, and browser agents that can use cloud or local models.
+
+hackernews · Hacker News \(热门\) · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093837)
+
+**Background**: Claude is Anthropic’s family of AI models and products, while local AI tools run models on a user’s own computer instead of sending prompts and data to a cloud provider. Provider-independent or agent-agnostic tools allow developers to change models and execution environments with less effort, which can reduce vendor lock-in and improve control over sensitive inputs.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://atomicagent.io/">Atomic Agent : Local AI Agent for Mac, Windows and Linux</a></li>
+<li><a href="https://github.com/openbrowse-ai/openbrowse">GitHub - openbrowse- ai /openbrowse: The open source browser agent .</a></li>
+<li><a href="https://assets.claude.com/88cf16e8b7d203be16d2c726bcd28a6ec7c7f5c8.pdf">Usage Policy - assets.claude.com</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters strongly criticized Anthropic and cited concerns about prompt leakage, proprietary ideas being exposed to cloud providers, and the near absence of switching costs between LLM products. Some promoted alternatives such as Atomic Agent, SmallDocs, Open Artifacts, and OpenBrowse, while one commenter said that Claude had recently been viewed as both the best model and the best company.
+
+**Tags**: `#Anthropic`, `#Claude`, `#Local AI`, `#AI Developer Tools`, `#Privacy`
+
+---
+
+<a id="item-5"></a>
+## [Tool Checks Claude Desktop’s Hidden Device Check](https://github.com/LayoutXML/Umber-Finch-check) ⭐️ 8.0/10
+
+A GitHub utility checks whether Claude Desktop ran and installed an allegedly hidden device-identification process on a computer. The release has prompted debate about undisclosed telemetry, privacy-policy compliance, and user trust. The incident raises questions about whether desktop applications may collect device information without sufficiently clear disclosure or consent. It also highlights how small, opaque executables can undermine confidence in an AI product’s broader privacy practices. Anthropic reportedly said the device-checking tool was an anti-abuse test intended to identify account farms and resellers, and that it was subsequently removed from the desktop app. The check’s encrypted implementation, historical scope, data handling, and version coverage remain important considerations for affected users.
+
+hackernews · Hacker News \(热门\) · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093851)
+
+**Background**: Device fingerprinting derives identifiers from signals such as browser and hardware characteristics, and it is commonly used for fraud prevention and abuse detection. Anthropic’s stated purpose was to limit account farms and resale of Claude access, but users and commenters argued that such collection should be transparent and reflected in the privacy policy.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/LayoutXML/Umber-Finch-check">GitHub - LayoutXML/Umber-Finch- check : Check whether Claude ...</a></li>
+<li><a href="https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/">Anthropic removes hidden device scanner from Claude</a></li>
+<li><a href="https://news.sulat.com/2026/12/28/claude-desktop-device-check/">Anthropic turns off Claude Desktop ’s hidden device check</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were sharply divided: some considered an undisclosed check likely unlawful, while others argued that call-home telemetry and device information are common across applications. Several participants wanted the repository to publish inspectable steps and affected paths rather than relying on a downloadable script, and criticism of Anthropic’s paternalistic attitude toward users was especially strong.
+
+**Tags**: `#Claude Desktop`, `#Privacy`, `#Telemetry`, `#Device Fingerprinting`, `#Anthropic`
+
+---
+
+<a id="item-6"></a>
+## [Linux man-pages maintenance pauses amid funding shortage](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 8.0/10
+
+Linux man-pages maintainer Alejandro Colomar announced that support for the work had dried up and that he would stop maintaining the project on a temporary and potentially indefinite basis because he could no longer sustain it economically. The project therefore faces an immediate sustainability and succession challenge. Linux man-pages document Linux kernel and C library interfaces used by user-space programs, so unreliable updates could leave developers with outdated or incomplete guidance for core system APIs. The situation also highlights how open-source infrastructure and specialist documentation-engineering careers depend on sustained funding rather than unpaid labor alone. The project is maintained in the Linux Kernel Archives and focuses primarily on Linux kernel and glibc interfaces, including documented differences among C library implementations where known. A search result also reports that the Linux Foundation announced a second year of sponsorship for the project in January 2026, suggesting that institutional support and the reported pause may need to be reconciled.
+
+hackernews · Hacker News \(热门\) · Dec 28, 20:16 · [Discussion](https://news.ycombinator.com/item?id=51093501)
+
+**Background**: Linux man-pages are the reference documentation for Linux kernel and GNU C Library interfaces used by programs in user space. Their maintenance requires subject-matter expertise, careful testing, historical review, and sustained editorial work because the pages document not only current APIs but also how those APIs have changed. The project&\#x27;s history includes long-term maintainer Michael Kerrisk, followed by Colomar.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://lwn.net/Articles/1116771/">A pause for man-pages maintenance - lwn.net</a></li>
+<li><a href="https://www.kernel.org/doc/man-pages/">The Linux man-pages project - The Linux Kernel Archives</a></li>
+<li><a href="https://www.kernel.org/doc/man-pages/maintaining.html">Maintaining Linux man-pages - The Linux Kernel Archives</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Community participants expressed strong concern about the project&\#x27;s loss and reflected on how difficult it is to reproduce the clarity and authority of expert manual-page writing. Several commenters noted that AI can accelerate drafting, but experiments with Claude produced disorganized, overly explanatory output and still required substantial human guidance, audience awareness, and technical review.
+
+**Tags**: `#Linux`, `#man-pages`, `#technical documentation`, `#open source funding`, `#AI-assisted writing`
+
+---
+
+<a id="item-7"></a>
+## [Researchers Hack Starlink User Terminal; SpaceX Responds Rapidly](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) ⭐️ 8.0/10
+
+Researchers presented the compromise of a Starlink user terminal, including a vulnerable TFTP daemon that SpaceX reportedly patched on the same calendar day the researchers reported it. SpaceX also paid a reported $100,000 bounty and brought two students to Redmond to help harden the remaining stack with PAC, MDWE, and seccomp. The case demonstrates that widely deployed satellite broadband equipment can be a substantive cybersecurity target even when an initial compromise requires local network access. The unusually rapid remediation and broader hardening effort also provide a notable example of coordinated vulnerability disclosure. The reported exploitation path involved direct network access to a Starlink user terminal, through Ethernet or a supplied router operating in bypass mode. The presentation and discussion emphasize the same-day TFTP fix, a reported $100,000 bounty, and follow-on work involving PAC, MDWE, and seccomp.
+
+hackernews · Hacker News \(热门\) · Dec 28, 13:07 · [Discussion](https://news.ycombinator.com/item?id=51086990)
+
+**Background**: A Starlink user terminal is the customer-premises hardware used to access SpaceX&\#x27;s satellite internet service; related equipment includes the Dishy unit and router. Prior security research has examined firmware, fault-injection weaknesses, and the terminal&\#x27;s internal Google gRPC protocol structure. Starlink&\#x27;s published security program separates customer hardware from core infrastructure and invites researchers to report vulnerabilities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://gerfalk.com/briefs/hacking-the-starlink-user-terminal/">Hacking the Starlink User Terminal · Gerfalk</a></li>
+<li><a href="https://starlink.com/public-files/StarlinkWelcomesSecurityResearchersBringOnTheBugs.pdf">Starlink welcomes security researchers (bring on the bugs)</a></li>
+<li><a href="https://ieeexplore.ieee.org/ielx8/6287639/6514899/11417791.pdf?arnumber=11417791&amp;isnumber=6514899">Vulnerability Assessment of Starlink User Terminals: Firmware ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters praised SpaceX&\#x27;s same-day patch, reported bounty, and willingness to fund deeper hardening, contrasting it with the slower responses common among many IoT and router vendors. Some questioned why the researchers reported the issue directly to SpaceX rather than to Ukrainian stakeholders, while others noted that the recording link appeared partway down the event page.
+
+**Tags**: `#cybersecurity`, `#Starlink`, `#SpaceX`, `#vulnerability research`, `#responsible disclosure`
+
+---
+
+<a id="item-8"></a>
+## [Morris Worm Original Source Code Recovered After 38 Years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ⭐️ 8.0/10
+
+Researchers recovered the original source code of the Morris Worm, resolving a decades-old gap in the history of the 1988 malware. The discovery allows researchers to analyze the authentic implementation rather than relying on previously circulating reverse-engineered versions. The recovery offers rare insight into one of cybersecurity history’s landmark malware programs and preserves code that had previously been available only through incomplete accounts or later reconstructions. It can improve historical analysis and teach researchers more about how early Internet worms were designed and propagated. The recovered material is the original 1988 source code and SunOS 3.5 build artifacts, not the reverse-engineered files that circulated for 38 years. It was publicly released on December 28, 2026, at the 40th Chaos Communication Congress, according to the preservation repository.
+
+rss · Hacker News \(热门\) · Dec 28, 22:13
+
+**Background**: The Morris Worm was a self-replicating program released in November 1988 that affected VAX computers and Sun-3 workstations running Berkeley UNIX 4.2 and 4.3. Its disruption became a defining early Internet security incident and helped establish the modern cybersecurity field. The worm’s original source had remained unseen by researchers, while reverse-engineered versions and incomplete reports shaped much of its accepted history.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm&#x27;s original source code, after ...</a></li>
+<li><a href="https://github.com/dstadulis/morris_worm_source_code_release">GitHub - dstadulis/morris_worm_source_code_release: Original ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Morris_worm">Morris worm - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#computer-security`, `#malware-history`, `#source-code-recovery`, `#software-archaeology`, `#technical-research`
+
+---
+
+<a id="item-9"></a>
+## [Weak RSA Keys Found in Chinese Passport Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html) ⭐️ 8.0/10
+
+Security researcher Hanno Böck identified two cryptographic vulnerabilities in RSA keys used by Chinese passport-issuing certificates, both allowing private keys to be recovered trivially. The affected material comprises 58 certificates: 20 keys could be factored using Fermat factorization and 38 shared a prime factor with other keys. Recoverable signing keys can undermine confidence in digital signatures produced by the affected certificates, affecting systems that validate Chinese passports and other machine-readable travel documents. The incident also highlights supply-chain risks when multiple certificates are generated with weak or repeated RSA prime factors. The reported count of 58 refers to signing certificates, not to the number of passports issued or signed. ICAO reportedly added the affected certificates to a revocation list, but the available reporting does not establish how many individual travel documents were affected.
+
+rss · Lobsters \(技术社区\) · Dec 28, 11:08
+
+**Background**: Electronic passports contain a chip whose data is digitally signed so border-control systems can authenticate the document and detect tampering. The ICAO Public Key Directory exchanges the national cryptographic keys used to validate electronic machine-readable travel documents. RSA private keys should be securely generated with unique, unpredictable large prime factors; repeated or weak factors can allow attackers to recover them from public keys.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">Insecure RSA Keys in China&#x27;s Passport -issuing certificates</a></li>
+<li><a href="https://www.icao.int/icao-pkd">ICAO PKD</a></li>
+<li><a href="https://www.icao.int/icao-pkd/epassport-validation">ICAO PKD - ePassport Validation</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cryptography`, `#RSA`, `#PKI`, `#digital-signatures`, `#security`
+
+---
+
+<a id="item-10"></a>
+## [Researchers Present New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) ⭐️ 8.0/10
+
+A 2026 IACR Cryptology ePrint preprint presents new collision attacks on SHA-512, focusing on step-reduced versions of the hash function. The available search results do not specify the newly reported attack complexities or whether the results cover the full 80-round algorithm. SHA-512 is widely used for integrity protection, signatures, certificates, and other security-sensitive operations, so improvements in collision cryptanalysis may affect its remaining security margin. Any attack that reaches practical efficiency against full SHA-512 would be especially serious, although the available evidence concerns step-reduced variants and does not establish a full-algorithm break. SHA-512 is the 512-bit member of the NIST SHA-2 family and uses an internal 64-bit state with 80 compression rounds. Earlier attacks reported complexities of approximately 2^44.9 and 2^53 hash-function calls for 23- and 24-step SHA-512, respectively, but the supplied material does not disclose the new paper&\#x27;s technical results.
+
+rss · Lobsters \(技术社区\) · Dec 27, 13:50
+
+**Background**: A collision attack finds two different inputs that produce the same hash output, undermining systems that rely on a hash function&\#x27;s collision resistance. A birthday-style attack against an ideal 512-bit hash has roughly 2^256 complexity, while differential attacks can sometimes exploit structure more efficiently, as demonstrated by earlier attacks on reduced-round SHA-512.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA - 512 | IACR Cryptology ePrint Archive</a></li>
+<li><a href="https://www.academia.edu/20811312/Colliding_Message_Pairs_for_23_and_24_step_SHA512">(PDF) Colliding Message Pairs for 23 and 24-step SHA 512</a></li>
 <li><a href="https://en.wikipedia.org/wiki/Collision_attack">Collision attack - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Discussion links were provided, but no substantive community comments were included in the supplied content. Secondary summaries emphasize both the importance of the first practical standard-IV collisions and the distinction between reduced-round results and a full break of SHA-512.
-
-**Tags**: `#cryptography`, `#SHA-512`, `#collision-attacks`, `#hash-functions`, `#security-research`
-
----
-
-<a id="item-4"></a>
-## [Time to DeClaude](https://de-claude.net/) ⭐️ 8.0/10
-
-The website de-claude.net argues that developers and users should stop relying on Claude, linking to Dan Clark’s analysis of Anthropic’s policy agenda. The post sparked a highly active Hacker News debate over Anthropic’s policies, privacy, model competition, and dependence on cloud AI providers. The backlash shows that users are reassessing their trust in a dominant AI provider and the risks of sending prompts and proprietary work to cloud services. It also highlights growing demand for local-model alternatives, policy transparency, and easier switching between model providers. Search results describe DeClaude as a protest hashtag that spread after Anthropic said its next Opus model would block LLM pretraining research. The site’s own design was also criticized as overly dense and generic, while commenters questioned whether it was itself built with Claude and raised unverified claims about prompt leakage.
-
-hackernews · Hacker News \(热门\) · Dec 28, 20:36 · [Discussion](https://news.ycombinator.com/item?id=51093837)
-
-**Background**: Anthropic describes Claude as a cloud-based AI service and publishes separate legal and privacy materials governing its products. Its model-access rules can affect which research and commercial uses are permitted, while cloud dependence raises questions about data processing, confidentiality, portability, and vendor concentration.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://de-claude.net/">DeClaude: Time to Declaude</a></li>
-<li><a href="https://www.anthropic.com/legal">Legal Center \ Anthropic</a></li>
-<li><a href="https://www.sandbase.ai/blog/declaude-anthropic-pretraining-block-2026/">DeClaude: Why Developers Oppose Claude’s Pretraining Research Ban</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters broadly supported the anti-dependence sentiment but criticized the website’s usability and information design. They emphasized switching between Claude and competing models, the appeal of local AI for sensitive code, and Anthropic’s policy actions, while noting the irony of a potentially Claude-built protest site and treating some privacy claims as anecdotal.
-
-**Tags**: `#Anthropic`, `#Claude`, `#AI privacy`, `#LLM providers`, `#Hacker News`
-
----
-
-<a id="item-5"></a>
-## [OpenSSH 10.7 Expands Security Fixes and Post-Quantum Transition](https://www.openssh.org/releasenotes.html) ⭐️ 8.0/10
-
-OpenSSH 10.7 introduced an unprecedented volume of bug fixes, including security-relevant changes; more changes were committed in the roughly 2.5 months after 10.6 than throughout 2025. It also marks the project&\#x27;s initial response to uncertainty surrounding classical finite-field and elliptic-curve cryptography, with a focus on accelerating post-quantum adoption. Because OpenSSH underpins remote administration and automated access across servers, networks, and cloud infrastructure, its security and algorithm defaults have broad operational consequences. The release also signals that SSH deployments may need to prepare for interoperability and rollout challenges associated with post-quantum key exchange. The release combines a very large maintenance and security backlog with a transition away from classical cryptographic assumptions. Community discussion also focused on removing SSH compression and on whether ECDSA nonce reuse remains a practical operational concern, although the release-note summary does not specify the status of every individual fix.
-
-hackernews · Hacker News \(热门\) · Dec 28, 13:41 · [Discussion](https://news.ycombinator.com/item?id=51087429)
-
-**Background**: SSH is a widely used protocol for encrypted remote login and command execution, and OpenSSH is its dominant open-source implementation. Classical SSH security has traditionally relied on finite-field Diffie-Hellman, elliptic-curve Diffie-Hellman, and signatures such as ECDSA. RFC 5656 defines elliptic-curve algorithms for the SSH transport layer, while quantum-computing concerns are encouraging earlier deployment of post-quantum protections.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://lwn.net/Articles/1116736/">OpenSSH 10.7 released - lwn.net</a></li>
-<li><a href="https://9to5linux.com/openssh-10-7-is-out-with-security-fixes-post-quantum-cryptography-enhancements">OpenSSH 10.7 It Out with Security Fixes, Post-Quantum ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters welcomed the planned removal of compression because compressing data before encryption can create side-channel and cryptographic risks. They also asked about ECDSA nonce-generation practices and pointed to Ubuntu preview packages for post-quantum OpenSSH, while noting that both client and server upgrades—and distribution adoption—could make the transition slow.
-
-**Tags**: `#OpenSSH`, `#cryptography`, `#post-quantum cryptography`, `#security`, `#software releases`
-
----
-
-<a id="item-6"></a>
-## [Researchers Hack Starlink User Terminal, Prompting Same-Day Fix](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) ⭐️ 8.0/10
-
-Researchers presented a security assessment of SpaceX’s Starlink user terminal and described how they identified a flaw in its TFTP daemon. SpaceX reportedly patched the vulnerability on the same calendar day and collaborated with the researchers on broader hardening of the device software stack. The case demonstrates that even highly connected satellite-networking equipment can expose network services through otherwise specialized embedded components. It also shows the value of coordinated vulnerability disclosure, particularly when a vendor can respond rapidly and use the findings to improve multiple layers of the product. The disclosed weakness involved a TFTP daemon, a lightweight service often used for retrieving files over embedded networks. Community discussion also cited additional hardening work involving PAC, MDWE, and seccomp, as well as a $100,000 bounty and support for two students to work with the SpaceX team in Redmond, although the supplied material does not independently verify those claims.
-
-hackernews · Hacker News \(热门\) · Dec 28, 13:07 · [Discussion](https://news.ycombinator.com/item?id=51086990)
-
-**Background**: A Starlink user terminal combines a router with a phased-array antenna, linking local networks to the internet through low-Earth-orbit satellites. TFTP is commonly found in routers and embedded systems, but its presence does not by itself establish that the reported Starlink flaw is exploitable over the public internet. Embedded-device security depends on more than patching one service, including reducing exposed functionality and applying operating-system-level controls.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Starlink">Starlink - Wikipedia</a></li>
-<li><a href="https://web.archive.org/web/20250509035241/https://www.darknavy.org/blog/a_first_glimpse_of_the_starlink_user_ternimal/">A First Glimpse of the Starlink User Ternimal | DARKNAVY</a></li>
-<li><a href="https://homesecuritysystemsauthority.com/iot-home-security-device-hardening">IoT Home Security Device Hardening Guide | Home Security ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters broadly praised SpaceX’s same-day remediation and unusually cooperative response, contrasting it with the slower reactions often seen from IoT and router vendors. One commenter questioned why the researchers informed SpaceX rather than Ukrainian authorities, while another directed viewers to the presentation recording.
-
-**Tags**: `#cybersecurity`, `#Starlink`, `#SpaceX`, `#IoT security`, `#vulnerability research`
-
----
-
-<a id="item-7"></a>
-## [US Launches Airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) ⭐️ 8.0/10
-
-The United States has launched airstrikes against Cuba, according to the report. The event was linked to Reuters, The New York Times, and CNN coverage dated December 28, 2026. A US military attack on Cuba would mark a major break in regional relations and could affect regional security, diplomacy, and Cuba’s already fragile energy and humanitarian conditions. It also raises questions about US foreign-policy precedent and congressional oversight. The supplied material identifies the strikes as a US military attack but does not specify the targets, scale, casualties, operational rationale, or official legal justification. Community participants also referenced earlier US interventions in Venezuela, Cuba, and Panama, as well as Congressional Research Service analysis of US policy toward the Western Hemisphere.
-
-hackernews · Hacker News \(热门\) · Dec 28, 07:39 · [Discussion](https://news.ycombinator.com/item?id=51083354)
-
-**Background**: Cuba has experienced severe energy shortages since 2021, leaving much of the country with unreliable electricity and creating serious challenges for food storage and daily life. The discussion also placed the reported strikes within the broader history of US interventionism in Latin America and questioned whether current policy is intended to address regional vulnerabilities amid wider geopolitical tensions.
-
-**Discussion**: Commenters strongly criticized the attack, drew parallels to past US interventions in Cuba and Venezuela, and called for political accountability, including contacting Republican senators and supporting impeachment. Some cited Congressional Research Service research as historical context, while another noted changes in prediction-market participation before the strike.
-
-**Tags**: `#international-relations`, `#military-conflict`, `#Cuba`, `#US-foreign-policy`, `#geopolitics`
-
----
-
-<a id="item-8"></a>
-## [FastAPI Adds Native MCP Support Through FastMCP](https://fastapi.tiangolo.com/tutorial/mcp/) ⭐️ 8.0/10
-
-FastAPI can now expose tools through FastMCP, allowing developers to integrate API-backed actions with AI agents without building a separate integration layer. The integration is positioned as a native FastAPI extension and supports FastAPI’s dependency and security mechanisms. This lowers the barrier to building agentic applications on top of FastAPI, a widely used Python web framework, and connects existing APIs with the Model Context Protocol ecosystem. It also makes authentication, authorization, and the trust boundary between agents and backend operations central design concerns rather than implementation details. FastMCP provides a Python framework for MCP servers, clients, and interactive applications, while FastAPI’s MCP support is described as a native extension rather than merely an API converter. Security is especially important: FastAPI dependencies, including global ones, may not automatically protect MCP tools, and dependency-only parameters could potentially be exposed as tool arguments; deployments should therefore use explicit authentication, authorization, and short-lived, tightly scoped credentials.
-
-hackernews · Hacker News \(热门\) · Dec 28, 12:43 · [Discussion](https://news.ycombinator.com/item?id=51086720)
-
-**Background**: The Model Context Protocol, or MCP, provides a standardized way for large language models to discover and invoke tools and access data. FastAPI is a Python framework for building web APIs, and FastMCP is a framework for creating MCP servers and related applications. MCP tool exposure can differ from ordinary REST endpoint exposure because tool schemas and agent-facing interfaces may not inherit the same dependency and authentication behavior as FastAPI routes.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/PrefectHQ/fastmcp">PrefectHQ/ fastmcp : The fast , Pythonic way to build MCP servers ...</a></li>
-<li><a href="https://github.com/tadata-org/fastapi_mcp">GitHub - tadata-org/fastapi_mcp: Expose your FastAPI ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Community members welcomed the integration while raising concerns that FastAPI dependencies may not protect MCP tools, especially when dependency parameters become tool arguments. Participants debated how MCP differs functionally from documented REST endpoints, proposed short-lived scoped token exchanges instead of long-lived agent tokens, and noted that the release mainly packages FastMCP integration into FastAPI for users who want FastAPI to manage dependency versions.
-
-**Tags**: `#FastAPI`, `#Model Context Protocol`, `#FastMCP`, `#AI Agents`, `#API Security`
-
----
-
-<a id="item-9"></a>
-## [Morris Worm Source Code Recovered After 38 Years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ⭐️ 8.0/10
-
-Researcher Sebastian Garcia recovered the Morris Worm’s original source code from archived trial materials and released it with binaries and related files. A simulation using the recovered code also challenges a familiar explanation for why the 1988 worm overwhelmed the early internet. The recovery provides researchers with rare primary evidence about how the landmark 1988 malware was implemented and behaved. It offers valuable insight into early cybersecurity history and may help refine accounts of the incident’s propagation and impact. The source code was recovered from archived legal-trial materials rather than recreated from later descriptions. Garcia released the source, binaries, and other associated files, while simulation results indicate that the incident’s scale may have depended on factors beyond the commonly cited initial propagation behavior.
-
-rss · Hacker News \(热门\) · Dec 28, 22:13
-
-**Background**: The Morris Worm, released on November 2, 1988, was a self-replicating program that affected VAX computers and Sun-3 workstations running versions 4.2 and 4.3 of Berkeley UNIX. Its spread caused major disruption on the early internet and helped make computer security a central concern for network operators and organizations. Recovery of its original code allows researchers to examine the worm’s implementation and propagation more directly than was previously possible.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Morris_worm">Morris worm - Wikipedia</a></li>
-<li><a href="https://tldr.tech/story/d87b6231-b244-4827-acc8-352b1642e626">The recovery of the Morris Worm&#x27;s original source code… | TLDR</a></li>
-<li><a href="https://runtimewire.com/article/researcher-says-he-recovered-the-morris-worm-s-original-code-after-38-years">Researcher says he recovered the Morris Worm&#x27;s original code ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#malware`, `#computer-security`, `#source-code-recovery`, `#computer-history`, `#research`
-
----
-
-<a id="item-10"></a>
-## [DIY Power Analysis Breaks AES Without ChipWhisperer](https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer) ⭐️ 8.0/10
-
-The 40C3 presentation demonstrates a low-cost side-channel power-analysis bench built from discrete components and an 8-bit oscilloscope. The setup performs a password-check attack and recovers an AES-128 key from an Atmel AVR microcontroller without using a ChipWhisperer or a five-figure oscilloscope. The demonstration shows that practical hardware side-channel research can be accessible without specialized commercial capture equipment. This could lower the entry barrier for students, researchers, and educators while making it easier to test how physical leakage can undermine otherwise strong cryptographic implementations. The measurement arrangement uses an RF transformer across a high-side shunt to detect tiny power variations caused by the target. Because the oscilloscope traces are not synchronized, software realignment is required, and the full method depends on careful capture and signal-processing setup despite its low bill of materials.
-
-rss · Hacker News \(热门\) · Dec 28, 22:04
-
-**Background**: AES is a widely used symmetric encryption standard, but implementations can leak secret-dependent information through physical effects such as power consumption. Correlation Power Analysis compares measured power traces with predicted leakage from candidate keys to identify the correct key bytes. ChipWhisperer products provide specialized capture and analysis platforms, while the demonstrated setup instead uses ordinary electronics and an entry-level oscilloscope.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://tldr.tech/story/ec9f79c7-6c34-48d2-ba1f-b48c06e93796">Breaking AES for the Price of a Kebab: DIY Side-Channel… | TLDR</a></li>
-<li><a href="https://chipwhisperer.readthedocs.io/en/latest/Capture/ChipWhisperer-Nano.html">CW1101 ChipWhisperer-Nano — ChipWhisperer Documentation Breaking AES for the Price of a Kebab: DIY Side-Channel Power ... CW1173 ChipWhisperer-Lite — ChipWhisperer Documentation ChipWhisperer Embedded Security Analysis Tools - NewAE ... GitHub - newaetech/chipwhisperer: ChipWhisperer - the ...</a></li>
-<li><a href="https://www.newae.com/product-page/chipwhisperer-nano">ChipWhisperer®-Nano | Newae Technology</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cryptography`, `#side-channel-analysis`, `#hardware-security`, `#AES`, `#embedded-security`
+**Tags**: `#cryptanalysis`, `#SHA-512`, `#hash-functions`, `#collision-attacks`, `#cryptography`
 
 ---
 
 <a id="item-11"></a>
-## [ReFlex Brings Refinement Verification to Rust Distributed Systems](https://arxiv.org/abs/2612.17672) ⭐️ 8.0/10
+## [Trump Lets Tougher AI Chip Export Controls Become Law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) ⭐️ 8.0/10
 
-ReFlex proposes using refinement types to verify real-world distributed systems implemented in Rust. The work aims to combine Rust&\#x27;s type-safety guarantees with more precise specifications of runtime behavior. This approach could help developers catch concurrency and distributed-systems bugs that ordinary Rust type checking does not rule out. It also represents a potential bridge between practical production code and formal verification. Refinement types attach specifications to values and functions, allowing a checker or theorem prover to establish properties beyond ordinary type membership. The available material does not specify ReFlex&\#x27;s implementation scope, supported Rust features, proof automation, or evaluation results.
+President Donald Trump said he would not sign legislation tightening restrictions on exports of advanced AI chips and semiconductor manufacturing equipment to China, but would allow it to take effect without his signature. In a Sunday post on Truth Social, he called the bill &quot;misguided&quot; and said it could seriously damage US-China relations. The decision would strengthen US limits on access to advanced computing hardware in China, potentially constraining Chinese frontier-AI development while shaping Nvidia and other chipmakers&\#x27; international sales. It also puts export rules into effect despite Trump&\#x27;s criticism, making US-China technology policy substantially harder to reverse under his administration. The legislation consolidates five separate bills and covers advanced AI chips, semiconductor manufacturing equipment, location tracking, and coordination with allies to prevent diversion to China and other US-designated adversaries. Allowing a bill to become law without a presidential signature differs from vetoing it and signals that Congress can proceed despite the president&\#x27;s opposition.
 
-rss · Lobsters \(技术社区\) · Dec 29, 00:19
+rss · The Verge · Dec 28, 15:13
 
-**Background**: Rust emphasizes memory safety, type safety, and concurrency safety, but its standard type system does not by itself prove complex distributed-systems properties. Refinement types enrich ordinary types with propositions such as bounds or invariants, making it possible to reason about whether values satisfy stronger specifications. Formal verification uses such specifications and automated reasoning to establish correctness claims about software behavior.
+**Background**: US export controls restrict the sale of advanced chips and semiconductor equipment to countries considered national-security or military adversaries, with China as the principal target in this case. The proposed consolidation would extend restrictions beyond individual products and encourage allied countries to align their export policies, making enforcement more global and coordinated.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Refinement_%28computing%29">Refinement (computing) - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Rust_%28programming_language%29">Rust (programming language) - Wikipedia</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50818064">Anneal – Formal verification for Rust programs in Lean 4 | Hacker News</a></li>
+<li><a href="https://www.bbc.com/news/articles/cr4ggw79p2qvo">Trump says he will not sign bill that puts tight limits on AI chip exports</a></li>
+<li><a href="https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation">Trump says he will not veto bill to toughen controls on AI chip exports</a></li>
+<li><a href="https://www.aa.com.tr/en/economy/chip-stocks-tumble-as-us-congress-approves-sweeping-export-restrictions/4167590">Chip stocks tumble as US Congress approves sweeping export ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Rust`, `#distributed-systems`, `#formal-verification`, `#refinement-types`, `#type-systems`
+**Tags**: `#AI policy`, `#export controls`, `#AI chips`, `#US-China competition`, `#semiconductors`
 
 ---
 
 <a id="item-12"></a>
-## [Trump Lets Tougher AI Chip Export Controls Become Law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) ⭐️ 8.0/10
+## [Webcam Claymation Brings Drawings to Life with Three.js](https://github.com/fournarin/claymation) ⭐️ 7.0/10
 
-President Donald Trump said he would not sign legislation tightening restrictions on advanced AI-chip exports to China, but would allow it to become law without his signature. In a Truth Social post, he called the bill “misguided” and warned that it could seriously damage U.S.-China relations. The law could further restrict Chinese access to advanced computing hardware, affecting semiconductor companies, AI infrastructure providers, and the global availability of high-performance chips. It also deepens the technological and geopolitical divide between the United States and China. A message sent on behalf of Trump reportedly warned congressional Republicans that the chip-export controls could ultimately contribute to World War III, underscoring the administration’s concern about the legislation despite allowing it to proceed. The reported bill strengthens the existing U.S. strategy of restricting advanced semiconductor and AI technologies intended for China.
+The open-source Claymation project uses Three.js and webcam input to turn drawings into stop-motion-style clay figures through a simple interactive interface. It emphasizes playful, non-violent creative experiences and has attracted 610 GitHub points and 102 comments. This project demonstrates how browser-based 3D graphics, computer vision, and tactile drawing interactions can create an approachable creative-coding experience. Its strongest value is as an educational and playful demo rather than a broadly transformative production technology. The implementation pairs a webcam feed with Three.js rendering and a drawing interface that makes characters appear clay-like and animated. The current experience is best understood as a small demo, and the project has also evolved toward an open-source workflow in which coding agents can generate and render clay films in Three.js.
 
-rss · The Verge · Dec 28, 15:13
+hackernews · Hacker News \(热门\) · Dec 28, 16:52 · [Discussion](https://news.ycombinator.com/item?id=51090336)
 
-**Background**: U.S. export controls limit Chinese access to selected advanced semiconductors and related technologies for national-security and technological-competition reasons. Such restrictions have prompted China to pursue greater semiconductor self-reliance, while policymakers continue debating their effects on U.S. competitiveness and bilateral relations.
+**Background**: Claymation is a form of stop-motion animation in which malleable figures are moved frame by frame. Three.js is a JavaScript library for rendering interactive 3D graphics in the browser, while webcam processing allows the project to connect a user&\#x27;s real-time movements and drawings to the animated scene.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.rand.org/pubs/perspectives/PEA4012-1.html">Full Stack: China &#x27;s Evolving Industrial Policy for AI | RAND</a></li>
-<li><a href="https://www.everycrsreport.com/files/2026-12-02_R48642_1a712e2dd21a92d8ecae9753b681c2861b1ec6a7.pdf">U.S. Export Controls and China: Advanced Semiconductors</a></li>
-<li><a href="https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/">US Senate passes export-control legislation amid Nvidia ...</a></li>
+<li><a href="https://fournarin.github.io/claymation/">claymation : draw something and it comes alive in clay</a></li>
+<li><a href="https://threejs.org/">Three . js – JavaScript 3D Library</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Claymation">Claymation - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI export controls`, `#advanced semiconductors`, `#U.S.-China relations`, `#AI policy`, `#chip restrictions`
+**Discussion**: Commenters generally found the project delightful, nostalgic, and especially engaging for children, with one user reporting that children enjoyed it and then played with real clay afterward. Others described it as clean, pretty, and technically interesting, while one critic argued that it was a small, quickly made toy lacking depth or soul.
+
+**Tags**: `#three.js`, `#computer-vision`, `#webcam`, `#creative-coding`, `#interactive-design`
 
 ---
 
 <a id="item-13"></a>
-## [Linux man-pages Maintenance Faces Funding Crisis](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 7.0/10
+## [Inside DeepSeek&\#x27;s Engineering Culture and Open-Model Strategy](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) ⭐️ 7.0/10
 
-The Linux man-pages project is reportedly at risk of losing maintenance because it lacks sufficient funding. The situation has prompted debate about the sustainability of open-source infrastructure and whether AI can replace human technical writers. Linux man pages are widely relied on as authoritative documentation for Unix-like systems, so interrupted maintenance could affect downstream users, distributions, and developers. The dispute also highlights how commercial pressures and AI-assisted writing are reshaping the economics and labor conditions of open-source documentation. Michael Kerrisk maintained the project from 2004 to 2021, and commenters emphasized the difficulty of reproducing the clarity and rigor of established man pages. One user reported that Claude produced useful but disorganized documentation containing inaccuracies, over-explanation, and descriptions of apparent bugs, while another noted that many command-specific man pages are maintained independently by each program’s authors.
-
-hackernews · Hacker News \(热门\) · Dec 28, 20:16 · [Discussion](https://news.ycombinator.com/item?id=51093501)
-
-**Background**: A man page is a form of software documentation used by Unix and Unix-like operating systems, typically viewed through commands such as man. The Linux man-pages project supplies manuals for core system facilities and interfaces, but it does not maintain every page for every command-line program. Funding for foundational open-source work is often fragmented and sponsorship-based, leaving projects vulnerable when a sponsor or maintainer withdraws support.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://news.ycombinator.com/item?id=42068510">Funding restored for man - page maintenance | Hacker News</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Man_page">man page - Wikipedia</a></li>
-<li><a href="https://www.freecodecamp.org/news/open-source-projects-every-dev-should-know/">Open Source Projects Every Developer Should Know About</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Participants mourned the loss of expert maintainers and stressed that human writing remains valuable because accurate, audience-oriented documentation requires extensive judgment. AI was viewed as a useful but unreliable assistant: it can accelerate drafting, yet comments described inconsistent quality, excessive guidance requirements, and broader job losses among documentation engineers.
-
-**Tags**: `#Linux`, `#man-pages`, `#open-source funding`, `#technical documentation`, `#AI-assisted writing`
-
----
-
-<a id="item-14"></a>
-## [Anthropic “Wall of Shame” Draws Debate Over Accountability](https://edison-land.github.io/fraude/?lang=en) ⭐️ 7.0/10
-
-A curated website known as the Anthropic “Wall of Shame” has gathered allegations about misconduct by the AI company and framed them as grounds for debate over safety, transparency, and accountability. The project functions as an advocacy-oriented aggregation rather than independent reporting or original research. The project reflects growing criticism of Anthropic’s safety posture and responsiveness to public concerns. It also highlights broader industry demands for transparent policies, objective evidence, and comparable scrutiny of other AI laboratories. Because the site aggregates allegations and adopts an explicitly critical framing, its claims should not be treated as independently established facts. Readers should evaluate the reliability of each cited case, the company’s responses, and the criteria used to decide what qualifies as misconduct.
-
-hackernews · Hacker News \(热门\) · Dec 28, 20:39 · [Discussion](https://news.ycombinator.com/item?id=51093899)
-
-**Background**: Anthropic is an AI company known for developing the Claude family of models and for publicly emphasizing AI safety and alignment. The Claude family is the company’s flagship model line, while “alignment” refers to efforts to make model behavior reflect human intentions, values, and safety constraints. The “Wall of Shame” format brings together disputed examples into a single advocacy artifact intended to pressure the company and broader the AI industry toward greater accountability.
-
-**Discussion**: 评论者质疑该网站的具体证据和收录标准，同时建议为 OpenAI、Grok 及其他实验室建立同类汇编，并通过透明且可配置的权重机制减少偏见。另一些参与者表示，自 2024 年以来 Anthropic 受到的批评不断增加，并认为其领导者关于构建超级智能的信念可能造成危险的权力集中。
-
-**Tags**: `#Anthropic`, `#AI Safety`, `#AI Ethics`, `#Accountability`, `#Industry Criticism`
-
----
-
-<a id="item-15"></a>
-## [Claymation with Three.js Brings Stop Motion to the Browser](https://github.com/fournarin/claymation) ⭐️ 7.0/10
-
-Claymation with Three.js is an open-source interactive web tool that combines clay-like drawing, 3D characters, and stop-motion-style playback. It lets users create playful animated scenes directly in a browser rather than through conventional physical production. The project demonstrates how Three.js can turn a familiar hands-on animation technique into an approachable digital experience, particularly for children and creative-coding communities. It also shows that small, polished interactive experiments can attract substantial attention without aiming to be a general-purpose animation platform. Three.js renders 3D objects in browser canvases through WebGL, while the project layers drawing and stop-motion-like character animation on top of that foundation. The available material does not specify the project version, licensing terms, or production workflow, so those details cannot be confirmed.
-
-hackernews · Hacker News \(热门\) · Dec 28, 16:52 · [Discussion](https://news.ycombinator.com/item?id=51090336)
-
-**Background**: Claymation is a form of stop-motion animation in which physical clay models are repositioned and captured frame by frame. Three.js is a JavaScript 3D library that abstracts WebGL scene graphs, geometry, materials, lights, textures, and cameras for browser-based graphics. The tool digitally echoes clay animation by combining hand-drawn input with animated 3D characters.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://threejs.org/manual/pages/fundamentals.html">Fundamentals - three.js manual</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Claymation">Claymation - Wikipedia</a></li>
-<li><a href="https://www.adobe.com/creativecloud/animation/discover/stop-motion-animation.html">Stop Motion Animation : Everything You Need to Know | Adobe</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters praised the delightful drawing interface and reported that children enjoyed the toy and then turned to playing with real clay. Others questioned whether the polished result has substantial depth, with one commenter comparing it unfavorably to inexpensive novelty toys; another related it to earlier frame-capture experiences and shared a separate browser animation example.
-
-**Tags**: `#Three.js`, `#Creative Coding`, `#Web Graphics`, `#Interactive Animation`, `#Open Source`
-
----
-
-<a id="item-16"></a>
-## [Inside a DeepSeek Engineer’s Mindset](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) ⭐️ 7.0/10
-
-This essay provides an insider-style account of how DeepSeek engineers approach AI development and explores the technological and cultural motivations behind the company. It emphasizes engineering practice, open models, local deployment, infrastructure concentration, and AI safety. DeepSeek’s emphasis on open-weight models and efficient local deployment challenges the dominance of proprietary frontier AI systems and large centralized data centers. Its approach also raises important questions about safety, governance, and the cultural expectations surrounding advanced AI. DeepSeek has released model parameters under an open license while withholding an open license for its training data, so “open” does not mean fully reproducible. The discussion also notes concerns that some translations may distort the essay’s darker tone, including the Chinese description of a human golden age as an illusion.
+This essay offers an insider perspective on how DeepSeek engineers approach AI development, open-weight models, machine translation, and the company&\#x27;s broader engineering culture. It also invites scrutiny of the English translation, whose wording some readers consider interpretive rather than fully literal. DeepSeek&\#x27;s open-weight releases have influenced the broader AI ecosystem by demonstrating competitive models with relatively low-cost inference and efficient local deployment. An insider account may help readers understand the technical and organizational philosophy behind that strategy, although the article&\#x27;s interpretive translation is an important caveat. The discussion centers on open models, localization, translation fidelity, and whether small local models can eventually handle routine tasks while reducing dependence on large data centers. One commenter noted that the English rendering of a key sentence softens the Chinese phrase that explicitly describes humanity&\#x27;s golden age as an illusion.
 
 hackernews · Hacker News \(热门\) · Dec 28, 19:51 · [Discussion](https://news.ycombinator.com/item?id=51093131)
 
-**Background**: DeepSeek develops models that are distributed as open weights, including a base model, V3, and a dedicated reasoning model, R1. This model openness can make systems easier for developers to inspect, adapt, and run on local hardware, although it does not by itself disclose the full training pipeline. The company also became prominent for reporting that a new system required roughly $6 million in raw training compute, far below the spending cited for comparable systems from major US technology companies.
+**Background**: Open-weight language models make their trained parameters available for download, inspection, modification, and local inference, unlike fully closed commercial systems. DeepSeek is known for such releases, including DeepSeek-V3 and reasoning models built around reinforcement learning, a method in which a model learns from reward signals rather than only from human-selected reasoning examples. These developments place DeepSeek&\#x27;s engineering culture within wider debates about efficiency, accessibility, data-center dependence, and the economics of AI deployment.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/DeepSeek">DeepSeek - Wikipedia</a></li>
-<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/tree/main">deepseek - ai / DeepSeek -R1 at main</a></li>
-<li><a href="https://www.nytimes.com/2025/01/27/technology/what-is-deepseek-china-ai.html">What is DeepSeek ? And How Is It Upending A . I .? - The New York Times</a></li>
+<li><a href="https://github.com/deepseek-ai/DeepSeek-V3">GitHub - deepseek -ai/ DeepSeek -V3 · GitHub</a></li>
+<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B">deepseek - ai / DeepSeek -R1-Distill-Qwen-32B · Hugging Face</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters broadly welcomed the essay as a thoughtful and comparatively sober view of DeepSeek, contrasting it with more alarming statements attributed to Anthropic engineers. They argued that capable locally run open models could reduce dependence on large data centers, while others focused on translation accuracy and questioned whether the discussion contained bot-generated comments.
+**Discussion**: Commenters broadly welcomed the essay as a thoughtful contrast with pessimistic or safety-focused narratives from other AI companies. They also emphasized the social value of locally run open models, questioned possible bot activity on Hacker News, and debated translation accuracy, noting that some English passages appear more opinionated than the Chinese source.
 
-**Tags**: `#DeepSeek`, `#AI Engineering`, `#Open Models`, `#AI Safety`, `#Technology Culture`
+**Tags**: `#DeepSeek`, `#AI Engineering`, `#Open-Source Models`, `#Machine Translation`, `#Industry Analysis`
 
 ---
 
-<a id="item-17"></a>
-## [QBASIC Returns to the Browser with Virtual Hardware](https://www.qbasically.com/) ⭐️ 7.0/10
+<a id="item-14"></a>
+## [The Slow Struggle to Reclaim High Memory](https://lwn.net/Articles/1111617/) ⭐️ 7.0/10
 
-QBASIC is a web-based environment that recreates the classic blue QBASIC IDE and adds interactive, emulated hardware, including a Hayes-compatible SmartModem. It aims to reproduce the nostalgic experience of writing and debugging programs such as &quot;DO: BEEP: LOOP&quot; directly in a browser. The project makes a historically significant programming environment accessible without an original DOS PC, while introducing beginners to BASIC through an immediate, low-friction interface. Its combination of retro computing, emulation, and programming education may appeal to educators, hobbyists, and people revisiting early computing experiences. QBASIC is more than a conventional QBASIC emulator because it focuses on recreating the IDE experience and emulating devices rather than only reproducing the language runtime. Community testing reports compatibility gaps, including problems with PRINT USING and AS clauses that are not hoisted, suggesting that feature fidelity is still incomplete.
+The article analyzes why modern Linux systems struggle to reclaim memory from the high zone, where reclaim can fail even as overall system memory appears available. It examines progress in addressing this long-standing kernel memory-management problem and the challenges that remain. Difficult high-zone reclamation can contribute to allocation stalls, swapping, and out-of-memory kills on large-memory systems. The issue matters to kernel developers, cloud operators, and database administrators responsible for maintaining predictable memory behavior. Linux organizes physical memory into zones, and low free-page watermarks can trigger direct reclaim and direct compaction. However, local reclaim may fail when the high zone&\#x27;s hot pages cannot be reclaimed, while fragmentation can further restrict access to physically contiguous memory.
 
-hackernews · Hacker News \(热门\) · Dec 28, 15:40 · [Discussion](https://news.ycombinator.com/item?id=51089265)
+rss · Hacker News \(热门\) · Dec 28, 23:09
 
-**Background**: QBasic was a Microsoft-developed integrated development environment and interpreter for several BASIC dialects, closely related to the QuickBASIC compiler and interpreter. QuickBASIC primarily ran on MS-DOS and added features such as user-defined types, improved program structures, graphics, disk support, and a compiler alongside the interpreter. WebAssembly provides a portable binary execution format well suited to running compiled software and emulated systems in modern browsers.
+**Background**: Linux permits memory overcommit because processes commonly request more memory than they immediately use. Physical memory is divided into zones, including a high zone for addresses that cannot be represented by lower zones. Reclaim attempts to free pages, but fragmentation and zone placement can make it difficult to satisfy allocations despite apparently ample total memory.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/QBasic">QBasic - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/QuickBASIC">QuickBASIC - Wikipedia</a></li>
-<li><a href="https://artemis.sh/2022/03/30/hubris-and-webassembly-high-level-emulation.html">Could Hubris and WebAssembly Allow High-Level Hardware ...</a></li>
+<li><a href="https://lwn.net/Articles/211505/">Avoiding - and fixing - memory fragmentation [LWN.net]</a></li>
+<li><a href="https://kernel-internals.org/mm/zone-reclaim/">Zone Reclaim Policy - Linux Kernel Internals</a></li>
+<li><a href="https://docs.kernel.org/mm/physical_memory.html">Physical Memory — The Linux Kernel documentation</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters responded warmly to the project, often recalling childhood or early programming experiences with QBASIC and DOS hardware. They also raised concrete compatibility concerns about PRINT USING and AS-clause behavior, while arguing that BASIC can give beginners confidence and a gentler introduction to programming than C or C++.
-
-**Tags**: `#QBASIC`, `#WebAssembly`, `#Emulation`, `#Retro Computing`, `#Programming Education`
+**Tags**: `#Linux`, `#kernel`, `#memory-management`, `#high-memory`, `#systems`
 
 ---
 
-<a id="item-18"></a>
-## [Anthropic Faces Unverified Research Attribution and Account Ban Claims](https://twitter.com/centendwiz/status/2137249654743941211) ⭐️ 7.0/10
+<a id="item-15"></a>
+## [FAIR Open-Sources Stem Fission for Music Separation](https://github.com/facebookresearch/stem-fission) ⭐️ 7.0/10
 
-A viral post alleged that Anthropic appropriated researchers’ work and then banned their accounts. Anthropic denied the account-ban allegations, while the available evidence does not establish that researchers were banned after their data or ideas were collected. The claims raise broader questions about credit for AI research, transparency around training data, and whether commercial model providers can restrict academic or independent experimentation. They also reflect growing interest in open-weight, open-source, and self-hosted alternatives to closed services such as Claude and ChatGPT. The central allegation remains unverified: available reporting says the cited screenshot is not conclusive proof of an account ban and that Anthropic denied bans of legitimate users without cause. Separate criticism of Anthropic’s restrictions on using Claude for cryptography and vulnerability research should not be treated as evidence that the attribution claim itself is true.
-
-hackernews · Hacker News \(热门\) · Dec 28, 12:36 · [Discussion](https://news.ycombinator.com/item?id=51086611)
-
-**Background**: AI research attribution concerns how credit and disclosure are handled when a model provider produces text, ideas, or analyses that overlap with prior work. Anthropic develops Claude, a closed AI assistant, while alternatives such as Ollama Cloud, OpenRouter, and self-hosted open-weight systems can offer users different levels of control over models, inference, data handling, and deployment.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/">Anthropic is accused of copying research and banning the ...</a></li>
-<li><a href="https://dailysecurityreview.com/cyber-security/anthropic-responds-to-viral-allegations-of-account-bans/">Anthropic Responds to Viral Allegations of Account Bans</a></li>
-<li><a href="https://www.digitalocean.com/resources/articles/open-source-ai-platforms">Top 12 Open Source AI Platforms to Add to Your Tech... | DigitalOcean</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters were sharply divided: some recommended switching to Mistral, OpenRouter, Ollama Cloud, Vercel, and DeepSeek to support more open providers, while others questioned Anthropic’s motives and dismissed the “stealing researchers’ work” framing as unsupported. Several participants urged caution because independently reaching the same ideas is common in science and highly visible examples may introduce selection bias, although that skepticism did not address Anthropic’s separate safety restrictions.
-
-**Tags**: `#Anthropic`, `#AI research ethics`, `#research attribution`, `#AI model providers`, `#open-source AI`
-
----
-
-<a id="item-19"></a>
-## [A Mental Model for Lock-Free Programming](https://xorvoid.com/lockfree_programming_a_mental_model.html) ⭐️ 7.0/10
-
-The article introduces a conceptual framework for understanding lock-free programming and concurrent algorithms. Its stated goal is to help systems engineers reason about non-blocking algorithms rather than merely catalog implementation techniques. Lock-free programming is difficult to reason about because concurrent operations can overlap and individual threads may stall. A reusable mental model could reduce design and debugging complexity for engineers building concurrent systems. Lock-free algorithms guarantee system-wide progress, whereas wait-free algorithms additionally guarantee per-thread progress. Practical implementations commonly rely on atomic compare-and-swap operations, and lock-free data structures may also require techniques such as hazard pointers to reclaim memory safely and prevent ABA problems.
-
-rss · Hacker News \(热门\) · Dec 27, 02:22
-
-**Background**: A lock uses mutual exclusion to control access to shared data, usually with cooperation from participating threads. Lock-free algorithms avoid blocking all threads on a lock by using atomic operations such as compare-and-swap, which updates a memory location only if its current value matches the expected value. The supplied page contains no substantive article text or individual comments, so implementation-specific claims cannot be independently assessed.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Non-blocking_algorithm">Non-blocking algorithm - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Compare-and-swap">Compare - and - swap - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Hazard_pointer">Hazard pointer - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#lock-free-programming`, `#concurrency`, `#systems-programming`, `#algorithms`, `#parallel-programming`
-
----
-
-<a id="item-20"></a>
-## [Facebook Research Releases Open-Source Stem Fission Model](https://github.com/facebookresearch/stem-fission) ⭐️ 7.0/10
-
-Stem Fission is a new open-source music source separation model from Facebook Research that separates a mixed audio track into individual stems. Its repository was submitted to Hacker News, where a discussion thread was created. An open-source separation model could make audio machine-learning capabilities more accessible to researchers, developers, and creative-tool builders. It may also support local workflows that avoid uploading unreleased music to remote servers. The supplied material does not specify Stem Fission&\#x27;s architecture, supported stem types, training data, benchmarks, hardware requirements, or license terms. These details would need to be verified in the project repository before evaluating its quality or practical usability.
+Facebook Research released Stem Fission as a new open-source model for separating mixed music into individual stems. The available material confirms the project and its purpose, but does not specify its architecture, supported stem categories, benchmarks, release date, or licensing terms. Stem Fission gives audio researchers and developers another open-source option for building and experimenting with music source-separation systems. Its practical value will depend on separation quality, speed, reproducibility, and how its capabilities compare with established approaches such as Demucs and Spleeter. Music source separation uses neural networks to divide a recording into components such as vocals, drums, bass, and other instruments. Hybrid Demucs and Spleeter provide useful reference points because both separate music into stems, but the supplied search results contain no verified technical specifications or benchmark comparison for Stem Fission itself.
 
 rss · Hacker News \(热门\) · Dec 28, 21:28
 
-**Background**: Music source separation uses machine learning to divide a mixed recording into components such as vocals, drums, bass, and other instruments. Modern systems commonly operate on spectrograms with deep convolutional U-Net or attention-based Transformer architectures. Separating stems can enable remixing, sampling, practice, karaoke, and other audio-processing workflows.
+**Background**: Audio source separation is the task of extracting individual sources from a mixed audio signal. In music, common target stems include vocals, drums, bass, and accompaniment or other instruments; the PyTorch tutorial describes Hybrid Demucs as a waveform-based model for this purpose, while Spleeter offers pretrained two-, four-, and five-stem configurations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://lobitrecord.com/en/blog/local-ai-drum-source-separation-workflow/">Local AI Audio Engineering: 5- Stem Drum Source Separation Without...</a></li>
-<li><a href="https://dev.to/aralroca/i-ran-a-neural-network-in-a-browser-tab-to-split-a-song-into-stems-10mk">I Ran a Neural Network in a Browser Tab to Split a Song into Stems</a></li>
+<li><a href="https://docs.pytorch.org/audio/stable/tutorials/hybrid_demucs_tutorial.html">Music Source Separation with Hybrid Demucs</a></li>
+<li><a href="https://github.com/deezer/spleeter">GitHub - deezer/spleeter: Deezer source separation library ... GitHub - facebookresearch/demucs: Code for the paper Hybrid ... [1909.01174] Demucs: Deep Extractor for Music Sources with ... Music Source Separation: Choosing Demucs/UVR5/Spleeter/Open-Unmix HT-Demucs Spleeter Music Stem Separation - AI Audio Source ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#audio-machine-learning`, `#music-source-separation`, `#open-source`, `#deep-learning`, `#audio-processing`
+**Tags**: `#audio-machine-learning`, `#music-source-separation`, `#open-source`, `#deep-learning`, `#fair`
 
 ---
 
-<a id="item-21"></a>
-## [Open-Source AI Vendor Procurement Kit and CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist) ⭐️ 7.0/10
+<a id="item-16"></a>
+## [Open-Source LLM Vendor Procurement Toolkit](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist) ⭐️ 7.0/10
 
-Aligned Institute released an open-source vendor procurement kit and CLI that help organizations assess AI suppliers against the OWASP Top 10 for LLM Applications v2.0 and NIST AI 600-1. The project provides a checklist-based framework for evaluating whether vendors meet established generative AI security and risk-management requirements. The toolkit turns broad AI governance frameworks into repeatable procurement questions that security, legal, and compliance teams can apply before selecting a supplier. It could reduce inconsistencies in vendor reviews as organizations increasingly need comparable evidence for managing generative AI risks. The tool maps procurement review criteria to both OWASP LLM v2.0 and NIST AI 600-1, whose generative AI profile adapts the NIST AI Risk Management Framework to risks specific to or heightened by generative AI. The submitted news item provides little technical detail about the CLI&\#x27;s commands, evidence format, scoring model, integrations, or maintenance status.
+Aligned Institute released an open-source command-line tool and checklist for evaluating LLM vendors against OWASP Top 10 for LLM Applications v2.0 and NIST AI 600-1 procurement guidance. The project turns these frameworks into a repeatable vendor-assessment workflow. Standardized assessments can help engineering, security, legal, and procurement teams compare generative-AI providers more consistently. It also connects vendor due diligence with established application-security and AI risk-management practices. The toolkit maps procurement questions to OWASP LLM v2.0 risks and NIST AI 600-1 guidance, while its CLI supports more repeatable collection and review of vendor evidence. The supplied source does not provide substantive independent validation, user feedback, or evidence of formal adoption.
 
 rss · Hacker News \(热门\) · Dec 28, 20:15
 
-**Background**: OWASP Top 10 for Large Language Model Applications is a community-developed awareness document covering security and safety risks in generative AI systems, including large language models, agentic AI, and AI-driven applications. NIST AI 600-1, published in July 2024, is a cross-sectoral companion profile to NIST AI RMF 1.0 that addresses risks associated with generative AI based on an organization&\#x27;s requirements, risk tolerance, and resources.
+**Background**: OWASP Top 10 for LLM Applications identifies critical security vulnerabilities affecting applications built with large language models, including risks such as excessive agency. NIST AI 600-1 is a cross-sectoral companion to the NIST AI Risk Management Framework that focuses on risks specific to, or intensified by, generative AI. A vendor-procurement checklist operationalizes these resources by asking suppliers for consistent information about security controls, governance, data handling, and risk management.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://owasp.org/projects/top-10-for-large-language-model-applications">OWASP Top 10 for Large Language Model Applications</a></li>
-<li><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">Artificial Intelligence Risk Management Framework: Generative ...</a></li>
+<li><a href="https://owasp.github.io/www-project-top-10-for-large-language-model-applications/assets/PDF/OWASP-Top-10-for-LLMs-v2025.pdf">OWASP Top 10 for LLM Applications 2025</a></li>
 <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">Artificial Intelligence Risk Management Framework: Generative ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI governance`, `#LLM security`, `#vendor procurement`, `#OWASP`, `#NIST AI RMF`
+**Tags**: `#LLM security`, `#AI governance`, `#vendor procurement`, `#OWASP`, `#NIST AI RMF`
 
 ---
 
-<a id="item-22"></a>
-## [Breakable RSA Keys Found in Chinese Passport Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html) ⭐️ 7.0/10
+<a id="item-17"></a>
+## [ReFlex Proves Correctness of Rust Distributed Systems](https://arxiv.org/abs/2612.17672) ⭐️ 7.0/10
 
-Security researcher Hanno Böck reported that 58 certificates used to sign Chinese passport documents contain RSA private keys that can be recovered trivially. The finding concerns certificates rather than individual passports, so the number of affected travel documents is unknown. Compromise of a certificate-signing key can undermine the authenticity and integrity of documents that rely on it, potentially enabling forged passport records or validation-system disruption. It also highlights the risks of weak or predictable keys in public-key infrastructure supporting high-trust government services. RSA private keys are secret values used for signing and decryption, and recovering them can allow an attacker to impersonate the legitimate signer. The reported count of 58 refers specifically to passport document-signer certificates; the source does not establish how many passports were signed with those certificates or whether any concrete forgery occurred.
+ReFlex is a verification framework that proves optimized distributed-system implementations in Rust refine their abstract specifications, even when their structures differ. The project aims to verify existing Rust systems without rewriting them. Distributed systems are difficult to test exhaustively because of concurrency, failures, and complex interactions between components. By applying formal refinement proofs to production-style Rust code, ReFlex could identify correctness violations that ordinary testing may miss and improve confidence in optimized implementations. Refinement verification checks that a lower-level implementation provides the functionality required by an abstract system model. ReFlex permits the implementation and specification to have different structures, which is important because optimized real-world systems often do not mirror their conceptual models directly.
 
-rss · Lobsters \(技术社区\) · Dec 28, 11:08
+rss · Lobsters \(技术社区\) · Dec 29, 00:19
 
-**Background**: In an RSA system, a private key is generated from two large secret prime numbers and can sign messages or decrypt ciphertext addressed to the corresponding public key. Public-key infrastructure relies on certificates to bind identities or roles to public keys and to establish chains of trust. If a signing private key is exposed, systems that trust the associated certificate may accept forged signatures or data as authentic.
+**Background**: A refinement type extends a conventional type with a predicate that constrains the values a program may accept, enabling the enforcement of preconditions and postconditions. In distributed systems, refinement verification compares an abstract protocol or model with a concrete implementation to establish that the implementation faithfully realizes the intended behavior.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://runtimewire.com/article/bock-finds-58-of-china-s-passport-signing-certificates-have-breakable-rsa-keys">Böck finds 58 of China&#x27;s passport-signing certificates have ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/RSA_cryptosystem">RSA cryptosystem - Wikipedia</a></li>
-<li><a href="https://www.redhat.com/en/blog/pki-protection">Exploring PKI weaknesses and how to combat them - Enable Sysadmin</a></li>
+<li><a href="https://arxiv.org/html/2612.17672v1">ReFlex: Verifying Real-World Distributed Systems in Rust ...</a></li>
+<li><a href="https://reflex-prover.github.io/">ReFlex: Verify real-world distributed systems, fast and cheap</a></li>
+<li><a href="https://www.mimuw.edu.pl/~sl/teaching/04_05/PMW/SMV-doc/tutorial/node9.html">Refinement verification</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cryptography`, `#RSA`, `#PKI`, `#digital-certificates`, `#passport-security`
+**Tags**: `#Rust`, `#Distributed Systems`, `#Formal Verification`, `#Refinement Types`, `#Program Correctness`
 
 ---
 
-<a id="item-23"></a>
-## [JSON Huang Accelerates JSON Parsing with GPU Prefix Scans](https://chunkofcoal.com/posts/gpu-json/) ⭐️ 7.0/10
+<a id="item-18"></a>
+## [Ronacher Urges Open Source Communities to Shape Agentic Engineering](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) ⭐️ 7.0/10
 
-JSON Huang introduces a GPU-oriented algorithm for parsing JSON by combining maps, monoids, and parallel prefix scans. The approach reuses a work-efficient prefix-scan implementation and composes byte-level transitions to perform parsing operations in parallel. Parallel JSON parsing could improve throughput in data-processing systems that ingest large volumes of structured data, especially workloads that can be expressed as GPU-friendly transformations. The work also demonstrates how abstract algebra can turn inherently sequential parsing steps into operations suitable for parallel execution. The core mechanism is an exclusive prefix scan called ComposeTransitions, which combines transitions preceding each byte; implementing the Monoid trait supplies the composition rule required by the scan. This is an algorithmic exploration rather than a reported benchmark, so the available material does not establish a concrete speedup over established CPU or GPU parsers.
-
-rss · Lobsters \(技术社区\) · Dec 27, 16:49
-
-**Background**: JSON is a widely used text format for structured data, while parsing it conventionally requires identifying strings, values, and structural transitions across the input. A prefix scan computes a running combination of all elements preceding each position; when the combination is associative and has an identity, it can operate over a monoid. Maps provide the GPU-friendly transformation mechanism, and existing projects such as cuJSON show that highly parallel GPU JSON parsing is an active area of development.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://chunkofcoal.com/posts/gpu-json/">JSON Huang : an algorithm for parsing JSON on GPUs Part 1: maps ...</a></li>
-<li><a href="https://github.com/AutomataLab/cuJSON">cuJSON: A Highly Parallel JSON Parser for GPUs - GitHub</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Monoid">Monoid - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#GPU`, `#JSON Parsing`, `#Parallel Algorithms`, `#Prefix Scans`, `#Data Processing`
-
----
-
-<a id="item-24"></a>
-## [False Sharing Beyond Adjacent Memory Locations](https://orlp.net/blog/spooky-false-sharing/) ⭐️ 7.0/10
-
-The article investigates how false sharing can degrade parallel performance even when the contended variables are not adjacent in memory. It focuses on the less obvious case of independent data that nevertheless maps to shared cache lines across distant memory locations. This expands the practical scope of a well-known concurrency pitfall beyond simple neighboring-variable layouts. Developers profiling write-heavy multithreaded code may therefore need to examine cache-line mapping rather than only physical proximity in source code. False sharing does not violate program correctness, but cache-line coherence traffic can make concurrently updated independent variables scale poorly. Because hardware moves data in cache-line units, commonly 64 bytes on many modern CPUs, two threads writing unrelated data can still repeatedly invalidate and transfer the same line.
-
-rss · Lobsters \(技术社区\) · Dec 27, 17:05
-
-**Background**: False sharing occurs when separate logical variables occupy the same CPU cache line and different threads write to them. The cache-coherence protocol then treats those writes as conflicting even though the threads never access the same variable. It mainly matters in hot, write-heavy concurrent workloads, where profiling tools such as hardware performance counters can help identify cache-line contention.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://gopheratlas.com/notes/go-performance/go-false-sharing-en/">False Sharing in Go: When Memory Layout Becomes a Performance...</a></li>
-<li><a href="https://scalemind.dev/java/concurrency/false-sharing-and-cache-line-contention-in-java/">False Sharing and Cache Line Contention in Java - ScaleMind</a></li>
-<li><a href="https://www.in-com.com/blog/reducing-false-sharing-risks-by-reorganizing-concurrent-code-data-structures/">Reducing False Sharing Risks by Reorganizing Concurrent Code Data...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#false-sharing`, `#cache-coherence`, `#performance`, `#systems-programming`, `#concurrency`
-
----
-
-<a id="item-25"></a>
-## [Agentic Engineering Forces Open-Source Communities to Confront Change](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) ⭐️ 7.0/10
-
-Armin Ronacher published an end-of-year reflection on the current and future state of agentic engineering, warning that it may cause painful disruption across software communities. Simon Willison amplified the essay, highlighting the need for developers who are skeptical of or have opted out of AI to help shape its development. The essay frames agentic engineering as more than a productivity tool: it could reshape software labor, community norms, and the availability of freely licensed code and models. Ronacher&\#x27;s call for broader participation matters because AI&\#x27;s governance and technical direction are being set in a period when open-source and free-software communities are already facing significant risks. Ronacher argues that large language models are trained on openly available information while companies increasingly close access behind proprietary systems, potentially weakening the foundations of open-source communities. He also contends that parts of this transition may align with earlier open-source values, but acknowledges unresolved moral challenges and the possibility of a major reconfiguration of labor.
+Armin Ronacher published a year-end analysis of agentic engineering, warning that AI-assisted development and coding agents will soon reshape software communities. He argues that developers who are opting out of the conversation should participate because their experience is needed to address the technology&\#x27;s moral and labor-market consequences. Agentic engineering could affect developers and open-source communities across Python, Rust, JavaScript, and other ecosystems, potentially reconfiguring software labor and how freely licensed software is produced. The shift toward AI companies training on openly available information while restricting access to their own models creates new governance and openness concerns. Ronacher frames agentic engineering as more than a technical change: it carries moral challenges and could produce a complete reconfiguration of labor. Although he acknowledges that some open-source and free-software communities see the transition as an existential threat, he also argues that parts of the change align with their original values and calls for their active participation.
 
 rss · Simon Willison \(AI 跨行业洞察\) · Dec 27, 11:54
 
-**Background**: AI-assisted software development uses large language models and AI agents for tasks such as writing, debugging, testing, reviewing, documenting, and understanding source code. These tools can accelerate development, but they also introduce quality, licensing, and security concerns. Ronacher places these developments in the longer history of open-source and free-software advocacy for freely available software under liberal licenses.
+**Background**: Agentic engineering means using engineering expertise to define architecture, break work into agent-sized tasks, and supervise AI coding agents rather than delegating an entire codebase without oversight. Ronacher contrasts the current transition with earlier open-source and free-software campaigns for freely available software under liberal licenses. The supplied article is an excerpt, so it does not provide specific product versions, benchmarks, implementation details, or a detailed roadmap.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/AI-assisted_software_development">AI-assisted software development - Wikipedia</a></li>
-<li><a href="https://www.blackduck.com/resources/analyst-reports/open-source-security-risk-analysis.html">Open Source Security and Risk Analysis Report | Black Duck</a></li>
+<li><a href="https://www.ibm.com/think/topics/agentic-engineering">What is agentic engineering? - IBM</a></li>
+<li><a href="https://strobl.dev/en/agentic-engineering/">Agentic Engineering | Markus Strobl</a></li>
+<li><a href="https://www.morphllm.com/agentic-engineering">Agentic Engineering : The Post-Vibe-Coding Paradigm (2026 Guide)</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#agentic-engineering`, `#AI`, `#open-source`, `#software-development`, `#industry-analysis`
+**Tags**: `#agentic engineering`, `#AI-assisted development`, `#open source`, `#software engineering`, `#AI industry commentary`
 
 ---
 
-<a id="item-26"></a>
-## [AI-Assisted Payment Attack Raises Asia-Pacific Cyber Alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) ⭐️ 7.0/10
+<a id="item-19"></a>
+## [Asia-Pacific Ends 2026 on High Cyber Alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) ⭐️ 7.0/10
 
-Suspected AI-assisted hackers breached settlement accounts at more than 50 third-party payment firms in China, according to Caixin, with one company reporting losses of millions of yuan. The incident coincided with regional data breaches that exposed the personal information of millions of people. The incident suggests that AI is lowering barriers for sophisticated attacks on financial infrastructure and payment ecosystems. It also highlights the operational and reputational risks facing payment providers, fintech companies, regulators, and affected consumers across Asia-Pacific. Reuters reported that the compromises affected settlement accounts at more than 50 Chinese third-party payment firms, with one company losing millions of yuan, equivalent to hundreds of thousands of US dollars. The available reporting provides no technical details about the intrusion, and the broader breaches described in the TechCrunch summary are not individually quantified.
+Asia-Pacific entered the end of 2026 facing a sharp rise in cyber threats, including a suspected AI-assisted intrusion affecting settlement accounts at more than 50 third-party payment firms in China. Multiple large data breaches also exposed the personal information of millions across the region. The incidents show that AI-assisted intrusion techniques are reaching large-scale financial infrastructure and affecting organizations beyond a single victim. They also increase pressure on payment providers, enterprises, governments, and individuals to strengthen incident detection, access controls, and breach response across the region. Reported attackers exploited ERP and office systems to manipulate transfers and steal millions of yuan, with one payment company reportedly losing several million yuan. The broader reporting provides limited technical detail and does not independently establish the precise role of AI in the intrusion.
 
 rss · TechCrunch AI · Dec 27, 17:00
 
-**Background**: Third-party payment firms process transactions on behalf of banks, merchants, and other financial services, making their settlement infrastructure a sensitive target. Generative AI can help attackers produce functional malware and customize malicious code quickly, which may enable attackers with less technical expertise to conduct targeted campaigns.
+**Background**: AI-assisted intrusion can help attackers automate or accelerate parts of an intrusion, including reconnaissance and the use of multiple attack techniques. In China’s third-party payment industry, access to corporate settlement accounts can enable fraudulent transfers, while large data breaches expose personal information across multiple organizations and can create long-term identity and fraud risks.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/">AI-powered hack hits over 50 Chinese payment firms, Caixin ...</a></li>
-<li><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">Asia-Pacific ends 2026 on high cyber alert - TechCrunch</a></li>
-<li><a href="https://tryhackme.com/room/aisecuritythreats">Explore the vulnerabilities AI introduces, how attackers exploit it, and...</a></li>
+<li><a href="https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html">AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cybersecurity`, `#AI-assisted attacks`, `#data breaches`, `#fintech security`, `#Asia-Pacific`
+**Tags**: `#cybersecurity`, `#AI-assisted attacks`, `#data breaches`, `#financial security`, `#Asia-Pacific`
+
+---
+
+<a id="item-20"></a>
+## [Cold Fusion Searches for New Physics](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/) ⭐️ 7.0/10
+
+Some physicists are revisiting unconventional forms of nuclear fusion, including muon-catalyzed fusion, in the hope that they might reveal new fundamental laws of nature. The effort seeks to restore scientific credibility to a field discredited by the failed replication of the 1989 Fleischmann–Pons cold-fusion claims. Even if these approaches do not produce practical energy, their investigation could test the limits of established nuclear and particle physics. A credible revival would also require exceptionally rigorous evidence given the historical controversy surrounding excess-heat claims. In muon-catalyzed fusion, negatively charged muons replace atomic electrons, allowing deuterium and tritium nuclei to approach closely enough to fuse at relatively low temperatures. Practical generation remains difficult because muons have a half-life of about 2.2 microseconds, producing them costs roughly five billion electron volts each, and about 300 fusion reactions must occur within one muon&\#x27;s lifetime for the process to yield net energy.
+
+rss · Wired · Dec 27, 11:30
+
+**Background**: Cold fusion became notorious after Martin Fleischmann and Stanley Pons claimed in 1989 that electrolytic cells containing heavy water and palladium could produce fusion at nearly room temperature. Their results could neither be satisfactorily explained nor consistently reproduced worldwide. Muon-catalyzed fusion is a distinct alternative with demonstrated fusion reactions in deuterium-tritium mixtures at cryogenic temperatures, but its severe muon-production and lifetime constraints have prevented commercial power generation.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Muon-catalyzed_fusion">Muon-catalyzed fusion - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/science/nuclear-fusion/Muon-catalyzed-fusion">Nuclear fusion - Muon Catalysis, Energy Production, Fusion ... Cold Nuclear Fusion - JSTOR Cold fusion: muon-catalysed fusion - IOPscience Cold fusion - Wikipedia MUON CATALYZED FUSION - NASA Technical Reports Server (NTRS) Muon-Catalyzed Fusion — The Fusion Record | Fusion Energy News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cold_fusion">Cold fusion - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cold fusion`, `#physics`, `#nuclear energy`, `#scientific controversy`, `#fundamental research`
+
+---
+
+<a id="item-21"></a>
+## [MCP 2026-07-28: Stateless Requests and Migration](https://dev.to/pavan_yn/mcp-2026-07-28-explained-stateless-requests-mrtr-and-migration-i7e) ⭐️ 7.0/10
+
+The MCP 2026-07-28 specification makes the protocol stateless: it removes the initialize handshake, protocol-level sessions, and Mcp-Session-Id requirements, while requiring each request to carry the information needed to process it. It also replaces direct server-to-client requests with the Multi Round-Trip Requests pattern and deprecates sampling, roots, and protocol-level logging. The revision is a breaking change for MCP clients and servers built against 2025-11-25, requiring updates to connection handling, request metadata, and interaction flows. It may simplify horizontal scaling and independent request processing, but it also shifts responsibility for compatibility and user-interaction design onto implementations. In the stateless model, requests carry their own protocol version, client identity, and capabilities, rather than relying on a negotiated session. Servers must use the MRTR pattern for server-to-client requests such as elicitation, sampling, and roots; sampling, roots, and logging remain functional for at least twelve months, but new implementations should not adopt them.
+
+rss · Dev.to · Dec 29, 01:59
+
+**Background**: Model Context Protocol standardizes how AI applications expose tools, resources, and prompts through servers. Its architecture includes a host, such as Claude Code or an IDE, one client per server connection, and servers that provide context and actions. The data layer uses JSON-RPC 2.0, while the transport layer covers framing, connection setup, and authorization; the 2026-07-28 revision changes the connection and request model above these layers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/mrtr">Multi Round-Trip Requests - Model Context Protocol</a></li>
+<li><a href="https://xmcp.dev/blog/mcp-2026-07-28-stateless-migration">MCP 2026 - 07 - 28 : what changed and how to build a stateless server</a></li>
+<li><a href="https://modelcontextprotocol.io/seps/2577-deprecate-roots-sampling-and-logging">SEP-2577: Deprecate Roots, Sampling, and Logging - Model ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Model Context Protocol`, `#AI Tooling`, `#Protocol Design`, `#Stateless Architecture`, `#Migration Guide`
+
+---
+
+<a id="item-22"></a>
+## [Benchmarking Missed a 4.19% Markdown Parser Regression](https://dev.to/jypy/why-reproducible-benchmarks-still-lie-catching-a-42-regression-inside-a-475-optimization-32g) ⭐️ 7.0/10
+
+A pure-Python optimization for markdown-it-py delivered a reproducible 47.5% median speedup on indented API documentation, passed 3/3 cold reruns and 15/15 paired ABBA rounds, and passed 1,499 sandboxed pytest tests. An out-of-distribution audit nevertheless found a 4.19% slowdown on plain, unindented prose, so the patch was rejected before a pull request was opened. The case shows that reproducibility and aggregate speedups establish performance only for the workloads measured, not across an entire software ecosystem. Performance reviews should therefore include diverse and out-of-distribution corpora, since a change can improve one common workload while regressing another. The rejected patch replaced per-character isStrSpace scans with a compiled regular expression in StateBlock.\_\_init\_\_; regex compilation and dispatch added fixed overhead that long indented space runs could amortize but plain prose could not. The replacement instead used a private \_BlockRules lookup table in ParserBlock.parse, with a conservative fallback for indentation of four columns or more and whenever plugins, subclasses, or wrapped rules were present.
+
+rss · Dev.to · Dec 29, 01:56
+
+**Background**: ABBA paired benchmarking alternates between the baseline and candidate implementations to reduce the influence of time-dependent environmental variation. The underlying limitation is workload representativeness: even many statistically consistent rounds can collectively hide a regression in an input class absent from the benchmark corpus, a pattern commonly described as benchmark overfitting.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.bazhenov.me/posts/paired-benchmarking/">Paired benchmarking . How to measure performance · bazhenov.me</a></li>
+<li><a href="https://dl.acm.org/doi/10.1145/3727582.3728690">A Combined Approach to Performance Regression Testing ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#benchmarking`, `#performance-regression`, `#reproducibility`, `#python`, `#methodology`
+
+---
+
+<a id="item-23"></a>
+## [What Enters the Public Domain in 2027](https://publicdomainreview.org/features/entering-the-public-domain/2027/) ⭐️ 6.0/10
+
+The Public Domain Review published a curated overview of works scheduled to enter the public domain in 2027, spanning notable films, books, and typefaces. The accompanying discussion examines copyright-duration rules, digital preservation, and the practical benefits of public-domain availability. Public-domain status allows people to reproduce, distribute, perform, adapt, and build upon works without seeking permission. For libraries, archivists, educators, and independent creators, this annual transition can unlock material for digitization, scholarship, and new creative work, although legal treatment differs by jurisdiction. The list must be read jurisdiction by jurisdiction because copyright status is not uniform internationally. In the United States, typeface letterforms generally are not protected by copyright, while font software may qualify as protected software; the review also notes the importance of preserving high-quality digitized copies rather than relying on low-resolution uploads.
+
+hackernews · Hacker News \(热门\) · Dec 28, 19:39 · [Discussion](https://news.ycombinator.com/item?id=51092981)
+
+**Background**: A work enters the public domain when its copyright expires or its protection ends, after which the public may use it without permission or payment, subject to separate rights such as trademark or personality rights. Copyright duration varies across countries and can involve separate terms for different contributors, so a creator&\#x27;s death does not always free every work associated with them. Digital preservation adds another layer because a legally reusable work may remain practically inaccessible if no accurate, durable, and searchable copy survives.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2027_in_public_domain">2027 in public domain - Wikipedia</a></li>
+<li><a href="https://digitalpreservation.gov/">Digital Preservation (Library of Congress)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intellectual_property_protection_of_typefaces">Intellectual property protection of typefaces - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters strongly criticized long copyright terms, with one suggesting that extensions be priced exponentially higher after an initial 20–30 years. Others focused on practical access, hoping for quality digitizations of Japanese silent films and noting that chess classics and the Futura typeface could become easier to distribute and reuse.
+
+**Tags**: `#copyright`, `#public domain`, `#intellectual property`, `#digital preservation`, `#media history`
+
+---
+
+<a id="item-24"></a>
+## [QBASIC Reimagined for the Browser](https://www.qbasically.com/) ⭐️ 6.0/10
+
+QBASIC is a browser-based recreation of the classic QBASIC IDE and runtime, combining vintage hardware emulation with a nostalgic beginner-programming experience. It aims to reproduce the look, feel, and behavior of QBASIC while making it accessible without installing a legacy DOS application. The project makes an important early programming environment accessible to modern users and illustrates how browser technologies can recreate historical computing experiences. Its educational value may be especially strong for learners who benefit from immediate feedback and a simple interface, although it remains an incremental project rather than a transformative new development tool. Community testing identifies compatibility gaps, including problems with PRINT USING and AS clauses that do not hoist as expected; one user also reported an internal error when opening the SNAKE.BAS example. The project’s value therefore depends not only on visual fidelity but also on accurately reproducing QBASIC language semantics and handling bundled programs reliably.
+
+hackernews · Hacker News \(热门\) · Dec 28, 15:40 · [Discussion](https://news.ycombinator.com/item?id=51089265)
+
+**Background**: QBASIC is an integrated development environment and interpreter for several BASIC dialects associated with QuickBASIC. BASIC interpreters were commonly launched on microcomputers during the early home-computing era, and BASIC systems such as Commodore BASIC were widely used to teach children and beginners programming. Browser-based interpreters and emulators now extend that tradition by running software directly through modern web technologies rather than requiring access to the original hardware.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/QBasic">QBasic - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BASIC_interpreter">BASIC interpreter - Wikipedia</a></li>
+<li><a href="https://retrobits.altervista.org/blog/2020/06/a-tiny-basic-interpreter-in-your-web-browser/">A Tiny BASIC interpreter in your web browser !</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Discussion was warm and strongly nostalgic, with participants recalling their first BASIC programs and childhood computers. Most defended BASIC as an approachable way to build beginners’ confidence, while critics focused on compatibility gaps and a reported crash in the SNAKE.BAS example, underscoring that faithful emulation remains difficult.
+
+**Tags**: `#QBASIC`, `#emulation`, `#retro-computing`, `#programming-education`, `#web-development`
+
+---
+
+<a id="item-25"></a>
+## [Anthropic Faces Unverified Research-Theft and Account-Access Allegations](https://twitter.com/centendwiz/status/2137249654743941211) ⭐️ 6.0/10
+
+A viral post alleged that Anthropic appropriated researchers’ ideas and then imposed restrictive account policies, although the supplied material contains no primary evidence substantiating either claim. The allegation has nevertheless prompted extensive discussion about researcher access to closed models, commercialization incentives, and possible migration to alternatives. If substantiated, the claims could raise serious concerns about attribution, fair research access, and whether commercial AI providers are restricting independent experimentation to protect proprietary advantages. Even while unverified, the debate could accelerate demand for open-weight models, portable workflows, and clearer account-policy standards. The central allegation is not established by the supplied content, and the comments do not provide documentation, a specific research output, a policy notice, or a verifiable account-ban record. Several commenters recommended testing alternatives such as Mistral, OpenRouter, Ollama Cloud, DeepSeek, and Vercel’s token plan, while noting that open-weight and closed models involve trade-offs in control, customization, portability, and cost.
+
+hackernews · Hacker News \(热门\) · Dec 28, 12:36 · [Discussion](https://news.ycombinator.com/item?id=51086611)
+
+**Background**: Closed AI models generally provide hosted access under provider-controlled terms, while open-weight models can offer greater control, portability, and customization. Commercialization creates an incentive to protect model outputs, system behavior, and product access, but allegations of idea appropriation require evidence of copying rather than independent invention or parallel discovery. Debate over researcher access therefore involves both intellectual-property attribution and the practical ability to reproduce, inspect, and build on model behavior.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.pwc.com/us/en/services/consulting/cybersecurity-data-tech-risk/library/open-weight-vs-closed-ai-models.html">Practical evaluation of AI models: PwC</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12057767/">The ethics of using artificial intelligence in scientific ...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were divided: some condemned Anthropic’s perceived restrictions and reported migrating to alternatives, while others argued that the idea-theft claim was unsupported and cautioned against assuming bad faith. Practical suggestions centered on running the same coding tasks across providers, comparing instruction-following and costs, and using services that advertise zero data retention, though the practical advantages of each alternative were not independently verified here.
+
+**Tags**: `#Anthropic`, `#AI research ethics`, `#researcher access`, `#closed vs open models`, `#AI policy`
+
+---
+
+<a id="item-26"></a>
+## [Anthropic “Wall of Shame” Draws Scrutiny and Debate](https://edison-land.github.io/fraude/?lang=en) ⭐️ 6.0/10
+
+Fraude is a community-built, bilingual directory that catalogs alleged fraudulent or deceptive practices attributed to Anthropic and links to primary sources and community reports. The project attracted substantial discussion, although the supplied material does not identify the specific allegations currently listed on the site. The archive reflects growing demand for transparency and accountability as AI companies make commercial and safety claims at industry scale. Its crowdsourced format also raises questions about verification, context, and whether comparable standards should be applied to other AI labs. Fraude describes itself as a public evidence archive rather than an independently audited record, and anyone can reportedly submit evidence or a personal report. Because it is a “wall of shame,” the directory requires careful reading of cited evidence and the distinction between allegations, community claims, and established findings.
+
+hackernews · Hacker News \(热门\) · Dec 28, 20:39 · [Discussion](https://news.ycombinator.com/item?id=51093899)
+
+**Background**: Anthropic is a public-benefit corporation developing AI systems, including the Claude model family. Public controversies about AI companies can involve product practices, model-development methods, corporate conduct, or responses to misuse, and communities often document such claims by collecting links to original statements and reports. The supplied discussion also uses model distillation as an example of a contested industry practice: a teacher model generates responses that are then used to train another model, while Anthropic has raised concerns about large-scale extraction of Claude capabilities through gray-market channels.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://edison-land.github.io/fraude/?lang=en">Fraude · Anthropic Wall of Shame</a></li>
+<li><a href="https://daily.dev/posts/fraude-anthropic-wall-of-shame-kdrn855xr">Fraude – Anthropic Wall of Shame - daily.dev</a></li>
+<li><a href="https://www.deeplearning.ai/the-batch/some-kimi-and-deepseek-users-were-served-claude-instead-anthropic-says">Anthropic &#x27;s Accounts of Distillation, Gray-Market Transfer Stations...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were divided over the site&\#x27;s purpose and presentation: some questioned what it actually documents, while others argued that similar directories should cover other AI labs with more objective weighting and configurable standards. One commenter urged model-interface designers to minimize unnecessary statuses, badges, indicators, and labels, and another said Anthropic has faced increasing criticism since 2024 because it has not adequately responded to raised concerns.
+
+**Tags**: `#Anthropic`, `#AI Ethics`, `#Accountability`, `#Industry Criticism`, `#Community Projects`
 
 ---
 
 <a id="item-27"></a>
-## [Far-UVC Light Promises Safer Indoor Air](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/) ⭐️ 7.0/10
+## [Springer Nature Websites Remain Offline After Cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack) ⭐️ 6.0/10
 
-Far-UVC lighting is emerging as a potential indoor-air intervention that can inactivate airborne respiratory viruses, including influenza. The technology could add another layer of protection alongside ventilation and air filtration. Because respiratory pathogens can spread through shared indoor air, reducing infectious particles directly in the air could reduce exposure in hospitals, schools, transit, and other occupied spaces. It is positioned as a complementary safeguard rather than a replacement for ventilation, filtration, or other infection-control measures. Far-UVC systems commonly use krypton chloride excimer lamps operating at 222 nanometers, a wavelength that can efficiently inactivate airborne coronaviruses and influenza. Ongoing disinfection depends on factors such as dose rate, exposure duration, lamp geometry, airflow, and the target organism; a 2026 chamber study found that horizontal lamp arrangements outperformed vertical ones when combined with negative air ions.
+Springer Nature took its websites offline on December 24 after detecting evidence of a cybersecurity incident, leaving services such as Nature and SpringerLink unavailable for several days. The publisher expected some sites to begin returning that week but did not specify which services would be restored first or provide an exact recovery time. The prolonged outage disrupted access to a major academic publishing platform, potentially affecting researchers, librarians, authors, and readers who rely on journals, citations, and editorial information. It also highlights the operational and availability risks facing large digital publishers when they suspend systems in response to a security incident. Springer Nature suspended some systems as it investigated the incident and said it would restore services after completing its investigation. Published reports did not disclose the attack vector, the extent of any data compromise, the systems affected beyond the major websites, or a firm restoration schedule.
 
-rss · MIT Technology Review · Dec 28, 10:00
+rss · Hacker News \(热门\) · Dec 29, 01:05
 
-**Background**: Far-UVC is an invisible ultraviolet spectrum associated with relatively low-dose indoor disinfection applications. Unlike conventional UV-C, systems designed around 222 nanometers aim to inactivate pathogens in occupied spaces while limiting direct exposure of skin and eyes, although safety still depends on the complete fixture and installation design. Research has evaluated it against surrogates and pathogens such as MS2 bacteriophage, coronaviruses, and influenza.
+**Background**: Springer Nature is a major academic publisher whose portfolio includes Nature and the SpringerLink journal platform. Taking websites offline is a containment measure intended to prevent further harm when a cyberattack is suspected, although the specific systems and risks involved in this incident were not publicly explained.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8943125/">Far-UVC (222 nm) efficiently inactivates an airborne pathogen ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13138021/">Factors Affecting Reduction of Infectious Aerosols by Far-UVC ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S0304389426003808">Synergistic air disinfection by far-UVC and negative air ions ...</a></li>
+<li><a href="https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack">Springer Nature ’s websites have been offline for days... | The Verge</a></li>
+<li><a href="https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline">Nature ’s publisher expects its sites to start returning this week</a></li>
+<li><a href="https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026">Springer Nature Hit by Cybersecurity Incident — CASRAI</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#far-UVC`, `#airborne pathogens`, `#indoor air safety`, `#UV disinfection`, `#public health`
+**Tags**: `#cybersecurity`, `#infrastructure-outage`, `#academic-publishing`, `#incident-response`
 
 ---
 
 <a id="item-28"></a>
-## [How China’s EVs Became a Strategic Threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit) ⭐️ 7.0/10
+## [Lock-Free Programming Explained Through a Mental Model](https://xorvoid.com/lockfree_programming_a_mental_model.html) ⭐️ 6.0/10
 
-The article examines how China’s rapidly advancing electric-vehicle industry evolved into a major strategic challenge for the US automotive sector. Author Michael Dunne draws on his experience tracking the global auto industry and studying Chinese companies to explain the forces behind that transformation. 中国在电动汽车制造和电池供应链方面的优势，正对美国汽车制造商和底特律传统工业体系形成竞争与战略压力。这也凸显出在电动车领域的技术与制造领导力足以重塑全球产业格局。 The excerpt centers on Dunne’s perspective as the son of celebrated car spy Jim Dunne and notes that he studied Chinese languages before moving to China. Research on the sector points to China’s unusually strong position in EV batteries, including nearly uncontested dominance in some supply-chain segments.
+The article presents a conceptual mental model for understanding lock-free programming, aiming to make a notoriously difficult concurrency topic more intuitive. The available content provides only a link to the Hacker News discussion, so the article&\#x27;s specific approach and technical depth cannot be assessed from the supplied material. Lock-free programming is widely used to design concurrent algorithms and data structures that let multiple threads access shared resources without locks. A clear mental model can help developers reason about progress guarantees, contention, and the trade-offs involved in replacing locks with atomic operations. Common mechanisms in this area include compare-and-swap, atomic memory ordering, ABA problems, hazard pointers, and epoch-based reclamation. Lock-free algorithms guarantee system-wide progress, meaning at least one thread advances, whereas wait-free algorithms additionally guarantee bounded per-thread progress; however, stronger guarantees are generally harder to implement, test, and debug.
 
-rss · The Verge · Dec 27, 12:00
+rss · Hacker News \(热门\) · Dec 27, 02:22
 
-**Background**: Electric vehicles depend on large-scale battery production as well as vehicle assembly, making manufacturing capability and supplier networks central to their success. Studies of Chinese firms including BYD and CATL describe how they achieved technological catch-up and became global leaders in EVs and batteries. China’s documented strength in lithium-ion battery supply chains helps explain how domestic EV makers could scale so quickly.
+**Background**: Lock-free programming is a form of concurrent algorithm design in which multiple threads may access shared resources without mutexes or other locks. It typically relies on atomic operations such as compare-and-swap and requires careful attention to memory ordering and safe memory reclamation. The term is closely related to non-blocking algorithms, but describes a distinct and generally stronger progress guarantee than obstruction-freedom.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2949694225000197">China’s technological catch-up and leapfrogging in electric ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2666248525000071">China&#x27;s hold on the lithium-ion battery supply chain ...</a></li>
-<li><a href="https://www.mdpi.com/2032-6653/16/6/319">Manufacturing Competency from Local Clusters: Roots of the ...</a></li>
+<li><a href="https://softwarepatternslexicon.com/cpp/concurrency-and-multithreading-patterns-in-c/lock-free-programming/">Lock - Free Programming in C++ | Software Patterns Lexicon</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Non-blocking_algorithm">Non-blocking algorithm - Wikipedia</a></li>
+<li><a href="https://rethinkdb.com/blog/lock-free-vs-wait-free-concurrency">Lock-free vs. wait-free concurrency - RethinkDB</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#electric vehicles`, `#automotive industry`, `#China`, `#US competitiveness`, `#EV manufacturing`
+**Tags**: `#lock-free-programming`, `#concurrency`, `#computer-science`, `#software-engineering`, `#technical-deep-dive`
 
 ---
 
 <a id="item-29"></a>
-## [Cuba’s Alleged Drone Program May Be Overstated](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/) ⭐️ 7.0/10
+## [Europe Explores a Sovereign Electronics Factory in Hamburg](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg) ⭐️ 6.0/10
 
-Experts dispute the Trump administration’s portrayal of Cuba’s alleged drone program, saying the pictured UAVs appear to be inexpensive, short-range hobbyist drones. One aircraft appears to be a roughly $200 model made in China. The assessment challenges a politically prominent national-security claim and shows how image-based conclusions can overstate an adversary’s military capabilities. It also affects debates over drone proliferation, media verification, and the use of open-source imagery in geopolitical analysis. The aircraft shown have reportedly limited capabilities and ranges and are visually consistent with consumer or hobbyist UAVs rather than long-range military systems. Identification from published images can rely on features such as body design, arm structure, propeller configuration, camera placement, and markings, although the excerpt provides little additional evidence or sourcing.
+A 38C3 presentation examines plans for a sovereign electronics factory in Hamburg and argues for stronger European production capacity. The talk frames regional electronics manufacturing as a way to improve supply-chain resilience. Greater European manufacturing capacity could reduce dependence on overseas suppliers and improve the availability of hardware during disruptions. The proposal reflects a broader industrial push toward sovereignty, strategic autonomy, and shorter regional supply chains. The presentation centers on a proposed factory in Hamburg and the case for electronics production located within Europe. Available information does not specify the factory&\#x27;s planned scale, technical processes, funding model, or implementation schedule.
 
-rss · Wired · Dec 28, 20:11
+rss · Hacker News \(热门\) · Dec 29, 01:12
 
-**Background**: In common usage, “drone” can refer to both military and civilian uncrewed aircraft, although technical and regulatory contexts may distinguish UAVs, UASs, and RPASs. Military miniature UAVs generally perform intelligence, surveillance, target acquisition, and reconnaissance at short ranges, while larger systems are typically used for longer missions. Published images can help identify a drone’s likely class, but visible characteristics alone do not establish its full payload, range, or operational role.
+**Background**: The 38C3 event is associated with the Chaos Communication Congress, a forum for technical and sociopolitical discussions. Sovereign manufacturing means retaining greater control over where essential hardware is designed and produced, rather than relying entirely on foreign production networks. Europe already has significant semiconductor research, materials, and equipment capabilities, but production capacity remains strategically important.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle">Unmanned aerial vehicle - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Miniature_UAV">Miniature UAV - Wikipedia</a></li>
-<li><a href="https://imageidentifier.ai/what-drone-is-this">Drone Identifier – Instantly Identify Drones and UAVs with AI</a></li>
+<li><a href="https://zeli.app/story/51097384">A sovereign electronics factory · Hacker News | Zeli</a></li>
+<li><a href="https://www.statista.com/topics/10713/semiconductors-in-europe/">Semiconductors in Europe - statistics &amp; facts | Statista</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#drones`, `#Cuba`, `#geopolitics`, `#military-technology`, `#media-analysis`
+**Tags**: `#sovereign manufacturing`, `#electronics`, `#supply chains`, `#Europe`, `#hardware`
 
 ---
 
 <a id="item-30"></a>
-## [SK Hynix Begins 8-Layer HBM4E Mass Production](https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer) ⭐️ 7.0/10
+## [Jucheware Examines Software Used by North Korean IT Workers](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) ⭐️ 6.0/10
 
-SK Hynix has reportedly begun mass production of an 8-layer HBM4E high-bandwidth memory ahead of schedule for its planned 12-layer version. The earlier production start suggests the company may prioritize a simpler stack configuration for near-term AI-accelerator deployments. HBM4E is a high-capacity memory product positioned for bandwidth-intensive AI workloads, and moving into mass production can affect supply planning for accelerator designers and data-center builders. An 8-layer version may offer a more practical near-term path while the 12-layer product remains in development. The reported product uses eight vertically stacked memory layers rather than the planned 12-layer configuration. HBM stacks connect layers through through-silicon vias, so fewer layers can reduce stack complexity, although the provided report does not specify bandwidth, capacity, yield, customer qualification, or shipment dates.
+The Chaos Computer Club published a video investigation titled “Jucheware: Inside the Everyday Software of North Korean IT Workers.” It examines the software tools and workflows used by North Korean IT workers, although the available material does not enumerate the individual applications or techniques shown. Understanding the workers’ everyday tools can help defenders identify the operational infrastructure behind remote-worker schemes and the recruitment of employees into foreign organizations. Such visibility is relevant to sanctions enforcement, fraud detection, and cybersecurity investigations. Microsoft describes the broader ecosystem as involving fraudulent profiles and accounts, remote-job interviews, application of the “laptop farm” model, and elevated access to customer systems. The Jucheware video provides a documentary-style view of the workers’ software environment, but the supplied summary offers little technical detail about particular tools or vulnerabilities.
 
-rss · Hacker News \(best\) · Dec 29, 00:05
+rss · Lobsters \(技术社区\) · Dec 28, 15:29
 
-**Background**: High Bandwidth Memory is an interface for three-dimensionally stacked synchronous dynamic random-access memory, developed by companies including Samsung, AMD, and SK Hynix. HBM places multiple DRAM layers and a base die together, using through-silicon vias to provide wide, high-bandwidth connections demanded by AI accelerators. HBM4E represents a performance-enhanced iteration of HBM4, while the number of stacked layers influences memory capacity and packaging requirements.
+**Background**: North Korean IT workers operate remotely for overseas clients while using fraudulent or stolen identities, often from countries such as China, Laos, and Russia. Security researchers warn that some secure remote positions can grant them access to source code, network administration, and other sensitive systems, making their software practices relevant to both cyber defense and sanctions policy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Through-silicon_via">Through - silicon via - Wikipedia</a></li>
-<li><a href="https://themodelpress.com/explainers/hbm-memory">HBM memory: HBM3 vs HBM3E vs HBM4 specs and bandwidth</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51075346">Jucheware : The Everyday Software of North Korean IT Workers ...</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/">Jasper Sleet: North Korean remote IT workers ’ evolving tactics to...</a></li>
+<li><a href="https://cloud.google.com/blog/topics/threat-intelligence/mitigating-dprk-it-worker-threat">Staying a Step Ahead: Mitigating the DPRK IT Worker Threat</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#HBM4E`, `#SK Hynix`, `#semiconductors`, `#AI accelerators`, `#high-bandwidth memory`
+**Discussion**: Commenters expressed curiosity about seeing the daily environment and tools of North Korean IT workers, but one reviewer said the video showed the interfaces with little insight and considered its comparison with the corporate world unhelpful. The discussion therefore valued the visual access while questioning the depth of the analysis.
+
+**Tags**: `#North Korea`, `#IT workers`, `#software ecosystem`, `#technology policy`, `#documentary`
 
 ---
 
 <a id="item-31"></a>
-## [Vendor AI Plugins Bring Unreviewed Runbooks to Production](https://dev.to/devopspink/the-runbook-you-didnt-write-is-already-running-in-production-2ake) ⭐️ 7.0/10
+## [JSON Huang Accelerates JSON Parsing with GPU Parallel Primitives](https://chunkofcoal.com/posts/gpu-json/) ⭐️ 6.0/10
 
-AWS, Azure, GitLab, HashiCorp, Oracle, Vercel, Netlify, Render, Railway, PagerDuty, SonarQube, and other vendors are distributing operational plugins or skills that let AI agents diagnose and change production systems. The article argues that these vendor-authored procedures can execute without the pull requests, code review, version control, and team ownership traditionally applied to internal runbooks. Installing a vendor plugin may grant an AI agent operational authority over production infrastructure without giving the buyer sufficient visibility into the instructions it will follow. This creates governance, security, permissions, and accountability gaps, especially when agents can trigger deploys, modify pipelines, or remediate incidents. The article identifies Anthropic&\#x27;s official Claude plugin directory as visible evidence and notes that it contained more than 300 entries on December 20, 2026. It also highlights Pulumi&\#x27;s distribution through its own marketplace and a cross-platform CLI based on the open Agent Skills specification, while emphasizing that access to a tool is not equivalent to governance of the procedure an agent performs with it.
+JSON Huang introduces an algorithmic approach to parsing JSON on general-purpose GPUs by decomposing the task into maps, monoids, and prefix scans. The first installment focuses on parallel primitives that could process many portions of a JSON document simultaneously. Faster GPU parsing could benefit high-throughput data pipelines that repeatedly process large JSON streams, a workload that can otherwise consume substantial CPU time. The work also demonstrates how general-purpose parallel algorithms can be adapted beyond traditional graphics and numerical workloads. The approach treats independent per-element transformations as map operations and uses generalized prefix scans to combine information across elements; generalized scans can perform prefix-sum-like work in logarithmic parallel depth. A related implementation described in the search results decomposes parsing into parallel prefix scans that produce a flat tape of structural characters, but the article does not provide benchmarks or implementation details establishing an end-to-end speed advantage.
 
-rss · Dev.to · Dec 29, 00:19
+rss · Lobsters \(技术社区\) · Dec 27, 16:49
 
-**Background**: A runbook is a documented procedure for operating or troubleshooting a system, traditionally stored in a repository so that teams can review, version, debate, and assign ownership to it. Agent skills and plugins are modular instruction packages that equip AI agents with domain knowledge, workflows, and decision rules; some can also invoke operational actions. The underlying governance concern is that installing such a package can delegate production decisions to vendor-defined logic without moving that logic into the customer&\#x27;s normal software-review process.
+**Background**: JSON is a widely used text format for structured data, while GPUs are best at executing the same operation across many data elements in parallel. A map applies a function independently to every element, and a prefix scan combines each element with a summary of its predecessors; because such combinations can form a monoid, the scan can support more general associative operations than ordinary addition. In this project, those primitives are used to expose latent parallelism in JSON parsing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/alirezarezvani/claude-skills">GitHub - alirezarezvani/ claude -skills: 410 Claude Code skills &amp; agent ...</a></li>
-<li><a href="https://docs.gitlab.com/user/project/clusters/runbooks/">Runbooks | GitLab Docs</a></li>
-<li><a href="https://aegisos.cc/blog/agent-runbooks-executable-policies">Agent Runbooks : Executable Policies for AI | AEGIS OS</a></li>
+<li><a href="https://chunkofcoal.com/posts/gpu-json/">JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps ...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51075712">JSON Huang: an algorithm for parsing JSON on GPUs | Hacker News</a></li>
+<li><a href="https://github.com/friendlymatthew/gpgpujson">friendlymatthew/gpgpujson: general purpose GPU JSON parsing ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI agents`, `#production operations`, `#plugin security`, `#vendor governance`, `#runbooks`
+**Discussion**: Discussion participants recognized the novelty of reducing JSON parsing to invitingly parallel problems and noted its possible value for streaming-data pipelines and unified-memory GPUs. Others questioned practical throughput, observing that JSON must first be transferred into GPU memory or generated there fast enough, and the available material contains no benchmark evidence for production-level gains.
+
+**Tags**: `#GPU`, `#JSON`, `#Parallel Computing`, `#Algorithms`, `#Parsing`
 
 ---
 
 <a id="item-32"></a>
-## [Paired Tests Outperform Score-Only Prompt Evaluation](https://dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl) ⭐️ 7.0/10
+## [Digging Into Jazelle, an ARM-Based Java VM](https://fractalfir.github.io/generated_html/jazelle.html) ⭐️ 6.0/10
 
-A 4,000-run simulation compared visual inspection, score-only selection, unpaired testing, and paired sign tests for evaluating prompt changes in osFoundry. With 300 examples, paired testing detected a simulated 70% to 80% improvement 93% of the time, versus 86% for unpaired testing, while false-positive rates remained between 0.2% and 2.3%. Choosing a new prompt based only on a higher aggregate score can wrongly declare a winner in 39% to 49% of comparisons when no real improvement exists. Paired evaluation lets teams retain each example&\#x27;s result, control for shared difficulty, and make more defensible release decisions as the evaluation set grows. In the no-change scenario, score-only selection produced false positives 39% to 49% of the time, unpaired testing did so in under 1%, and paired testing in 0.2% to 2.3%. Neither statistical test could reliably establish a ten-percentage-point gain with only 20 examples, detecting it just 4% and 7% of the time respectively; at 100 examples, the rates rose to 46% and 34%, and at 300 to 93% and 86%.
-
-rss · Dev.to · Dec 29, 00:14
-
-**Background**: Exact Match is a strict metric that counts a prediction as correct only when it exactly matches the reference answer, making it unsuitable by itself for open-ended customer-service replies. LLM-as-a-Judge instead asks another model, such as Claude, to score outputs, but the resulting aggregate scores still need a sound comparison method. McNemar&\#x27;s test applies to paired binary outcomes and, in this setting, focuses on examples where the old and new prompts produce opposite judgments.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/McNemar&#x27;s_test">McNemar &#x27;s test - Wikipedia</a></li>
-<li><a href="https://inferensys.com/glossary/evaluation-driven-development/rag-evaluation-metrics/exact-match-em">Exact Match (EM) - AI Evaluation Metric Definition</a></li>
-<li><a href="https://unimon.co.th/ja/blog/llm-as-a-judge-evaluation-guide">LLM - as - a - Judge とは？ AI 出力を AI...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#LLM Evaluation`, `#LLM-as-a-Judge`, `#Prompt Engineering`, `#Statistical Testing`, `#A/B Testing`
-
----
-
-<a id="item-33"></a>
-## [Works Entering the U.S. Public Domain in 2027](https://publicdomainreview.org/features/entering-the-public-domain/2027/) ⭐️ 6.0/10
-
-The Public Domain Review has catalogued works scheduled to enter the U.S. public domain in 2027, highlighting notable cultural releases such as films, books, and typefaces. The article also compares this list with countries where copyright extensions have delayed the arrival of new public-domain works. Public-domain status allows works to be freely copied, adapted, distributed, and used without needing permission, supporting education, scholarship, and creative reuse. The contrasting copyright timelines show how national legal changes can create public-domain droughts and restrict access to cultural heritage. For most U.S. works created after January 1, 1978, copyright generally lasts for the author&\#x27;s life plus 70 years, but the exact date depends on publication history and other circumstances. Commenters noted that Canada and Japan have no scheduled public-domain entries for 2023–2042 and 2019–2038, respectively, following 20-year extensions.
-
-hackernews · Hacker News \(热门\) · Dec 28, 19:39 · [Discussion](https://news.ycombinator.com/item?id=51092981)
-
-**Background**: The public domain consists of works that are free of known copyright restrictions and may therefore be used for any purpose. In the United States, statutory copyright terms determine when older works become public domain, while legislative changes can delay that process by freezing or extending the advancement date. Creative Commons provides a Public Domain Mark to identify works believed to be free of known copyright restrictions.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://copyright.gov/help/faq/faq-duration.html">How Long Does Copyright Protection Last? (FAQ) | U.S ...</a></li>
-<li><a href="https://www.copyright.gov/history/copyright-exhibit/lifecycle/">The Lifecycle of Copyright | U.S. Copyright Office</a></li>
-<li><a href="https://creativecommons.org/public-domain/">Public Domain - Creative Commons</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Participants celebrated specific releases, including the Futura typeface, the 1931 Japanese silent film The 26 Martyrs of Japan, and chess books by Tarrasch and Znosko-Borovsky. They also criticized lengthy copyright terms and highlighted public-domain droughts in Canada and Japan, while requesting high-quality digitization, subtitles, and easier access to newly available works.
-
-**Tags**: `#copyright`, `#public domain`, `#digital preservation`, `#film history`, `#creative commons`
-
----
-
-<a id="item-34"></a>
-## [Scaling Git Beyond the Repository Server Bottleneck](https://www.source.dev/journal/beyond-the-git-bottleneck) ⭐️ 6.0/10
-
-The article examines architectural approaches for scaling Git hosting beyond the conventional limits of a single repository server. The excerpt does not provide implementation results, benchmarks, or evidence of a new product release. As repositories and development workloads grow, Git hosting can become constrained by storage, compute, and protocol-serving bottlenecks. Decoupling compute from storage may enable more scalable infrastructure, potentially benefiting large code-hosting platforms and organizations operating their own Git services. Relevant approaches include horizontally scaling Gitaly, using object storage as the source of truth, and implementing a custom multi-version concurrency control backend. Git repositories normally store files, commits, and trees in compressed packfiles, which can be harder to manage efficiently at server scale.
-
-rss · Hacker News \(热门\) · Dec 28, 20:36
-
-**Background**: Git clients normally clone a repository from a server such as GitLab and then synchronize subsequent changes using SSH or HTTPS. At large scale, repository-serving systems may need to separate computation from storage rather than rely on one server and its local storage. Search results describe GitLab&\#x27;s proposed Gitaly architecture and a GitHub effort to develop infrastructure suitable for agent-scale workloads.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/scaling-git/">Scaling Git | The GitLab Handbook</a></li>
-<li><a href="https://cursor.com/blog/git-at-any-scale">Git at any scale · Cursor</a></li>
-<li><a href="https://blog.github.com/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/">The bridge to agent-scale Git infrastructure - The GitHub Blog</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Git`, `#Scalability`, `#Developer Tools`, `#Infrastructure`
-
----
-
-<a id="item-35"></a>
-## [Custom FM Radio Cartridge Built for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html) ⭐️ 6.0/10
-
-Evan Barger built an FM radio cartridge for the original Game Boy. The project required a densely packed circuit board and was more complex than his previous electronics projects. The cartridge turns a Game Boy into a portable FM radio while showcasing what can be achieved with retro-console hardware modding. It may appeal to collectors, electronics enthusiasts, and hobbyists interested in custom Game Boy accessories. The author says the main engineering challenges were fitting the circuitry onto a densely packed board and meeting strict design requirements for good FM performance. The source page describes the project itself but provides little detail about its components, firmware, power requirements, or compatibility variants.
-
-rss · Lobsters \(技术社区\) · Dec 28, 06:20
-
-**Background**: A Game Boy cartridge normally contains a game or other software, but custom hardware can repurpose the cartridge format for functions beyond standard gameplay. FM radio reception is particularly relevant to Game Boy users because the console includes a built-in speaker and can serve as the output device for an added radio circuit.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">Evan Barger: FM Radio Cartridge for Game Boy</a></li>
-<li><a href="https://www.xda-developers.com/game-boy-fm-radio/">Someone turned a Game Boy into an FM radio , and all it takes is...</a></li>
-<li><a href="https://github.com/Gekkio/gb-hardware">GitHub - Gekkio/gb-hardware: Game Boy -related custom ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Game Boy`, `#Hardware Modding`, `#FM Radio`, `#Retro Gaming`, `#Electronics`
-
----
-
-<a id="item-36"></a>
-## [Jucheware Reveals Software Used by North Korean IT Workers](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) ⭐️ 6.0/10
-
-The 38th Chaos Communication Congress video introduces Jucheware, a little-known software ecosystem used by North Korean IT workers for time tracking, communication, and VPN access. It examines the everyday tools and workflows visible on these workers’ computers. Documenting the software behind North Korean remote IT work can help defenders and investigators identify operational patterns associated with sanctions evasion and deceptive remote employment. It also provides a rare view of how workers coordinate legitimate-looking development activity under the regime’s broader remote-work operations. The reported tools include time-tracking applications, communication software, and VPNs, but the available item provides only a video link and no detailed tool inventory, versions, screenshots, or technical analysis. One discussion also raises an unresolved question about why some interfaces may be in English.
-
-rss · Lobsters \(技术社区\) · Dec 28, 15:29
-
-**Background**: North Korean IT workers have been reported to obtain remote technology jobs under false or concealed identities, sometimes operating through coordinated account-creation and interview processes. Governments have warned that their earnings may ultimately support the country’s prohibited nuclear and ballistic missile programs and that employers can face sanctions or enforcement risks. Jucheware offers context by focusing on the ordinary software infrastructure workers use to manage their assigned work and communications.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">Jucheware : Inside the Everyday Software of North Korean IT Workers</a></li>
-<li><a href="https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/">Jasper Sleet: North Korean remote IT workers ’ evolving tactics to...</a></li>
-<li><a href="https://assets.publishing.service.gov.uk/media/66e2ec410d913026165c3d91/OFSI_Advisory_on_North_Korean_IT_Workers.pdf">Advisory on North Korean IT Workers - GOV.UK</a></li>
-
-</ul>
-</details>
-
-**Discussion**: The linked discussion is brief and generally curious about the rare glimpse into North Korean workers’ daily digital environment. A commenter found the English-language interface explanation unsatisfying and questioned how North Korea might use AI-assisted software, including video-faking tools.
-
-**Tags**: `#North Korea`, `#IT workers`, `#software ecosystem`, `#sanctions evasion`, `#media analysis`
-
----
-
-<a id="item-37"></a>
-## [Exploring the Obscure Hardware-Accelerated Jazelle JVM](https://fractalfir.github.io/generated_html/jazelle.html) ⭐️ 6.0/10
-
-This technical deep dive examines how the Jazelle Java Virtual Machine can be built for obscure ARM-based hardware, focusing on its low-level execution model and register layout. It describes an implementation that represents JVM state in a structure and uses ARM registers for the handler table, Java stack, local variables, constant pool, and bytecode pointer. The work illustrates how JVM internals can interact directly with processor-specific architecture features rather than relying entirely on a conventional interpreter or just-in-time compiler. It may be useful to systems programmers working on embedded ARM platforms, legacy devices, or unusual hardware-software interfaces. Jazelle supports a dedicated execution state in which Java bytecodes can be decoded and executed natively by hardware, handled by optimized ARM or ThumbEE JVM software, or rejected as invalid. The article maps key components of the virtual machine onto ARM registers: r5 holds the handler table, r6 the Java stack, r7 the local variables, r8 the constant pool, and the link register points to the bytecode; processor support is architecture-specific and may be limited on modern hardware.
+The article provides a detailed technical examination of Jazelle, an obscure ARM-oriented implementation of the Java Virtual Machine. It explores how Jazelle executes selected Java bytecode operations in hardware while delegating more complex work to software. Jazelle illustrates an early form of hardware-assisted Java virtualization and provides historical context for the integration of JVM runtimes with processor extensions. It is mainly relevant to embedded, low-level, and ARM architecture enthusiasts rather than mainstream Java developers. Jazelle-aware runtimes attempt to execute Java bytecode directly in hardware and return to software for complicated or infrequently used operations. ARM specifications state that implementations from ARMv5TEJ onward are required to support Jazelle, although later systems may provide only mode-entry and mode-exit support rather than executing Java bytecodes themselves.
 
 rss · Lobsters \(技术社区\) · Dec 27, 18:09
 
-**Background**: Jazelle, also called Jazelle DBX, is an ARM architecture extension intended to accelerate Java bytecode execution directly in hardware. It adds a Jazelle execution state alongside ARM and Thumb modes, allowing a JVM to delegate suitable bytecodes to the processor. From ARMv5TEJ onward, the architecture required implementations to include the Jazelle extension, although practical processor support and software integration vary.
+**Background**: A Java Virtual Machine normally executes Java bytecode in software, whereas Jazelle adds an ARM processor mode designed to accelerate suitable bytecode instructions. ARMv5TEJ standardized the Jazelle extension, and the Java VM specification imposes additional requirements on native methods and hardware behavior in Jazelle state.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Jazelle">Jazelle - Wikipedia</a></li>
 <li><a href="https://support.arm.com/documentation/ddi0406/c/Application-Level-Architecture/Application-Level-Programmers--Model/Jazelle-direct-bytecode-execution-support">ARM Architecture Reference Manual ARMv7-A and ARMv7-R edition</a></li>
-<li><a href="https://fractalfir.github.io/generated_html/jazelle.html">ARMing Java : digging into an obscure hardware JVM</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#JVM`, `#ARM`, `#Java`, `#hardware virtualization`, `#systems programming`
+**Tags**: `#JVM`, `#ARM`, `#Java`, `#virtualization`, `#technical-deep-dive`
 
 ---
 
-<a id="item-38"></a>
-## [cargo-portable Simplifies Rust Cross-Compilation](https://cargo-portable.netlify.app/) ⭐️ 6.0/10
+<a id="item-33"></a>
+## [Asahi Linux Reports Progress on Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) ⭐️ 6.0/10
 
-cargo-portable is a Cargo subcommand for cross-compiling portable Rust binaries without Docker, GCC, or a preinstalled cross-compiler sysroot. It supports targets including Linux, macOS, Windows, FreeBSD, NetBSD, WASI, iOS, and Android. The tool could reduce setup and maintenance for Rust developers who need portable builds across operating systems and architectures. By removing several common cross-compilation prerequisites, it offers a simpler workflow, particularly for projects whose native dependencies are minimal or already bundled. The project supplies target-specific environments and can bundle or use external native build components; it also provides runtime targeting, binary auditing, and cache management. The available description states that most pure Rust targets need only rustup, although projects with native dependencies may require additional toolchain components.
+Asahi Linux published a progress report about developments related to Linux kernel 7.4. The supplied article contains only a link to comments, so it provides no specific implementation details, milestones, or patch statistics from the report. The report is relevant to efforts to bring polished Linux desktop support to Apple Silicon Macs. Kernel 7.4 includes a major ARM platform cleanup, while the report may indicate how Asahi Linux is adapting to those broader changes. Linux 7.4 removes support for big-endian kernel builds on 64-bit ARM and removes old 32-bit Arm platform code that had been deprecated in Linux 7.3. Because the supplied Asahi article has no substantive text, no Asahi-specific technical contributions can be verified from it.
+
+rss · Lobsters \(技术社区\) · Dec 27, 09:33
+
+**Background**: Asahi Linux is a volunteer-driven project that ports the Linux kernel and related software to Apple Silicon Macs, beginning with the M1 Mac Mini, MacBook Air, and MacBook Pro. The Linux 7.4 cycle also involved substantial cleanup of legacy ARM platform code, which is relevant to maintaining the kernel’s long-term ARM support.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://asahilinux.org/about/">About - Asahi Linux</a></li>
+<li><a href="https://www.phoronix.com/news/Linux-7.4-Removes-ARM64-BE">Linux 7.4 Removing Its Broken &amp; Rarely Touched ... - Phoronix</a></li>
+<li><a href="https://itsfoss.com/news/linux-kernel-7-4-release/">Linux Kernel 7.4 Makes It Through a Huge Merge Window</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Asahi Linux`, `#Linux 7.4`, `#Linux kernel`, `#ARM`, `#desktop computing`
+
+---
+
+<a id="item-34"></a>
+## [cargo-portable Simplifies Rust Cross-Compilation Without External Toolchains](https://cargo-portable.netlify.app/) ⭐️ 6.0/10
+
+cargo-portable is a new Rust build tool that cross-compiles projects for Linux, macOS, Windows, FreeBSD, NetBSD, WASI, iOS, and Android. It is designed to work without Docker, GCC, or manually installed cross-compiler sysroots, with most pure-Rust targets requiring only rustup. The tool removes several common setup barriers that normally make Rust cross-compilation more complex, especially for projects with native dependencies. This could make multi-platform release workflows easier for individual developers and CI systems. cargo-portable supports a broad range of operating-system and runtime targets, including WASI and mobile platforms. A related audit subcommand can inspect an ELF binary&\#x27;s architecture, interpreter, direct dependencies, search paths, and symbol versions without loading it or consulting host libraries.
 
 rss · Lobsters \(技术社区\) · Dec 28, 03:42
 
-**Background**: Rust cross-compilation generally requires the target standard library, a linker or compiler toolchain, and appropriate target libraries or sysroot files. Existing workflows such as Docker-based tools impose additional setup, while cargo-portable aims to assemble the required target-specific resources automatically, with rustup serving as the primary prerequisite for most pure Rust targets.
+**Background**: Cross-compilation means producing software for a platform other than the one running the build tools. Rust commonly relies on a target-specific linker and C-compatible system libraries, so traditional setups may require a cross-compiler, a prepared sysroot, Docker, or a tool such as Zig. Projects written entirely in Rust can often avoid much of this machinery when the appropriate Rust target is installed through rustup.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/messense/cargo-portable/">GitHub - messense/cargo-portable: Cross-compile portable Rust ...</a></li>
-<li><a href="https://github.com/cross-rs/cross">GitHub - cross-rs/cross: “Zero setup” cross compilation and ... Cross-compilation - The rustup book - GitHub Pages cargo-portable: Portable Rust cross-compilation | TLDR Cross-compile a Rust application from Linux to Windows How to Use cross for Easy Cross-Compilation — Rust FAQ</a></li>
-<li><a href="https://blog.quadmeup.com/2026/12/28/cargo-portable-cross-compiles-rust-binaries-without-docker-or-gcc/">cargo-portable Cross-Compiles Rust Binaries Without Docker or ...</a></li>
+<li><a href="https://docs.rs/cargo-portable/">cargo_portable - Rust - Docs.rs</a></li>
+<li><a href="https://github.com/japaric/rust-cross">GitHub - japaric/ rust - cross : Everything you need to know about cross ...</a></li>
 
 </ul>
 </details>
@@ -902,373 +840,492 @@ rss · Lobsters \(技术社区\) · Dec 28, 03:42
 
 ---
 
-<a id="item-39"></a>
-## [Serving Git Repositories with Static Hosting](https://simonwillison.net/2026/Dec/27/git-repos-static/) ⭐️ 6.0/10
+<a id="item-35"></a>
+## [Publishing Git Repos with Static Hosting](https://simonwillison.net/2026/Dec/27/git-repos-static/) ⭐️ 6.0/10
 
-Alex Chan built a static-site generator that publishes public GitHub projects on self-hosted static infrastructure. The system exposes read-only Git repositories over HTTP by using Git&\#x27;s dumb protocol. This approach lets maintainers host and share open-source code without depending on a dedicated Git-hosting platform. It is especially suitable for archiving public repositories and publishing them through simple static hosting. The dumb protocol treats a repository as a collection of files that a standard HTTP server can serve directly, so no Git-aware server module is required. Its primary limitation is that it supports read-only repositories rather than interactive pushing or normal Git operations.
+Alex Chan migrated their public projects from GitHub to personal static hosting by publishing read-only Git repositories through Git&\#x27;s dumb HTTP protocol. The linked article describes a practical approach inspired by Stagit, a generator that converts repositories into static HTML files. This technique lets independent developers and open-source maintainers expose repository contents without requiring a dynamic Git server or continued dependence on a platform such as GitHub. It also provides a simple way to combine version-control hosting with a static-site workflow. Git&\#x27;s dumb protocol serves repository objects through ordinary HTTP file requests and is read-only, so it cannot accept pushes. Alex Chan&\#x27;s approach generates static HTML and publishes the required repository files so that clients can retrieve them over HTTP.
 
 rss · Simon Willison \(AI 跨行业洞察\) · Dec 27, 12:25
 
-**Background**: Git supports two HTTP transfer protocols: the dumb protocol and the smart protocol. The dumb protocol can expose a read-only repository as static files over ordinary HTTP, while the smart protocol requires server-side components that understand Git requests. Static site generators commonly turn source content into files that can be deployed to basic web hosting.
+**Background**: Git supports two HTTP transport modes: the smart protocol and the simpler dumb protocol. The dumb protocol allows a static web server to provide a read-only repository by exposing loose objects, packs, and related metadata as files. Static-site generators can supplement that raw repository data with browsable HTML pages.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://git-scm.com/docs/http-protocol">Git - http-protocol Documentation</a></li>
-<li><a href="https://git-scm.com/book/id/v2/Git-Internals-Transfer-Protocols">Git - Transfer Protocols</a></li>
+<li><a href="https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols">Git - The Protocols</a></li>
 <li><a href="https://alexwlchan.net/2026/static-git/">Publishing Git repos with a static site generator – alexwlchan</a></li>
+<li><a href="https://echowritescode.dev/post/the-git-dumb-protocol-is-neat">The Git &quot; Dumb &quot; Protocol Is Neat | Echo Writes Code</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Git`, `#static-site-generator`, `#open-source`, `#self-hosting`
+**Discussion**: Discussion was linked through Lobste.rs, but the provided material does not include individual community comments or enough detail to summarize community sentiment.
+
+**Tags**: `#Git`, `#static-site-generator`, `#open-source`, `#static-hosting`
+
+---
+
+<a id="item-36"></a>
+## [Coding Agents Make Technical-Debt Cleanup Easier](https://simonwillison.net/2026/Dec/27/hn-51072289/) ⭐️ 6.0/10
+
+Simon Willison observes that his tolerance for technical debt has fallen sharply since he began using coding agents heavily. A broad refactoring task that once required substantial manual effort can now be delegated as a prompt covering code restructuring, test updates, documentation changes, and affected call sites. Coding agents reduce the labor cost of maintenance work that teams often postpone because it does not immediately support product delivery. This may make larger, previously uneconomical refactors easier to approve and could shift development workflows toward continuous codebase modernization. The described workflow relies on an agent performing a multi-file change asynchronously while the developer reviews the result shortly afterward. Refactoring should preserve externally observable behavior, so test updates, documentation changes, and call-site verification are important, and the observation does not establish that agent-generated changes are automatically correct.
+
+rss · Simon Willison \(AI 跨行业洞察\) · Dec 27, 10:05
+
+**Background**: Technical debt refers to the future cost imposed by expedient design or implementation choices, such as postponing cleanup to gain short-term development speed. Coding agents can apply repetitive edits across implementation files, tests, documentation, and call sites, which is particularly useful for broad refactoring. The efficiency gains still depend on suitable review and validation practices.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://openai.com/codex/">Codex | AI Coding Partner from OpenAI | OpenAI</a></li>
+<li><a href="https://logiciel.io/blog/ai-coding-agents-software-delivery-velocity">How AI Coding Agents Accelerate Software Delivery Velocity</a></li>
+<li><a href="https://diyai.io/ai-tools/code-generation/best-ai-code-refactoring-tools/">Best AI Code Refactoring Tools in 2026: Claude Code vs Cursor vs...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#coding-agents`, `#technical-debt`, `#software-engineering`, `#refactoring`
+
+---
+
+<a id="item-37"></a>
+## [Can a Word Game Help Keep AI Under Control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) ⭐️ 6.0/10
+
+OpenAI is considering whether Perplexity-style word-guessing games could provide a measurable indicator of frontier AI capabilities and help establish limits on AI research. The approach tests models interactively rather than through static question-answering benchmarks. A capability measure that can be monitored reliably could help researchers track dangerous improvements in frontier models and design safeguards before systems become substantially harder to evaluate. It could also influence policies for pausing, slowing, or restricting advanced AI research. Perplexity measures how accurately a model predicts the next word in a passage, but equal training-time perplexity does not necessarily imply equal reasoning ability: METR&\#x27;s preliminary analysis found that the base models behind GPT-4o and o1 reached the same score despite markedly different reasoning performance. Interactive guessing games may expose strengths and weaknesses in multi-turn reasoning, information gathering, and strategic play, but they can also introduce noise and be gameable.
+
+rss · TechCrunch AI · Dec 28, 21:27
+
+**Background**: Frontier AI evaluation seeks to compare increasingly capable models using standardized tasks, including tests for reasoning and safeguards against misuse. Perplexity is a language-model metric that quantifies prediction uncertainty, while word-guessing games add interaction, feedback, and strategic adaptation. Safeguard evaluation therefore requires methods that are not only informative about model behavior but also resistant to gaming and reliable enough to inform research controls.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.winzheng.com/en/article/perplexity-word-game-ai-evaluation">Can a word-guessing game keep AI under control? | Winzheng</a></li>
+<li><a href="https://www.androguider.com/2026/12/perplexitys-word-game-benchmark-can.html">Perplexity&#x27;s Word-Game Benchmark: Can a Guessing Game Really ...</a></li>
+<li><a href="https://www.aisi.gov.uk/blog/principles-for-safeguard-evaluation">Principles for safeguard evaluation | AISI Work</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI safety`, `#AI evaluation`, `#Perplexity`, `#Frontier models`, `#AI research`
+
+---
+
+<a id="item-38"></a>
+## [Trump Links Chip Export Bill to Taiwan War Risk](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) ⭐️ 6.0/10
+
+A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that proposed chip export controls could escalate tensions with China over Taiwan and even lead to World War III. The warning highlights the geopolitical stakes of semiconductor policy, as restrictions on advanced chips could affect China’s access to critical technology while potentially intensifying tensions over Taiwan. It also raises questions about whether economic restrictions could inadvertently make military escalation more likely. The available report does not identify the specific bill, export-control thresholds, recipients of the message, or Trump’s exact wording beyond the warning that the policy could end in “World War III.” The claim therefore should not be treated as a detailed policy announcement.
+
+rss · TechCrunch AI · Dec 27, 22:15
+
+**Background**: The United States has expanded export controls on advanced computing chips and semiconductor manufacturing items since 2018, with additional restrictions implemented in October 2022. The stated aim has been to limit China’s access to advanced semiconductor technology and related computing and artificial-intelligence capabilities. Taiwan’s central role in global chip production, especially through TSMC, makes U.S.-China semiconductor restrictions closely connected to cross-strait security.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.bbc.com/news/articles/cr4ggw79p2qvo">Trump says he will not sign bill that puts tight limits on AI chip exports</a></li>
+<li><a href="https://laweconcenter.org/resources/us-export-controls-on-ai-and-semiconductors/">US Export Controls on AI and Semiconductors - International Center...</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R48642/R48642.5.pdf">U.S. Export Controls and China: Advanced Semiconductors</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Semiconductors`, `#Export Controls`, `#Geopolitics`, `#Taiwan`, `#U.S.-China Relations`
+
+---
+
+<a id="item-39"></a>
+## [Google Adds Gemini Cryptography Safety Guardrails](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) ⭐️ 6.0/10
+
+Google said it is updating Gemini models, beginning with Carbon and Neon, to prevent the models from breaking widely used cryptographic schemes or weakening hardness assumptions. The safeguards are intended to stop Gemini from generating or recommending insecure cryptographic implementations. Weak cryptographic code can undermine the security of communications, financial systems, software updates, and cloud infrastructure. By limiting misuse at the model level, Google is addressing an AI-specific risk that ordinary post-generation code review may not reliably catch. The restriction targets assistance that could break established cryptographic schemes or weaken their underlying hardness assumptions. Google says defensive cybersecurity work remains supported, including porting code to post-quantum cryptography and securing software with cryptographic libraries.
+
+rss · TechCrunch AI · Dec 27, 19:32
+
+**Background**: Modern cryptography protects private communications, financial transactions, software distribution, and cloud systems. AI-generated code can introduce known vulnerabilities, and research cited in the search results found that only 55% of generated code across 80 tasks was secure. Gemini&\#x27;s new guardrails therefore add a preventive layer to conventional software-security practices.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Dedicated cryptanalysis safeguards for Gemini - deepmind.google</a></li>
+<li><a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/">Google rolls out Gemini safeguards to curb cryptography risks</a></li>
+<li><a href="https://www.veracode.com/blog/ai-generated-code-security-risks/">AI-Generated Code Security Risks: What Developers Must Know</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Gemini`, `#AI Safety`, `#Cryptography`, `#Guardrails`, `#Code Generation`
 
 ---
 
 <a id="item-40"></a>
-## [AI Could Replace Junior Coding Jobs With Security Work](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/) ⭐️ 6.0/10
+## [Pigeons Spread Predator Alerts Through Gaze Networks](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/) ⭐️ 6.0/10
 
-The article argues that AI is pressuring junior programming jobs while creating construction work and potentially increasing demand for cybersecurity professionals. By 2027, workers could gain new opportunities, but the shift may also leave them with more software vulnerabilities to patch. AI may reshape entry-level technology work unevenly rather than eliminate employment across the board. Employers may need more people to review AI-generated code, repair vulnerabilities, and secure new systems, shifting the skills demanded from workers entering the technology labor market. The available material is a brief labor-market analysis rather than a documented technical breakthrough, and it provides no specific forecasts or vulnerability measurements. Supporting research highlights insecure patterns in AI-generated code, uneven risks in AI-assisted development, and heightened pressure on junior workers.
+A motion-capture experiment with pigeons found that awareness of predators can spread contagiously through networks of gaze. The flockmates apparently used where other birds were looking to rapidly locate threats. The result suggests that attention itself can function as a social signal, allowing groups to share threat information faster than through individual detection alone. This could improve our understanding of collective vigilance and the mechanisms behind information transmission in animal groups. The study quantified social transmission of predator location using a dynamic multi-network Bayesian diffusion model and measured the duration of conspecific gaze toward the predator. The reported evidence supports gaze following as a transmission pathway rather than cues such as locomotion or head-up vigilance, although the brief report offers limited technical detail.
 
-rss · TechCrunch AI · Dec 28, 22:30
+rss · Ars Technica · Dec 28, 14:00
 
-**Background**: Generative AI can help automate coding tasks, allowing small teams and people without formal programmer titles to build software. The supplied research also reports that AI coding assistants can repeatedly produce insecure patterns, which helps explain why greater software creation may increase the workload for security reviewers.
+**Background**: Collective vigilance describes the way members of a group collectively detect and respond to predators rather than relying only on individual perception. Motion capture tracks body and head movement in three dimensions, allowing researchers to reconstruct where each bird is looking and how gaze connects individuals within a flock.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://codeintelligently.com/blog/ai-code-security-vulnerabilities">AI Code Security Vulnerabilities : 6 Antipatterns</a></li>
-<li><a href="https://cdn.markhuang.ai/news/articles/ai-burned-the-junior-ladder.html">cdn.markhuang. ai /news/articles/ ai -burned-the- junior -ladder.html</a></li>
-<li><a href="https://www.factpeek.com/ai-impact-on-labor-market-young-tech-workers-affected">factpeek.com - AI Impact on Labor Market : Young Tech Workers...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13847308/">Pigeons rapidly transmit information about predator location ...</a></li>
+<li><a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004106">Pigeons rapidly transmit information about predator location ...</a></li>
+<li><a href="https://journals.biologists.com/jeb/article-pdf/doi/10.1242/jeb.246514/3367785/jeb246514.pdf">Gaze tracking of large-billed crows (Corvus macrorhynchos</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI and employment`, `#Cybersecurity`, `#Junior programmers`, `#Labor market`, `#AI security`
+**Tags**: `#animal cognition`, `#predator awareness`, `#gaze networks`, `#motion capture`, `#collective behavior`
 
 ---
 
 <a id="item-41"></a>
-## [Can a Word Game Help Measure Frontier AI?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) ⭐️ 6.0/10
+## [AI Reshaped Cybersecurity in 2026: Gains, Risks, and Hype](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/) ⭐️ 6.0/10
 
-TechCrunch reports that OpenAI chief scientist Jakub Pachocki sees perplexity as a possible shared metric for measuring frontier AI progress and imposing common limits on development. Researchers also caution that the approach has blind spots and is more complicated than it first appears. A standardized metric could make frontier AI development easier to compare and potentially help the industry adopt shared capability thresholds. However, treating one metric as a meaningful speed limit could create dangerous gaps if it does not reflect reasoning, reliability, or real-world performance. Perplexity is mathematically the exponentiated average negative log-likelihood assigned to observed tokens, commonly expressed as the exponential of cross-entropy after length normalization. It is useful for comparing prediction behavior, but it does not capture every aspect of model quality and can be unsuitable as a sole measure of open-ended generation.
+The article reviews how artificial intelligence reshaped cybersecurity in 2026, distinguishing practical security gains from exaggerated expectations. It examines both AI-assisted defense and the emerging dangers AI creates for attackers and organizations. AI is becoming embedded in routine security operations, from analyzing endpoint, firewall, and SIEM logs to detecting anomalies and prioritizing alerts. At the same time, attackers can use the same technology for synthetic identities, deepfake fraud, and automated phishing, changing the balance between offense and defense. Practical automation includes normalizing security-log fields, flagging anomalies, and helping analysts focus on higher-priority incidents, but these capabilities depend on data quality and effective oversight. Important caveats include prompt injection, agent identity management, LLM-specific vulnerabilities, and the difficulty of detecting convincingly generated voices, video, images, and text.
 
-rss · TechCrunch AI · Dec 28, 21:27
+rss · Ars Technica · Dec 28, 13:00
 
-**Background**: A benchmark is a standardized test used to assess whether a model can perform a particular task, while perplexity is an intrinsic language-model metric based on how accurately the model predicts what comes next. Evaluating frontier AI normally involves broader capabilities such as reasoning, coding, and task-specific performance. The reported proposal therefore treats perplexity as a possible shared progress indicator rather than a comprehensive benchmark.
+**Background**: Security teams increasingly use AI to correlate large volumes of telemetry and reduce the manual burden of alert triage. Research on large language models in cybersecurity covers both their offensive and defensive applications, including risks such as adversarial attacks, misuse, bias, and misinformation. However, the supplied summary provides no specific incidents, benchmarks, or product evaluations that demonstrate the article&\#x27;s claims independently.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">Can a word-guessing game keep AI under control? | TechCrunch</a></li>
-<li><a href="https://mbrenndoerfer.com/writing/perplexity-language-model-evaluation-metric">Perplexity : The Standard Language Model Metric - Interactive</a></li>
-<li><a href="https://kharshit.github.io/blog/frontier-ai-models-evaluation-benchmarks/">Frontier AI Models Evaluation Benchmarks | Harshit Kumar</a></li>
+<li><a href="https://suhasbhairav.com/ai-automation/ai-automation-for-threat-detection-in-cybersecurity">AI Automation for Threat Detection in Cybersecurity</a></li>
+<li><a href="https://www.ibm.com/think/insights/new-wave-deepfake-cybercrime">How a new wave of deepfake-driven cyber crime targets ... - IBM 11 Deepfake Attack Examples: Real-World AI Fraud Cases Understanding AI Deepfake Fraud: Scams &amp; Defense Strategies Deepfake banking and AI fraud risk | Deloitte Insights AI-Generated Deepfakes for Cyber Fraud and Detection Deepfake Fraud: Security Threats Behind Artificial Faces Deepfake Attacks: How AI Is Enabling Cybercrime | Abnormal AI</a></li>
+<li><a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2024/07/2403.12503v2.pdf">Securing Large Language Models: Threats, Vulnerabilities and ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Evaluation`, `#Frontier Models`, `#Perplexity`, `#Benchmarking`, `#AI Safety`
+**Tags**: `#AI in cybersecurity`, `#information security`, `#security automation`, `#AI risks`, `#technology review`
 
 ---
 
 <a id="item-42"></a>
-## [Google Adds Gemini Cryptography Safety Guardrails](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) ⭐️ 6.0/10
+## [Far-UVC Light Targets Airborne Viruses Indoors](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/) ⭐️ 6.0/10
 
-Google said it is adding safeguards to prevent its latest Gemini models from being used to break widely used cryptographic schemes. The measures are intended to stop the model from recommending or facilitating weaker cryptographic practices. The safeguards address the risk that a capable AI system could reduce the security of widely deployed encryption and other cryptographic systems. As models increasingly support security workflows, guardrails may become important for limiting dual-use cryptanalysis while preserving legitimate defensive uses. Google acknowledges that AI-based guardrails for dual-use operations such as cryptanalysis can sometimes cause unnecessary refusals. The available reporting does not specify the exact models, implementation techniques, evaluation results, or deployment timeline.
+Far-UVC lamps may provide a new indoor-air disinfection approach by inactivating airborne pathogens with invisible ultraviolet light. The technology could complement filters and ventilation, although the available excerpt does not establish clinical effectiveness or readiness for widespread deployment. Indoor airborne transmission remains a major public-health concern, and far-UVC could reduce pathogen exposure without requiring occupants to leave the room. If its safety and effectiveness are confirmed under real operating conditions, schools, hospitals, offices, and other occupied spaces could use it as an additional layer of protection. Far-UVC generally refers to ultraviolet wavelengths of 200–235 nanometers; tested systems have included 222-nanometer and 233-nanometer sources, while one study reported an exact 207-nanometer source. Research indicates strong inactivation of airborne viruses, but effectiveness can vary substantially with wavelength, irradiance, room geometry, pathogen type, and ventilation, so the excerpt should not be read as evidence of proven real-world transmission reduction.
 
-rss · TechCrunch AI · Dec 27, 19:32
+rss · MIT Technology Review · Dec 28, 10:00
 
-**Background**: Cryptanalysis is the study of trying to undermine cryptographic systems, so AI assistance in this area has legitimate defensive as well as potentially harmful uses. Gemini guardrails classify requests and constrain model behavior, but the search results also report that encrypted or injected prompts can sometimes bypass such controls in Grok and Gemini, highlighting the continuing difficulty of enforcing AI safety boundaries.
+**Background**: Conventional UVC light can rapidly inactivate microbes but generally cannot be used near people because conventional germicidal wavelengths can harm exposed skin and eyes. Far-UVC lies in the 200–235-nanometer range and is being investigated for continuous use in occupied rooms; studies have examined viruses including coronaviruses, influenza, adenovirus, and vaccinia virus, as well as effects on skin and corneal cells.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">Google says it’s adding guardrails to prevent Gemini ... | TechCrunch</a></li>
-<li><a href="https://dev48.org/en/articles/dedicated-cryptanalysis-safeguards-for-gemini">Dedicated cryptanalysis safeguards for Gemini</a></li>
-<li><a href="https://www.securityweek.com/encrypted-prompts-bypass-ai-safety-guardrails-in-grok-and-gemini/">Encrypted Prompts Bypass AI Safety Guardrails in Grok and Gemini</a></li>
+<li><a href="https://onlinelibrary.wiley.com/doi/pdf/10.1111/php.14115">Virus inactivation and skin safety studies using far-UVC LEDs</a></li>
+<li><a href="https://www.mdpi.com/1999-4915/15/7/1463">Filter-Free, Harmless, and Single-Wavelength Far UV-C ... - MDPI</a></li>
+<li><a href="https://www.cuimc.columbia.edu/news/new-type-ultraviolet-light-makes-indoor-air-safe-outdoors">New Type of Ultraviolet Light Makes Indoor Air as Safe as ... Far-UVC light (222 nm) efficiently and safely inactivates ... Far-UVC Light Can Virtually Eliminate Airborne Virus in an ... Inactivating airborne pathogens indoors with 222-nm far-UVC ... Far-UVC Light at 222 nm is Showing Significant Potential to ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Safety`, `#Gemini`, `#Cryptography`, `#LLM Security`, `#Guardrails`
+**Tags**: `#far-UVC`, `#airborne viruses`, `#public health`, `#UV disinfection`, `#indoor air quality`
 
 ---
 
 <a id="item-43"></a>
-## [Springer Nature Websites Offline After Cybersecurity Incident](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/) ⭐️ 6.0/10
+## [AI-Generated Writing Tests Trust in Authorship](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) ⭐️ 6.0/10
 
-Springer Nature detected a cybersecurity incident on December 24 and proactively suspended some systems, leaving Nature, SpringerLink, BioMed Central, and other websites unavailable. The disruption had lasted about five days by the time of the report, with no restoration schedule announced. 此次中断影响一个大型学术出版平台，研究人员、图书馆员和机构通常依赖该平台访问期刊、提交稿件并保存科学记录。一家出版约五百种期刊的企业发生长时间中断，凸显了研究基础设施面临的运营与可用性风险。 Springer Nature said it shut systems down proactively to protect data while investigating the incident. The available reports do not identify the attack method, affected systems, data impact, restoration milestones, or whether unauthorized access occurred.
+AI-generated prose is appearing across fanfiction sites, newspaper opinion pages, literary journals, and magazines, with some publishers withdrawing books whose authors face credible accusations of AI use. Literary prizes have also recognized stories likely produced or assisted by large language models. The proliferation of synthetic and AI-assisted writing challenges institutions built around originality, human intent, and identifiable authorship. It also raises difficult questions about disclosure, attribution, and how readers, editors, and award bodies should distinguish human writing from machine-assisted work. AI detectors may help identify machine-generated passages, but a cited 2026 comparison found only about 60% average accuracy across 10 tested tools, underscoring the difficulty of proving authorship misconduct. Publisher policies vary and often require authors to review disclosure rules when AI is used during research or writing, but the article presents no single verification standard or definitive test for disputed works.
 
-rss · Ars Technica · Dec 28, 15:13
+rss · The Verge · Dec 28, 12:30
 
-**Background**: Springer Nature is a major academic publishing company whose services include Springer, Nature Portfolio, and BioMed Central journals, as well as books, reference works, and protocols. Its websites and publishing platforms support researchers and institutions across multiple stages of the scholarly workflow.
+**Background**: Large language models can produce or expand text that resembles work created by a human author, making authorship harder to establish from prose alone. Detection tools analyze linguistic patterns for signs of machine generation, yet their imperfect accuracy can lead to false conclusions. Publisher and platform disclosure policies therefore form part of a broader effort to preserve accountability when AI tools contribute to writing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tradingview.com/news/eqs:7600e5fb1094b:0-notice-of-cybersecurity-incident-at-springer-nature/">Notice of Cybersecurity Incident at Springer Nature</a></li>
-<li><a href="https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026">Springer Nature Hit by Cybersecurity Incident — CASRAI</a></li>
-<li><a href="https://www.springernature.com/gp/products/platforms">Platforms | Products | Springer Nature</a></li>
+<li><a href="https://www.scribbr.com/ai-tools/best-ai-detector/">12 Best AI Detectors | Free &amp; Premium Tools Tested (2026 Guide)</a></li>
+<li><a href="https://lib.guides.umd.edu/ai-scholarly-communications/publisher-policies">Publisher Policies - Artificial Intelligence (AI) and ...</a></li>
+<li><a href="https://www.enago.com/responsible-ai-movement/resources/publisher-ai-policies-disclosure-rules-authors/">Publisher AI Policies and Disclosure Rules: A Guide for Authors</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cybersecurity`, `#scientific-publishing`, `#outage`, `#research-infrastructure`
+**Tags**: `#AI-generated writing`, `#publishing`, `#authorship`, `#literature`, `#AI ethics`
 
 ---
 
 <a id="item-44"></a>
-## [Pigeons Spread Predator Alerts Through Shared Gaze](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/) ⭐️ 6.0/10
+## [The AI Race: Where Is It Heading?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win) ⭐️ 6.0/10
 
-A motion-capture study found that pigeons can acquire awareness of predators by following the gaze directions of flockmates, allowing threat information to spread through a shared-attention network. The results show that the number of demonstrators can increase gaze-following behavior. The findings demonstrate that predator awareness can propagate socially rather than requiring each pigeon to detect a threat independently. This mechanism may improve collective survival and offers a nonhuman model for studying shared attention and social information transmission. Researchers used motion capture to record subtle gaze cues from demonstrator pigeons and gaze-following responses from observer pigeons, making it possible to quantify interactions that are difficult to identify visually. The principal behavioral result was that more demonstrators increased gaze following, consistent with rapid transmission of predator-location information.
+The Verge published a commentary arguing that the AI industry’s fixation on speed is driving extraordinary compute spending, mass production of low-quality content, and weaker safety standards. Rather than announcing a technical breakthrough, the article asks what the race is ultimately meant to achieve and whether its current pace is sustainable. The rush to scale AI may confer competitive advantages, but it can also impose financial, environmental, and societal costs while making systems harder to evaluate safely. The issue affects technology companies, policymakers, users exposed to generated content, and communities near rapidly expanding data centers. The available excerpt names three recurring consequences of the race: extraordinary spending on compute, torrents of low-quality AI-generated material, and relaxation of safety standards. It is commentary rather than a detailed technical or policy analysis, so it provides no benchmarks, specific company commitments, or quantified evidence for its claims.
 
-rss · Ars Technica · Dec 28, 14:00
+rss · The Verge · Dec 28, 12:00
 
-**Background**: Gaze following occurs when an animal looks in the same direction as another individual, allowing it to acquire information about objects or threats without investigating them directly. Shared gaze has been documented in humans and several nonhuman species and is considered an important basis of social cognition. In social animals, this behavior can connect individual awareness into a network that supports collective responses to danger.
+**Background**: An AI race describes competition among companies or governments to develop more capable systems quickly, often to secure economic, strategic, or military advantages. Such competition can encourage larger investment in data centers and accelerators, while also creating incentives to move before risks are fully understood. “AI slop” generally refers to bulk-produced, weak-substance, repetitive, deceptive, or poorly reviewed generated content.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12221642/">Gaze following in pigeons increases with the number of demonstrators...</a></li>
-<li><a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004106">Pigeons rapidly transmit information about predator ... | PLOS Biology</a></li>
+<li><a href="https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-cost-of-compute-a-7-trillion-dollar-race-to-scale-data-centers">The cost of compute power: A $7 trillion race | McKinsey</a></li>
+<li><a href="https://aisecurityandsafety.org/es/glossary/ai-race-dynamics/">AI Race Dynamics — AI Governance Definition &amp; Guide | AI Safety ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Generative_AI">Generative AI - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#animal cognition`, `#social networks`, `#predator avoidance`, `#motion capture`, `#collective behavior`
+**Tags**: `#AI industry`, `#AI safety`, `#compute investment`, `#technology policy`
 
 ---
 
 <a id="item-45"></a>
-## [AI Reshaped Security in 2026](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/) ⭐️ 6.0/10
+## [China&\#x27;s EVs Challenge the US Auto Industry](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit) ⭐️ 6.0/10
 
-The article offers a 2026 retrospective on how AI has become increasingly central to modern security practices. It separates AI&\#x27;s genuine benefits from its risks and the surrounding hype. AI is moving security teams toward more proactive threat detection and investigation, while also expanding the threat surface through AI-assisted attacks and vulnerabilities. This shift affects security operations, risk management, and organizational governance. Potential applications include supporting threat hunting, analyzing large datasets, identifying patterns, and accelerating response work. However, adoption introduces operational risks that require corresponding mitigation strategies, and claims about AI transforming security should be assessed against actual results rather than hype.
+The article examines how China&\#x27;s rapid development of electric vehicles has become an existential competitive threat to US automakers. It draws on automotive industry analyst Michael Dunne&\#x27;s close-up observation of China&\#x27;s transformation. China&\#x27;s combination of manufacturing scale, integrated battery supply chains, industrial policy, and cost advantages is reshaping global competition in mobility. This threatens the viability of US automakers as Chinese EV makers expand at home and abroad. China&\#x27;s EV advantage extends beyond vehicle assembly to batteries, manufacturing technology, and supply-chain coordination, including major suppliers such as CATL and BYD. Government support for EV research, battery development, and industrial scaling helped build capabilities that support lower costs and large-scale production.
 
-rss · Ars Technica · Dec 28, 13:00
+rss · The Verge · Dec 27, 12:00
 
-**Background**: Security operations centers increasingly use AI to search for hidden or advanced threats that automated systems may not immediately detect. At the same time, attackers can use AI to improve phishing, exploit development, and other cyberattack techniques. Organizations therefore need both AI-enabled defenses and structured risk management covering the vulnerabilities created by deploying the technology.
+**Background**: China identified EV technology as a priority in its Five-Year Plans and combined research support, subsidies, battery investment, and manufacturing scale to build a leading industry. Domestic firms developed vertically integrated capabilities, while battery advances such as CATL&\#x27;s lithium-ion products and BYD&\#x27;s LFP Blade Battery helped lower costs. As Chinese manufacturers export more vehicles and expand into global markets, US automakers face a much stronger competitive baseline than in earlier decades.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.microsoft.com/en-us/security/business/security-101/what-is-ai-for-cybersecurity">What Is AI for Cybersecurity? | Microsoft Security</a></li>
-<li><a href="https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/using-ai-in-cybersecurity.html">Using AI in cybersecurity | Deloitte Insights</a></li>
-<li><a href="https://www.ibm.com/think/topics/risk-management">What Is Risk Management ? | IBM</a></li>
+<li><a href="https://www.technologyreview.com/2023/02/21/1068880/how-did-china-dominate-electric-cars-policy/">How did China come to dominate the world of electric cars ?</a></li>
+<li><a href="https://www.oxfordenergy.org/wpcms/wp-content/uploads/2025/04/OEF-144.pdf">A new EU approach to battery technology ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CATL">CATL - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Artificial Intelligence`, `#Cybersecurity`, `#Security Operations`, `#AI Risk`, `#Technology Analysis`
+**Tags**: `#Electric Vehicles`, `#Automotive Industry`, `#China`, `#US Competitiveness`
 
 ---
 
 <a id="item-46"></a>
-## [AI Writing Is Eroding Trust in Published Prose](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) ⭐️ 6.0/10
+## [Experts Challenge Cuba’s “Dangerous” Drone Claims](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/) ⭐️ 6.0/10
 
-AI-generated and AI-assisted writing has spread across fan fiction, newspaper opinion pages, literary journals, and magazines. Publishers have begun pulling books whose authors were credibly accused of using AI, while literary prizes have reportedly honored works likely produced or substantially assisted by large language models. The spread of machine-assisted prose threatens the credibility of publishing, literary awards, and the traditional assumption that published words reflect a human author&\#x27;s work. It also creates difficult questions about disclosure, detection, fairness, and whether readers can still distinguish genuine human creativity from generated text. AI writing now ranges from fully generated material to narrower assistance, including drafting, editing, grammar, clarity, translation, readability, formatting, and tone adjustments. That continuum makes authorship disputes harder because authors may describe a work as mostly their own, while detectors and critics may disagree about the extent and significance of AI involvement.
+Experts are disputing the Trump administration’s portrayal of Cuba’s drone program, arguing that the imagery shows inexpensive, short-range hobbyist UAVs with limited capabilities. One aircraft appears to be a roughly $200 consumer drone manufactured in China. The dispute highlights how images and geopolitical rhetoric can overstate the military significance of readily available consumer technology. It also shows why distinguishing hobbyist UAVs from purpose-built reconnaissance or combat drones matters when assessing security threats. The aircraft shown have ranges and capabilities consistent with short-range miniature UAVs, typically flying only a few hundred meters to several kilometers. Despite their low cost and limited reach, such drones can still perform basic observation or imaging tasks.
 
-rss · The Verge · Dec 28, 12:30
+rss · Wired · Dec 28, 20:11
 
-**Background**: Generative AI can produce or revise text that resembles work created by a human author, making it appear on personal blogs, fan-fiction platforms, opinion pages, and professional publications. As a result, publishers and literary institutions are being asked to assess not only whether AI was used, but also how much use should disqualify a book or affect an award decision. Reporting on recent literary controversies highlights disputes over detection, denial, inconsistent enforcement, and the institutions&\#x27; own credibility.
+**Background**: Miniature UAVs are small unmanned aircraft commonly used for intelligence, surveillance, target acquisition, and reconnaissance within short ranges. Hobbyist drones are much less capable and costly than military systems such as the MQ-9 Reaper, which can cost tens of millions of dollars per unit. Visually identifying a drone’s size, design, and equipment is therefore important, but imagery alone cannot always establish its payload, range, or operator.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cnn.com/2026/10/21/tech/ai-detectors-pangram-literary-prizes-cec">Pangram wants to save literature from AI slop. Literature has ...</a></li>
-<li><a href="https://www.theguardian.com/books/2026/nov/05/winner-of-the-prix-goncourt-literary-prize-admits-to-using-ai-philippe-jaenada">Winner of the Prix Goncourt literary prize admits to using AI</a></li>
-<li><a href="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/">The Literary Industry Is Destroying Its Own Credibility</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Miniature_UAV">Miniature UAV - Wikipedia</a></li>
+<li><a href="https://gaotek.com/category/drones/short-range-drones/">Short-Range Drones - GAO Tek</a></li>
+<li><a href="https://www.aerotime.aero/articles/25712-worlds-best-military-drones">The world’s best military drones in 2025</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#generative AI`, `#publishing`, `#authorship`, `#literature`, `#AI ethics`
+**Tags**: `#Drones`, `#Cuba`, `#Geopolitics`, `#Media Analysis`, `#UAV Technology`
 
 ---
 
 <a id="item-47"></a>
-## [The AI Race Heads Where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win) ⭐️ 6.0/10
+## [U.S. Strike on Cuba Fuels Disputes Over Drone Threat](https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/) ⭐️ 6.0/10
 
-The article examines the accelerating AI race and argues that its pace is being driven by extraordinary spending on compute, rapid deployment, content-quality problems, and pressure to relax safety standards. It asks whether this development speed is sustainable or aligned with broader societal goals. The race influences how much companies invest in data centers and advanced models, how quickly AI products reach users, and how safety reviews are conducted. It also affects the quality and quantity of online content, with consequences for consumers, workers, regulators, and AI developers. The supplied excerpt identifies compute spending, low-quality generated content, and relaxed safety standards as central trade-offs, but it presents no specific new model, benchmark, policy, or investment announcement. The piece is therefore commentary on industry dynamics rather than reporting a discrete technical breakthrough.
+Washington said it destroyed a Cuban drone arsenal capable of threatening U.S. territory, while Cuba denied possessing weapons that could attack the United States. Cuba has also severed diplomatic relations with the United States. The alleged strike and diplomatic rupture represent a major escalation in U.S.-Cuba relations amid broader geopolitical tensions. The disputed justification also raises concerns about how drone capabilities are being used to frame military action and sovereignty. The U.S. presented images said to show alleged attack drones and weapons at a military facility and naval shipyard in Havana&\#x27;s port, but the evidence for the claimed threat remains unclear. Reporting also questions whether Cuba&\#x27;s drone and missile program could realistically reach U.S. territory or military assets.
 
-rss · The Verge · Dec 28, 12:00
+rss · Wired · Dec 28, 16:53
 
-**Background**: The phrase “AI race” refers to the competition among technology companies to build more capable models, secure computing resources, and commercialize AI products faster. Scaling compute and shortening deployment cycles can accelerate capability, but they can also increase infrastructure costs, produce more synthetic content, and create pressure to rush safety evaluations. The discussion reflects broader questions about whether competitive urgency is outpacing governance and meaningful quality improvements.
+**Background**: The United States and Cuba restored diplomatic relations in 2015 after severing them in 1961 during the Cold War. The current confrontation centers on whether Cuba developed drones or missiles that could pose a direct threat to the United States, with officials presenting conflicting assessments.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.masternodeai.com/en/news/alphabet-80-billion-ai-infrastructure-funding-2026">Alphabet Raises $80B for AI Infrastructure ; Berkshire... | MasterNodeAI</a></li>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/former-ai-researchers-allege-openai-002158277.html">Former AI researchers allege OpenAI and Anthropic bent safety ...</a></li>
+<li><a href="https://www.irishtimes.com/world/us/2026/12/28/the-cubans-arent-that-crazy-is-cubas-drone-programme-really-a-threat-to-the-us/">‘The Cubans aren’t that crazy’: Is Cuba’s drone programme ...</a></li>
+<li><a href="https://www.newsweek.com/cuba-drone-program-threat-us-military-12879294">Could Cuba’s Drone Program Threaten US Military? - Newsweek</a></li>
+<li><a href="https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates?page=with:block-6b3223798f0804d783016be8">Cuban president says country won’t be intimidated into talks with US ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Artificial Intelligence`, `#AI Industry`, `#AI Safety`, `#Compute`, `#Technology Commentary`
+**Tags**: `#US-Cuba Relations`, `#Geopolitics`, `#Military Conflict`, `#Drones`, `#Diplomacy`
 
 ---
 
 <a id="item-48"></a>
-## [Oil Companies Emerge as Carbon-Removal Buyers](https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/) ⭐️ 6.0/10
+## [Oil Companies Emerge as Major Carbon Removal Buyers](https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/) ⭐️ 6.0/10
 
-Big Tech’s retreat from purchasing carbon removal, driven by AI-related priorities and the Trump administration, is opening a new market opportunity for oil companies. Companies that once bought large volumes of carbon removal to support climate targets are now facing a major dip in demand, while carbon dioxide has gained an unexpected new buyer. The shift could redirect billions of dollars in climate-technology investment away from technology companies and toward the energy sector. It may also strengthen links between carbon removal and oil-company infrastructure, raising questions about whether the resulting projects deliver durable atmospheric benefits or primarily extend fossil-fuel operations. The article is a trend analysis rather than a detailed technical report, and the provided excerpt does not identify specific companies, purchase volumes, prices, or project contracts. It frames AI expansion and the political environment under Trump as contributing factors behind lower Big Tech demand, while oil companies are emerging as buyers through carbon-management and storage activities.
+Oil companies are emerging as significant buyers of carbon dioxide removal as Big Tech reduces purchases under pressure from AI expansion and policy uncertainty. Carbon removal has gained a new class of corporate buyers beyond the technology sector. This shift could sustain financing and deployment for carbon removal projects even as demand from Big Tech weakens. It also changes who influences carbon-credit pricing, quality standards, and long-term offtake agreements. Big Tech&\#x27;s carbon-removal spending has fallen amid competing AI priorities and uncertainty surrounding climate policy. Carbon removal purchases typically involve binding offtake agreements in which buyers commit to credits from suppliers over a defined period.
 
 rss · Wired · Dec 28, 11:00
 
-**Background**: Carbon removal refers to processes that remove carbon dioxide from the atmosphere and store it for an extended period, unlike conventional offsets that compensate for emissions without necessarily eliminating them. Companies can procure removal through credits or longer-term contracts, using them to address residual emissions that are difficult to reduce directly. AI data centers add substantial electricity and cooling demands, which can compete with corporate climate spending and net-zero planning, while CCUS infrastructure gives oil companies established capabilities for handling captured carbon dioxide.
+**Background**: Carbon dioxide removal, or CDR, refers to capturing and permanently storing atmospheric carbon dioxide through methods such as direct air capture and storage or bioenergy with carbon capture and storage. Companies can buy removal credits to compensate for emissions that they have not yet eliminated, although credible markets require strong standards for measuring and verifying removals. AI data centers are sharply increasing electricity demand, complicating technology companies&\#x27; ability to reduce emissions and finance future removals.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.wbcsd.org/news/insights-on-getting-started-with-carbon-removal-procurement/">Insights on getting started with carbon removal procurement</a></li>
-<li><a href="https://arxiv.org/html/2507.10750v1?trk=article-ssr-frontend-pulse_little-text-block">AI and the Net-Zero Journey: Energy Demand , Emissions, and the...</a></li>
-<li><a href="https://www.iea.org/data-and-statistics/data-product/ccus-projects-database">CCUS Projects Database - Data product - IEA</a></li>
+<li><a href="https://www.cdr.fyi/oscar/OSCAR_Guidebook.pdf">Open Standard Carbon Removal Offtake Agreement (OSCAR) Guidebook</a></li>
+<li><a href="https://icvcm.org/">ICVCM Leading the way to a high integrity Voluntary Carbon Market</a></li>
+<li><a href="https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/">We did the math on AI ’s energy footprint. | MIT Technology Review</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#carbon-removal`, `#climate-tech`, `#Big-Tech`, `#AI`, `#energy-markets`
+**Tags**: `#carbon removal`, `#climate technology`, `#Big Tech`, `#oil industry`, `#carbon markets`
 
 ---
 
 <a id="item-49"></a>
-## [The Most Dangerous Online Actors of 2026](https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/) ⭐️ 6.0/10
+## [AI Chatbots Bring Custom 3D Printing Home](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/) ⭐️ 6.0/10
 
-WIRED published a year-end roundup of AI leaders, cybercriminals, Iranian hackers, and other figures viewed as making the online environment more dangerous and unstable in 2026. The item is an editorial assessment rather than a new technical breakthrough or formal announcement. The roundup highlights how AI development, government-backed cyber operations, and criminal activity can converge into major online risks. It can help readers identify influential actors amid growing concern about AI-enabled attacks and state-sponsored espionage. The supplied description does not name every person featured or provide rankings, evidence, attack statistics, or technical details. Iranian state-linked activity is an explicit theme, while the broader framing also includes AI safety leadership and cybercriminals.
+AI chatbots and consumer 3D printers are being combined to design and produce customized toys, props, and housewares at home. The emerging approach, described as “vibe printing,” reduces reliance on centralized manufacturing by letting users create physical objects locally from digital designs. 这一趋势可能让个性化数字制造更容易被普通消费者使用，而不再局限于专业工作室和工业设施。它有望改变产品的设计、购买与生产方式，同时可能增加对AI辅助建模、打印机硬件和本地计算资源的需求。 Recent tools can generate 3D models from natural-language requests, while slicers increasingly accept plain-English instructions, simplifying the path from an idea to a printable file. Consumer printers still face material, scale, quality, and durability limitations, and many are not equipped for demanding engineering-plastic production.
 
-rss · Wired · Dec 28, 10:00
+rss · Wired · Dec 27, 11:00
 
-**Background**: State-sponsored hacking groups use cyber capabilities for espionage, disruption, and strategic influence, often targeting governments, businesses, and critical infrastructure. Iran-linked actors such as TA455, also known as APT35 and Charming Kitten, have used tactics resembling those associated with North Korean threat actors. Security leaders are also confronting AI-augmented attacks that can increase operational scale and strain defensive resources.
+**Background**: Digital fabrication converts digital designs into physical objects through processes such as 3D printing, which historically required expertise in computer-aided design and printer operation. AI chatbots and improved 3D-model generators now help users express requirements in ordinary language and produce designs with less technical effort. Slicers translate models into printer instructions, making automated home production increasingly accessible.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.csis.org/analysis/demystifying-iranian-cyber-operations-us-iran-conflict">Demystifying Iranian Cyber Operations in the U.S.-Iran Conflict</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Cyberwarfare_and_Iran">Cyberwarfare and Iran - Wikipedia</a></li>
-<li><a href="https://tendela.com/news/cybersecurity-leaders-face-overwhelming-ai-driven-attacks-and-resource-strains-2ef92f63">Cybersecurity Leaders Face Overwhelming AI -Driven... | Tendela</a></li>
+<li><a href="https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/">Vibe Printing Is the Future of Manufacturing - WIRED</a></li>
+<li><a href="https://all3dp.com/4/vibe-printing-is-here-inside-ais-push-to-help-you-design-anything-without-cad/">Vibe Printing Is Here: Inside AI’s Push to Help You Design ...</a></li>
+<li><a href="https://diginova-eu.org/content/dam/diginova/en/documents/Digital_Fabrication_eBook.pdf">Innovation for Digital Fabrication</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cybersecurity`, `#AI safety`, `#state-sponsored hacking`, `#online threats`, `#technology policy`
+**Tags**: `#Generative AI`, `#3D Printing`, `#Manufacturing`, `#Home Automation`, `#Digital Fabrication`
 
 ---
 
 <a id="item-50"></a>
-## [Cold Fusion Returns as a Probe of New Physics](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/) ⭐️ 6.0/10
+## [Cuba Approves Homegrown Alzheimer’s Drug NeuralCIM](https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug) ⭐️ 6.0/10
 
-Some physicists are revisiting cold fusion, not to revive its disputed energy claims, but as an unconventional experiment that might reveal unknown fundamental laws. The renewed interest remains exploratory rather than a documented scientific breakthrough. Cold fusion carries a history of scientific scandal, so any serious revival must contend with skepticism about anomalous heat, experimental controls, and theoretical plausibility. If unconventional cold-fusion systems can uncover new physics, however, their value could extend well beyond energy research. The main historical criticism of cold fusion is that reported excess heat in electrolysis cells may reflect measurement errors, inadequate controls, or other spurious effects. Muon-catalyzed fusion is a distinct low-temperature fusion process, but the article&\#x27;s central idea is to use cold-fusion research as a search strategy for previously unknown laws rather than to announce commercially viable fusion.
+Cuba’s Center for State Control of Medicines, Medical Equipment and Devices approved NeuralCIM for treating mild to moderate Alzheimer’s disease. Developed by the Center for Molecular Immunology, the nasal treatment received authorization after regulators reviewed Phase III clinical-trial results. The approval represents a significant achievement for Cuba’s domestically led pharmaceutical and biomedical-research sector. It could expand treatment access while demonstrating that a locally developed Alzheimer’s therapy can advance through domestic regulatory review and possible production for domestic and international markets. NeuralCIM was developed by Havana’s Center for Molecular Immunology, and the institute and Cuba’s Ministry of Public Health funded its trial. Its authorization currently applies only in Cuba; reported trial evidence comes primarily from the ATHENEA study, while the institute says it is ready to begin production.
 
-rss · Wired · Dec 27, 11:30
+rss · Hacker News \(best\) · Dec 29, 01:33
 
-**Background**: Cold fusion became notorious after the 1989 Fleischmann–Pons electrolysis experiment claimed substantial excess energy, while later large-scale checks did not reproduce that result. Muon-catalyzed fusion, by contrast, is a recognized process in which a muon helps nuclei fuse at much lower temperatures than thermonuclear fusion requires. The revived research discussed here treats cold fusion primarily as a possible experimental route to discovering new fundamental physics.
+**Background**: Alzheimer’s disease is a progressive neurodegenerative disorder, and existing treatments generally manage symptoms rather than stop or reverse the underlying disease. NeuralCIM is a nasal treatment developed through Cuba’s public biomedical-research network, with its trial funded jointly by the Center for Molecular Immunology and the Ministry of Public Health. The reported main clinical evidence comes from the ATHENEA trial.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Cold_fusion">Cold fusion - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Muon-catalyzed_fusion">Muon-catalyzed fusion - Wikipedia</a></li>
-<li><a href="https://www.scientificamerican.com/article/what-is-the-current-scien/">What is the current scientific thinking on cold fusion ? Is there any...</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug">Cuba approves homegrown Alzheimer ’ s drug | Health... | Al Jazeera</a></li>
+<li><a href="https://orinocotribune.com/cuba-approves-nationally-developed-alzheimers-drug-neuralcim/">Cuba Approves Nationally Developed Alzheimer’s Drug ...</a></li>
+<li><a href="https://timesofindia.indiatimes.com/etimes/wellness/cuba-approves-homegrown-alzheimers-drug-neuralcim-could-the-nasal-treatment-offer-new-hope-to-patients/articleshow/137098337.cms">Neuralcim Alzheimer ’ S Drug : Cuba approves homegrown ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cold fusion`, `#physics`, `#controversial science`, `#experimental physics`, `#new physics`
+**Discussion**: The Hacker News submission received three points and only one comment, leaving too little community feedback to establish a meaningful consensus or evaluate broader concerns about the drug.
+
+**Tags**: `#Alzheimer&\#x27;s disease`, `#drug approval`, `#pharmaceuticals`, `#biomedical research`, `#Cuba`
 
 ---
 
 <a id="item-51"></a>
-## [Home 3D Printing Turns AI Into a Manufacturing Tool](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/) ⭐️ 6.0/10
+## [CSRF Can Redirect Invoices Through Authenticated Form Submissions](https://dev.to/hackbox/cross-site-request-forgery-your-session-their-request-44lc) ⭐️ 6.0/10
 
-A new wave of home manufacturing combines AI chatbots with consumer 3D printers to design and make toys, props, and household goods. The featured movement shifts production away from distant factories and toward personalized fabrication in the user&\#x27;s home. This approach could lower design and customization barriers, shorten production cycles, and make on-demand local manufacturing practical for ordinary consumers. It also suggests that generative AI may function as an interface to physical production rather than merely a content-generation tool. Modern text-to-3D systems can turn written descriptions or images into printable models and export them in formats such as STL, although generated geometry still requires checks for printability. Relevant manufacturing details include wall thickness, dimensions, mesh integrity, and slicer previews, while practical results remain constrained by the capabilities of the user&\#x27;s printer, materials, and fabrication workflow.
+A reporting portal allowed authenticated team leads to change an invoice recipient through a POST endpoint without CSRF protection or a custom header. A support forum page hosted an auto-submitting cross-origin form that changed the recipient while the victim&\#x27;s browser automatically attached the session cookie. This demonstrates that a valid session and correctly formatted parameters do not prove a user intended a state-changing request. Applications that combine cookie authentication with unsafe state changes can let third-party sites perform actions such as altering invoices, modifying account settings, or triggering unwanted subscriptions. The exploit used a simple cross-origin form submission, which does not trigger a CORS preflight, and relied on a session cookie without a SameSite attribute. SameSite=Strict withholds cookies from cross-site requests, while SameSite=Lax blocks them from cross-site POST forms but still permits some top-level GET navigations; modern browsers generally treat cookies without SameSite as Lax.
 
-rss · Wired · Dec 27, 11:00
+rss · Dev.to · Dec 29, 02:00
 
-**Background**: Consumer 3D printing follows a digital-fabrication workflow in which an idea becomes a 3D model and then machine instructions for a physical object. AI chatbots can simplify the modeling stage by generating designs from natural-language prompts, while distributed manufacturing allows users to obtain digital files and produce items locally. Before printing, users generally need to verify geometry, material behavior, and machine-specific limitations.
+**Background**: Cross-site request forgery occurs when a browser sends an authenticated request initiated by another site, causing the target application to mistake the attacker&\#x27;s request for an action authorized by the user. Cookie attributes determine whether credentials accompany cross-site requests, while anti-CSRF tokens, Origin or Referer checks, and Fetch Metadata such as Sec-Fetch-Site can help servers verify request context. SameSite also operates at the registrable-domain level, so a writable sibling subdomain can be same-site even though it is a different origin.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.meshy.ai/">AI 3 D Model Generator: Create 3 D from Text &amp; Images | Meshy</a></li>
-<li><a href="https://formlabs.com/blog/digital-fabrication-101/">Digital Fabrication 101 - Formlabs Distributed manufacturing - Wikipedia Metal Fabrication near Moses Lake, WA | Better Business Bureau Laserfab Inc. - Metal Fabrication GCBM LLC — Automated Precision Manufacturing | Moses Lake, WA Sila Moses Lake Manufacturing Plant | Washington Facility</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Distributed_manufacturing">Distributed manufacturing - Wikipedia</a></li>
+<li><a href="https://community.owasp.org/SameSite">SameSite | OWASP Foundation</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/CSRF">Cross-site request forgery (CSRF) - Security | MDN</a></li>
+<li><a href="https://web.dev/articles/samesite-cookies-explained">SameSite cookies explained | Articles | web.dev</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI-assisted manufacturing`, `#3D printing`, `#Generative AI`, `#Local manufacturing`, `#Digital fabrication`
+**Tags**: `#web-security`, `#CSRF`, `#SameSite-cookies`, `#session-security`, `#HTTP`
 
 ---
 
 <a id="item-52"></a>
-## [K23 Explores a WebAssembly Microkernel Architecture](https://github.com/JonasKruckenberg/k23) ⭐️ 6.0/10
+## [Why Transactional Emails Reach Spam](https://dev.to/pangeran888/why-transactional-emails-go-to-spam-bounces-complaints-and-suppression-lists-3c88) ⭐️ 6.0/10
 
-K23 is an experimental operating system that uses WebAssembly as its primary execution environment and places only core kernel functions and the WASM runtime in privileged mode. Its architecture consists of a bootloader, a tightly integrated kernel and WASM runtime, and WebAssembly modules that perform most operating-system functions inside strong sandboxes. The project could provide a more modular and security-oriented way to build operating systems while giving WebAssembly a role beyond browser and server workloads. Its interest is primarily for operating-system, WebAssembly, and unikernel researchers, particularly because the project remains at an early research stage. K23 deliberately confines privileged execution to the most essential kernel functionality and the WASM runtime, while other components run as sandboxed modules. The kernel and runtime are highly intertwined by design, and the repository currently offers little community validation beyond a single Hacker News point and no comments.
+The article identifies three main reasons transactional emails land in spam: missing or misaligned SPF, DKIM, and DMARC authentication; weak sender reputation caused by bounces and complaints; and mixed sending streams. It recommends suppressing hard bounces and spam complaints, authenticating with a dedicated domain, and isolating transactional mail on a separate subdomain. Password resets, one-time codes, and other essential messages are useless if they arrive in spam, even when the email provider reports successful delivery. Separating transactional traffic and suppressing consistently bad addresses can protect the reputation needed for future important emails. Hard bounces are permanent and should be suppressed, while soft bounces are temporary and normally warrant retries; spam complaints should also be suppressed because reported complaint counts may be incomplete. Amazon SES recommends bounce rates below 2% and complaint rates below 0.1%, while Gmail recommends staying below a 0.1% spam rate and never reaching 0.3%; public forms also need rate limits and bot protection to prevent reputation damage.
 
-rss · Hacker News \(best\) · Dec 28, 23:53
+rss · Dev.to · Dec 29, 02:00
 
-**Background**: WebAssembly, commonly abbreviated as WASM, is a portable bytecode format designed to run efficiently in sandboxed environments. A microkernel operating system keeps privileged code minimal and delegates other services to separate components, which can simplify isolation and improve modularity. K23 applies this model by making WebAssembly modules the main implementation mechanism for non-core operating-system functionality.
+**Background**: Email delivery means that a receiving server accepts a message, whereas deliverability means the message actually reaches the inbox rather than the spam folder. Most email APIs can report only the former because mailbox providers generally do not reveal a message&\#x27;s final folder placement, so a 99% delivery rate can coexist with many messages sitting in spam. SPF authorizes sending hosts, DKIM signs message content, and DMARC tells receivers what to do when those checks fail or are misaligned.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/JonasKruckenberg/k23">Experimental WASM Microkernel Operating System - GitHub</a></li>
-<li><a href="https://jonaskruckenberg.github.io/k23/">Intro - k23 Manual - GitHub Pages</a></li>
-<li><a href="https://jonaskruckenberg.github.io/k23/overview.html">Overview of k23&#x27;s Architecture - k23 Manual - GitHub Pages</a></li>
+<li><a href="https://www.engagebay.com/blog/spf-dkim-dmarc-email-deliverability/">SPF , DKIM , DMARC : Guide to Email Authentication Protocols</a></li>
+<li><a href="https://arkhq.mintlify.app/guides/suppression-management">Suppression Management — Bounces , Complaints &amp; Unsubscribes...</a></li>
+<li><a href="https://mailtester.com/blog/should-transactional-email-use-a-separate-subdomain/">Transactional Subdomain Best Practices | MailTester</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#WebAssembly`, `#Microkernel`, `#Operating Systems`, `#Systems Research`, `#Experimental Projects`
+**Tags**: `#email-deliverability`, `#transactional-email`, `#DMARC`, `#SPF-DKIM`, `#sender-reputation`
 
 ---
 
 <a id="item-53"></a>
-## [IoT Conduit Launches Open-Source Industrial IoT Gateway](https://dev.to/eowencc_ui/iot-conduit-single-binary-go-industrial-iot-ingestion-forwarding-hub-mit-nne) ⭐️ 6.0/10
+## [Choosing Task Allocation for Claude Code Teams](https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-5-who-gets-which-task-9ke) ⭐️ 6.0/10
 
-IoT Conduit was open-sourced under the MIT license as a Go 1.24+ industrial IoT ingestion gateway, device-shadow store, and forwarding hub, with the latest release listed as v2.2.1. It provides a single-binary service for authenticating devices, decoding telemetry, persisting data, maintaining device state, and forwarding it to downstream systems. The project targets factories and other air-gapped or on-premises deployments where cloud IoT platforms are unavailable or too heavy, and where custom broker-and-script stacks become operationally complex. Its compact deployment model and broad downstream integration could make it useful to engineers building small industrial systems or local edge gateways. IoT Conduit supports per-device secrets, claim tokens, and X.509 certificates, and decodes MQTT, HTTP, TCP DTU, UDP, JT/T 808, and NTRIP traffic plus 17 protocol profiles. It offers four routing modes, transactional-outbox persistence in PostgreSQL, read-only database views and HTTP queries, and nine sinks including Kafka, MQTT, InfluxDB, S3-compatible storage, and RocketMQ; the default stack uses two containers and is intended for a 2-vCPU/4-GiB host, while TimescaleDB and active-active high-availability configurations are optional.
+The article compares two ways to allocate work in Claude Code multi-agent systems: runtime claiming from a shared task board and repeatable dispatch through workflow scripts. It also examines a budget-based stopping rule, while distinguishing documented features from observations about an earlier tool interface. The allocation strategy determines which agent receives each job, when ownership is decided, and how easily new work can enter the queue. This matters for developers choosing between dynamic coordination and predictable, policy-driven execution across multi-agent coding workflows. With a shared task list, available teammates may claim eligible work when dependencies are satisfied, so ownership can vary between runs. Workflow scripts can map each file deterministically to an agent call or run independent checks in parallel, but newly discovered work requires an explicit branch; the earlier budget object is not documented in the current public guide and should not be treated as a portable API or guaranteed hard limit.
 
-rss · Dev.to · Dec 29, 00:20
+rss · Dev.to · Dec 29, 01:58
 
-**Background**: An industrial IoT gateway sits between field devices and backend systems, translating device protocols, authenticating endpoints, and keeping ingestion operational during intermittent or offline connections. A device shadow stores the latest reported state of a device so applications can query it and coordinate updates. IoT Conduit combines those gateway and state-management functions with PostgreSQL-based local persistence and a transactional outbox, which records an intended handoff in the same database transaction as the stored data.
+**Background**: Claude Code agent teams use a shared task list so teammates can coordinate work within a session, while workflows provide scripted orchestration through constructs such as pipeline\(\), parallel\(\), and agent\(\). Task dependencies constrain execution regardless of allocation method. In broader multi-agent systems, centralized planning and decentralized task selection are both established coordination patterns with different predictability, adaptability, and governance trade-offs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/eowencc-ui/iot-conduit">GitHub - eowencc-ui/iot-conduit: High-performance single ...</a></li>
-<li><a href="https://dev.to/eowencc_ui/iot-conduit-single-binary-go-industrial-iot-ingestion-forwarding-hub-mit-nne">IoT Conduit: Single-Binary Go Industrial IoT Ingestion ...</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-teams">Orchestrate teams of Claude Code sessions - Claude Code Docs</a></li>
+<li><a href="https://www.ibm.com/think/topics/multiagent-system">What is a Multi - Agent System ? | IBM</a></li>
+<li><a href="https://www.anthropic.com/research/multi-agent-research-system">How we built our multi - agent research system \ Anthropic</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Industrial IoT`, `#Go`, `#Telemetry Ingestion`, `#Edge Computing`, `#Open Source`
+**Tags**: `#Claude Code`, `#Multi-Agent Systems`, `#Task Allocation`, `#AI Developer Tools`, `#Orchestration`
 
 ---
 
 <a id="item-54"></a>
-## [Use Structured Outputs for Reliable C\# LLM Integration](https://dev.to/sagarjaybhay/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-56l1) ⭐️ 6.0/10
+## [Inside Photo Read’s 2.76 MB Capacitor Web Bundle](https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab) ⭐️ 6.0/10
 
-The article presents a production-oriented C\# pattern for replacing brittle parsing of natural-language LLM responses with typed records, schema-constrained outputs, and validation. It recommends encapsulating provider SDK calls behind an \`IStructuredLlm&lt;T&gt;\` interface and deserializing responses with \`System.Text.Json\` before passing them to application logic. Schema-constrained outputs reduce failures caused by split delimiters, inferred field positions, and other formatting assumptions. This pattern makes LLM responses easier to test, store, validate, and maintain while limiting provider-specific code in controllers and domain components. The example defines a small \`TicketSummary\` record containing \`Title\`, \`Category\`, \`Priority\`, \`Tags\`, and \`SuggestedReply\`, then treats it as a contract shared by the UI, database, and tests. Structured Outputs can constrain non-refusal output to a supplied JSON Schema, but applications must still handle refusals, incomplete responses, API errors, and business rules that the schema cannot express.
+The author reverse-engineered Photo Read’s iOS Capacitor web layer and measured 24 files totaling 2,756,455 bytes, including a 1,218,603-byte main JavaScript chunk. The analysis exposes native plugin calls, threshold-based script detection, chunked text-to-speech, language resources, and the interstitial-ad flow. This teardown provides concrete evidence about how a real photo-translation mobile app bridges web code to native OCR, translation, camera, and speech services. It also shows why hybrid apps can remain megabytes in size despite implementing only a small user-facing feature set. Photo Read uses Camera, TextToSpeech, and a custom OcrTranslate plugin exposing recognize, identify, and translate; its script detection relies on character-count thresholds rather than a model call. Speech is divided into chunks of up to 1,500 characters, and the bundle retains both modern ES-module and legacy JavaScript builds.
 
-rss · Dev.to · Dec 29, 00:18
+rss · Dev.to · Dec 29, 01:57
 
-**Background**: LLM APIs traditionally return text, which can make applications parse fields by searching for colons, newlines, or expected orderings. Structured Outputs instead supplies a JSON Schema and constrains the model’s completed, non-refusal response to that structure, reducing ad hoc parsing and retries. This syntactic constraint is not the same as trusting the content, so applications still need validation for malformed responses and domain-specific rules.
+**Background**: Capacitor and Cordova applications package HTML, CSS, and JavaScript inside a WebView, while native plugins expose device capabilities to that web layer. Photo Read’s bundle contains Vue, Ionic, Capacitor, internationalization code, application screens, and bridge-facing plugin calls. The interface has four languages with 38 strings each, while native OCR and translation are invoked through the custom plugin.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses">Structured model outputs | OpenAI API</a></li>
-<li><a href="https://arxiv.org/abs/2501.10868">[2501.10868] JSONSchemaBench: A Rigorous Benchmark of ... Introducing Structured Outputs in the API - OpenAI LLM Output Validation Patterns: Structured Outputs, Schema ... Guiding LLMs The Right Way: Fast, Non-Invasive Constrained ... Structured Outputs - vLLM</a></li>
-<li><a href="https://github.com/RicoSuter/NJsonSchema">GitHub - RicoSuter/NJsonSchema: JSON Schema reader, generator...</a></li>
+<li><a href="https://sreverse.simpalabs.com/research/cordova-capacitor">Reconstructing an API from a Cordova or Capacitor app</a></li>
+<li><a href="https://capacitorjs.com/docs/plugins/web">Capacitor Web/PWA Plugin Guide | Capacitor Documentation Cordova / Ionic / Capacitor - AWAKE GitHub - risevest/graft: Self-hosted over-the-air web bundle ... Web Platform Fallback and Distribution Bundles | barKoderSDK ... Implementing a Capacitor Plugin - Ionic Enterprise Tutorials</a></li>
+<li><a href="https://dev.to/chobonggi3/two-free-little-android-apps-i-built-alone-on-device-photo-translation-and-a-camera-that-fixes-22bi">Two free little Android apps I built alone: on - device photo translation ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#LLM`, `#Structured Outputs`, `#C\#`, `#Schema Validation`, `#Production AI`
+**Tags**: `#reverse-engineering`, `#web-bundle-analysis`, `#Capacitor`, `#OCR`, `#mobile-applications`
 
 ---
 
 <a id="item-55"></a>
-## [Choosing a Secure Sandbox for AI Agents](https://dev.to/drew_60e8126e2de2f177050e/container-vs-microvm-vs-zero-trust-sandbox-for-ai-agents-eje) ⭐️ 6.0/10
+## [Uncraq Repairs Painting Cracks with a 29M-Parameter Browser Model](https://omalled.com/projects/apps/uncraq/) ⭐️ 6.0/10
 
-The article compares containers, microVMs, and Zero Trust sandboxes as security boundaries for code executed by AI agents. It explains that containers share the host kernel, microVMs provide a separate guest kernel through a hypervisor, and Zero Trust sandboxes add externally enforced controls over networking, credentials, tools, approvals, logging, and lifecycle. AI agents can read instructions from untrusted content and generate or execute code, making shared-kernel isolation particularly risky. The comparison helps operators select a boundary based on threat model, isolation strength, operational cost, and the need to contain post-compromise actions. Containers can be hardened with rootless execution, user-namespace remapping, seccomp profiles, and stronger Kubernetes runtimes such as gVisor or Kata Containers, but they retain a shared-kernel attack surface. Firecracker and Cloud Hypervisor are cited as lightweight microVM monitors, while a Zero Trust design assumes the agent may be compromised and confines it with allowlisted networking, host-held credentials, action approvals, tamper-evident logs, and short-lived instances.
+Uncraq is a browser-based AI tool that removes cracks and craquelure from paintings using a compact 29M-parameter image-restoration model. The model runs locally through WebGPU and is reported to work quickly even on phones, with the developer claiming stronger results than OpenAI&\#x27;s Image 2.6 models on the Mona Lisa and Girl with the Pearl Earring examples. The project shows that a narrowly specialized, small model can perform a delicate restoration task locally without uploading images to a server. This could make AI-assisted conservation and artwork reproduction more private and accessible, although the method&\#x27;s reliability across different paintings and crack patterns remains unproven. Uncraq uses a 29M-parameter model and executes it in the browser through WebGPU, reducing the need for server-side computation and supporting relatively fast mobile inference. The developer explicitly notes that the model does not work universally, requests failure cases to expand the training set, and describes comparisons with generative editing models as evidence that targeted restoration can better preserve unaffected artwork.
 
-rss · Dev.to · Dec 29, 00:17
+rss · Hacker News \(AI/ML\) · Dec 29, 00:28
 
-**Background**: A container isolates processes through Linux namespaces, control groups, and syscall filtering, but all containers on a host use the same kernel. A microVM instead runs a small guest operating system with its own kernel beneath a hypervisor, shifting the primary isolation boundary away from the shared kernel. A Zero Trust sandbox extends that execution boundary with independently enforced least-privilege controls for data, identities, tools, and network access.
+**Background**: Craquelure refers to the network of fine cracks that can form in aged paintings as their materials deteriorate. Image restoration is difficult because a system must distinguish damage from intentional texture, brushwork, and compositional detail; related research treats this as a crack-detection and decomposition problem or uses specialized models trained on painting imagery. WebGPU allows browsers to run machine-learning computations directly on compatible GPUs, which can enable private, low-latency inference without sending images to a remote server.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://northflank.com/blog/firecracker-vs-cloud-hypervisor">Firecracker vs Cloud Hypervisor | Blog — Northflank</a></li>
-<li><a href="https://www.zscaler.com/blogs/product-insights/zero-trust-artificial-intelligence">Zero Trust for Artificial Intelligence - Zscaler Blog</a></li>
-<li><a href="https://kernel-internals.org/cgroups/container-isolation/">Container Isolation - Linux Kernel Internals</a></li>
+<li><a href="https://52hzfan.com/articles/webgpu-inference/">Running Restoration Models in the Browser: WebGPU, fp16 ...</a></li>
+<li><a href="https://arxiv.org/abs/2602.09730v4">[2602.09730v4] Allure of Craquelure: A Variational-Generative ...</a></li>
+<li><a href="https://arxiv.org/abs/2602.12742">Synthetic Craquelure Generation for Unsupervised Painting ... Allure of Craquelure: A Variational-Generative ... - MCML A Deep Active Learning Framework for Crack Detection in ... Identification, Analysis, and Elimination of Craquelures in ... Crack Detection in Paintings Using Convolutional Neural ... Automatic recognition of craquelure and paint loss on ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI agents`, `#sandboxing`, `#microVMs`, `#containers`, `#zero trust`
+**Discussion**: The Hacker News discussion contained only two comments and received modest engagement, so it provides limited community validation. The available sentiment was cautious, with the project&\#x27;s compact client-side model and mobile WebGPU performance attracting interest while its generalization to varied crack patterns remained uncertain.
+
+**Tags**: `#computer-vision`, `#image-restoration`, `#WebGPU`, `#small-models`, `#digital-art`
+
+---
+
+<a id="item-56"></a>
+## [Chinese Banks Plan Higher 2027 Cybersecurity Budgets](https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/) ⭐️ 6.0/10
+
+China&\#x27;s largest state-owned banks are expected to increase their 2027 cybersecurity budgets by roughly 10% to 15% to address AI-assisted hacking and fund major encryption upgrades. The plans reportedly include preparations by ICBC, Agricultural Bank of China, and China Construction Bank. The planned increases point to a broader shift from treating AI primarily as a defensive tool to preparing for it as an adversary-driven threat multiplier. Banks and their technology suppliers may see stronger demand for encryption modernization, threat detection, fraud prevention, and related security services. Reported budget increases are approximately 10% to 15% for 2027, with encryption-system overhauls described as a costly component. The available reporting does not provide detailed technical measures, named vendors, absolute spending figures, or evidence that the plans have been implemented beyond proposed or planned budgets.
+
+rss · Hacker News \(AI/ML\) · Dec 28, 23:10
+
+**Background**: AI-powered cyberattacks can automate, accelerate, or improve multiple stages of an intrusion, including target reconnaissance, vulnerability discovery, phishing-content generation, and exploitation. Financial institutions face particular exposure because they operate sensitive customer data, payment systems, and authentication infrastructure. The IMF notes that AI can increase the speed, frequency, and breadth of vulnerability discovery and potential exploitation in the financial sector, while industry guidance also describes AI-assisted threat detection and risk-management use cases.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/">Chinese banks to raise cybersecurity spending in 2027 as AI ...</a></li>
+<li><a href="https://home.treasury.gov/system/files/136/Managing-Artificial-Intelligence-Specific-Cybersecurity-Risks-In-The-Financial-Services-Sector.pdf">Managing Artificial Intelligence-Specific Cybersecurity Risks ...</a></li>
+<li><a href="https://www.imf.org/en/publications/imf-notes/issues/2026/06/29/artificial-intelligence-and-cybersecurity-in-the-financial-sector-576706">Artificial Intelligence and Cybersecurity in the Financial Sector</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cybersecurity`, `#AI security`, `#banking`, `#threat intelligence`, `#enterprise spending`
 
 ---
